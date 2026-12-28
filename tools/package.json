@@ -1,0 +1,24 @@
+{
+  "name": "emir-tools",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Tests for the exhibition pages. Not needed to build or run the site.",
+  "scripts": {
+    "test": "node check.js emir-tailwind && node check.js emir-bootstrap && node compare.js && node compare-states.js && node check-guide.js && node check-site.js",
+    "check": "node check.js emir-tailwind && node check.js emir-bootstrap",
+    "compare": "node compare.js && node compare-states.js",
+    "guide": "node build-guide.js",
+    "site": "node check-site.js",
+    "lighthouse": "node lighthouse.js"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "highlight.js": "^11.13.0",
+    "html-validate": "^11.30.0",
+    "lighthouse": "^13.9.1",
+    "pixelmatch": "^8.0.0",
+    "playwright-core": "^1.66.1",
+    "pngjs": "^7.0.0"
+  }
+}

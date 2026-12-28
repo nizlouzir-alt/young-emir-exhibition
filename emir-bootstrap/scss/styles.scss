@@ -1,0 +1,60 @@
+// Bootstrap source file. "npm run build" turns this into css/styles.css.
+// The order matters: our values, Bootstrap, then our own CSS.
+
+// 1. Bootstrap's functions, then our values
+@import "bootstrap/scss/functions";
+@import "tokens";
+
+// 2. Bootstrap's own variables. They skip everything set in tokens.
+@import "bootstrap/scss/variables";
+@import "bootstrap/scss/variables-dark";
+@import "bootstrap/scss/maps";
+@import "bootstrap/scss/mixins";
+@import "bootstrap/scss/utilities";
+
+// 3. Extra utility classes, made with Bootstrap's utility API
+$emir-colors: (
+  "ink": $ink,
+  "sand": $sand,
+  "brick": $brick,
+  "candle": $candle,
+  "robe": $robe,
+  "sash": $sash,
+  "plaster": $plaster,
+  "tile": $tile
+);
+
+$utilities: map-merge(
+  $utilities,
+  (
+    "emir-background": (property: background-color, class: bg, values: $emir-colors),
+    "emir-text": (property: color, class: text, values: $emir-colors),
+    "emir-max-width": (
+      property: max-width,
+      class: mw,
+      values: (24: 24rem, 28: 28rem, 36: 36rem, 42: 42rem, page: 90rem)
+    ),
+    "emir-font-weight": (property: font-weight, class: fw, values: (black: 900)),
+    "emir-text-wrap": (property: text-wrap, class: wrap, values: balance pretty)
+  )
+);
+
+// 4. Only the parts of Bootstrap this site uses
+@import "bootstrap/scss/root";
+@import "bootstrap/scss/reboot";
+@import "bootstrap/scss/type";
+@import "bootstrap/scss/images";
+@import "bootstrap/scss/containers";
+@import "bootstrap/scss/grid";
+@import "bootstrap/scss/forms";
+@import "bootstrap/scss/buttons";
+@import "bootstrap/scss/transitions";
+@import "bootstrap/scss/nav";
+@import "bootstrap/scss/navbar";
+@import "bootstrap/scss/card";
+@import "bootstrap/scss/accordion";
+@import "bootstrap/scss/helpers";
+
+// 5. Our own CSS, then the utilities last so they always win
+@import "custom";
+@import "bootstrap/scss/utilities/api";

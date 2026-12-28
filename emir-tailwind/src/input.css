@@ -1,0 +1,109 @@
+/* Tailwind source file. "npm run build" turns this into css/styles.css.
+   Tailwind scans the HTML and JS and only generates the classes it finds. */
+@import "tailwindcss" source(none);
+@source "../*.html";
+@source "../js/*.js";
+
+/* Fonts: the paths are relative to the generated file in css/. */
+@font-face {
+  font-family: "Playfair Display";
+  src: url("../../assets/fonts/playfair-display-latin-wght-normal.woff2") format("woff2");
+  font-weight: 400 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Playfair Display";
+  src: url("../../assets/fonts/playfair-display-latin-wght-italic.woff2") format("woff2");
+  font-weight: 400 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Oswald";
+  src: url("../../assets/fonts/oswald-latin-wght-normal.woff2") format("woff2");
+  font-weight: 200 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Design tokens: the exhibition poster gives the background, ink and fonts,
+   and the painting gives the other colours. Each one creates utility classes:
+   --color-brick gives bg-brick, text-brick, border-brick and so on. */
+@theme {
+  /* Remove Tailwind's default palette so only these colours can be used. */
+  --color-*: initial;
+  --color-ink: #1e1a16;
+  --color-sand: #efe6d4;
+  --color-brick: #9f3420;
+  --color-candle: #e8cf7a;
+  --color-robe: #b5dd7f;
+  --color-wine: #8a1538;
+  --color-sash: #2f6b52;
+  --color-plaster: #e4d6b5;
+  --color-tile: #0d4c63;
+
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-sans: "Oswald", "Arial Narrow", sans-serif;
+
+  /* Type scale, with larger steps for wide screens. */
+  --text-caption: 0.9375rem;
+  --text-caption--line-height: 1.45;
+  --text-body: 1.125rem;
+  --text-body--line-height: 1.5;
+  --text-heading: 1.5rem;
+  --text-heading--line-height: 1.25;
+  --text-title: 2.125rem;
+  --text-title--line-height: 1.2;
+  --text-title-lg: 3rem;
+  --text-title-lg--line-height: 1.15;
+  --text-display: 3.5rem;
+  --text-display--line-height: 0.95;
+  --text-display-lg: 5.5rem;
+  --text-display-lg--line-height: 0.95;
+  --text-display-xl: 7.5rem;
+  --text-display-xl--line-height: 0.95;
+
+  /* Page width: 1280px of content plus 80px on each side. */
+  --container-page: 90rem;
+
+  /* The only shadow, for things that lie on top of the page. */
+  --shadow-floating: 0 12px 32px rgb(30 26 22 / 0.3);
+}
+
+@layer base {
+  html {
+    /* Keeps headings visible below the sticky header after a jump link. */
+    scroll-padding-top: 6rem;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    html { scroll-behavior: smooth; }
+  }
+
+  /* One visible keyboard focus style everywhere. "on-dark" sections change
+     the colour so the ring keeps enough contrast. */
+  :focus-visible {
+    outline: 3px solid var(--focus-ring, var(--color-brick));
+    outline-offset: 3px;
+  }
+}
+
+/* Buttons repeat many times, so their shared look lives in one place.
+   Everything else on the page is styled with utilities in the HTML. */
+@layer components {
+  .btn {
+    @apply inline-flex min-h-13 items-center justify-center px-8 py-3 text-center text-body font-semibold transition-colors;
+  }
+  .btn-primary {
+    @apply bg-brick text-sand hover:bg-ink active:bg-ink;
+  }
+  .btn-secondary {
+    @apply bg-plaster text-ink hover:bg-robe active:bg-robe;
+  }
+  .btn-text {
+    @apply px-4 text-brick hover:bg-plaster active:bg-plaster;
+  }
+}

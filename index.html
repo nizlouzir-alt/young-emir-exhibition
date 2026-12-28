@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="is">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>The Young Emir: Tailwind CSS og Bootstrap</title>
+    <meta name="description" content="Sami sýningarvefurinn gerður tvisvar, með Tailwind CSS og Bootstrap, ásamt námsvef sem útskýrir muninn.">
+    <meta name="theme-color" content="#efe6d4">
+    <link rel="icon" href="assets/icons/mark.svg" type="image/svg+xml">
+    <link rel="preload" href="assets/fonts/playfair-display-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/oswald-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <!-- Plain CSS. This page uses neither Tailwind nor Bootstrap. -->
+    <link rel="stylesheet" href="css/overview.css">
+  </head>
+  <body>
+    <a class="skip" href="#efni">Beint í efni</a>
+
+    <header class="wrap intro">
+      <h1><span lang="en">The Young Emir</span> í Tailwind&nbsp;CSS og Bootstrap</h1>
+      <p>Hér er sami sýningarvefurinn gerður tvisvar, með tveimur ólíkum CSS frameworks. Þannig sést hvað er ólíkt í kóðanum þegar útkoman er sú sama. Námsvefurinn útskýrir muninn skref fyrir skref.</p>
+      <p>Vefurinn kynnir ímyndaða sýningu á einu málverki, The Young Emir Studying eftir Osman Hamdi Bey frá 1878.</p>
+    </header>
+
+    <main id="efni">
+      <section class="wrap" aria-labelledby="utgafur">
+        <h2 id="utgafur">Ein hönnun, tvær útgáfur</h2>
+        <img class="screen" src="assets/images/overview-page.jpg" width="1280" height="720" alt="Efsti hluti sýningarvefsins: nafn málarans með stórum, hallandi stöfum og málverkið af unga manninum sem les.">
+        <p class="caption">Svona líta báðar útgáfur út. Kóðalínurnar hér fyrir neðan búa til sama spjaldið, sem er neðar á síðunni.</p>
+
+        <div class="versions">
+          <article>
+            <h3>Tailwind CSS</h3>
+            <p>Útlitið er sett saman úr litlum klösum beint í HTML. Hver klasi gerir eitt.</p>
+            <pre><code data-source="emir-tailwind/index.html">&lt;li class="border-2 border-ink bg-plaster p-6 lg:p-8"&gt;</code></pre>
+            <p><a class="button" href="emir-tailwind/">Opna Tailwind-útgáfuna</a></p>
+            <p><a href="emir-tailwind/listamadurinn.html">Undirsíðan Listamaðurinn í Tailwind</a></p>
+          </article>
+          <article>
+            <h3>Bootstrap</h3>
+            <p>Byrjað er á tilbúnum einingum sem eru lagaðar að útliti veggspjaldsins.</p>
+            <pre><code data-source="emir-bootstrap/index.html">&lt;div class="card h-100 bg-plaster p-4 p-lg-32"&gt;</code></pre>
+            <p><a class="button" href="emir-bootstrap/">Opna Bootstrap-útgáfuna</a></p>
+            <p><a href="emir-bootstrap/listamadurinn.html">Undirsíðan Listamaðurinn í Bootstrap</a></p>
+          </article>
+        </div>
+      </section>
+
+      <section class="guide" aria-labelledby="namsvefur">
+        <div class="wrap">
+          <h2 id="namsvefur">Námsvefurinn</h2>
+          <p>Átta kaflar á íslensku og ensku, með kóða beint úr síðunum tveimur. Þú þarft ekki að kunna neitt í vefforritun fyrir fram.</p>
+          <ul class="parts">
+            <li><a href="learning-guide/chapter-1.html">Tæknilegar útskýringar</a><p>Hvað framework er, hvaða tól eru notuð og hvernig Tailwind og Bootstrap virka.</p></li>
+            <li><a href="learning-guide/chapter-5.html">Samanburður á útfærslum</a><p>Valmynd, hnappar, spjöld og form, hlið við hlið í báðum útgáfum.</p></li>
+            <li><a href="learning-guide/chapter-6.html">Gagnvirkar æfingar</a><p>Breyttu bili, litum og dálkum og sjáðu klasana breytast um leið.</p></li>
+          </ul>
+          <p><a class="button light" href="learning-guide/">Opna námsvefinn</a></p>
+        </div>
+      </section>
+
+      <section class="wrap" aria-labelledby="markmid">
+        <h2 id="markmid">Markmið verkefnisins</h2>
+        <ul class="goals">
+          <li>Skilja hvað CSS framework gerir og hvenær það hjálpar.</li>
+          <li>Geta smíðað sömu síðuna með utility-klösum og með tilbúnum einingum.</li>
+          <li>Gera síðu sem virkar jafnt í síma og á breiðum skjá.</li>
+          <li>Hafa síðurnar aðgengilegar, líka með lyklaborði.</li>
+          <li>Bera framework-in saman með mælingum og greina þær frá skoðunum.</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="wrap">
+      <p>Sýningin er ímynduð og gerð sem skólaverkefni. Málverkin eru í almenningseigu og myndirnar koma frá Wikimedia Commons.</p>
+    </footer>
+  </body>
+</html>

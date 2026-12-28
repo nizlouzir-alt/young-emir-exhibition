@@ -1,0 +1,17 @@
+# Installed packages: recreated with "npm ci"
+node_modules/
+
+# Generated files: recreated with "npm run build"
+emir-tailwind/css/styles.css
+emir-bootstrap/css/styles.css
+emir-bootstrap/css/styles.css.map
+emir-bootstrap/js/bootstrap.bundle.min.js
+
+# Test output
+tools/output/
+
+# Secrets, macOS and editor files
+.env
+.env.*
+.DS_Store
+*.log

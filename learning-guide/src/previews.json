@@ -1,0 +1,106 @@
+{
+  "navbar.jpg": {
+    "width": 1280,
+    "height": 77
+  },
+  "menu.jpg": {
+    "width": 375,
+    "height": 298
+  },
+  "hero.jpg": {
+    "width": 1280,
+    "height": 674
+  },
+  "buttons.jpg": {
+    "width": 528,
+    "height": 52
+  },
+  "cards.jpg": {
+    "width": 1280,
+    "height": 504
+  },
+  "closeup.jpg": {
+    "width": 1280,
+    "height": 1056
+  },
+  "photos.jpg": {
+    "width": 1280,
+    "height": 661
+  },
+  "form.jpg": {
+    "width": 1280,
+    "height": 636
+  },
+  "questions.jpg": {
+    "width": 1280,
+    "height": 597
+  },
+  "footer.jpg": {
+    "width": 1280,
+    "height": 325
+  },
+  "show-button.jpg": {
+    "width": 576,
+    "height": 257
+  },
+  "show-card.jpg": {
+    "width": 1168,
+    "height": 273
+  },
+  "show-cards.jpg": {
+    "width": 1168,
+    "height": 273
+  },
+  "show-buttons.jpg": {
+    "width": 548,
+    "height": 72
+  },
+  "show-section.jpg": {
+    "width": 1280,
+    "height": 1056
+  },
+  "show-heading.jpg": {
+    "width": 1280,
+    "height": 504
+  },
+  "show-colour.jpg": {
+    "width": 576,
+    "height": 343
+  },
+  "show-spacing.jpg": {
+    "width": 1280,
+    "height": 77
+  },
+  "show-phone.jpg": {
+    "width": 375,
+    "height": 822
+  },
+  "show-wide.jpg": {
+    "width": 1280,
+    "height": 674
+  },
+  "show-states.jpg": {
+    "width": 576,
+    "height": 134
+  },
+  "show-container.jpg": {
+    "width": 1280,
+    "height": 504
+  },
+  "show-columns.jpg": {
+    "width": 1280,
+    "height": 674
+  },
+  "show-accordion.jpg": {
+    "width": 1144,
+    "height": 258
+  },
+  "show-text-button.jpg": {
+    "width": 548,
+    "height": 72
+  },
+  "show-menu.jpg": {
+    "width": 375,
+    "height": 298
+  }
+}

@@ -1,0 +1,349 @@
+// Custom CSS: only what Bootstrap has no variable, component or utility for.
+
+// ---------- Fonts (paths are relative to the generated file in css/) ----------
+@font-face {
+  font-family: "Playfair Display";
+  src: url("../../assets/fonts/playfair-display-latin-wght-normal.woff2") format("woff2");
+  font-weight: 400 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Playfair Display";
+  src: url("../../assets/fonts/playfair-display-latin-wght-italic.woff2") format("woff2");
+  font-weight: 400 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Oswald";
+  src: url("../../assets/fonts/oswald-latin-wght-normal.woff2") format("woff2");
+  font-weight: 200 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+// ---------- Page ----------
+html {
+  scroll-padding-top: 6rem; // Keeps headings visible below the sticky header.
+}
+
+// One visible keyboard focus style. Bootstrap removes the outline from its own
+// components, so they are listed here by name to get it back.
+:focus-visible,
+.btn:focus-visible,
+.nav-link:focus-visible,
+.navbar-toggler:focus,
+.accordion-button:focus-visible,
+.form-control:focus,
+.form-control.is-invalid:focus,
+.btn-check:focus-visible + .btn {
+  outline: 3px solid var(--focus-ring, #{$brick});
+  outline-offset: 3px;
+  box-shadow: none; // Bootstrap's own ring, which would show as a second one.
+}
+
+// Bootstrap gives a focused button its hover colours. Keep them for hover only.
+.btn:focus-visible:not(:hover) {
+  background-color: var(--bs-btn-bg);
+  color: var(--bs-btn-color);
+}
+
+.navbar-toggler:focus:not(:focus-visible) {
+  outline: 0;
+}
+
+.skip-link:focus {
+  position: fixed;
+  top: 0.75rem;
+  left: 0.75rem;
+  z-index: $zindex-sticky + 1;
+}
+
+// ---------- Typography ----------
+.font-display {
+  font-family: $font-family-display;
+}
+
+.text-caption {
+  font-size: 0.9375rem;
+  line-height: 1.45;
+}
+
+.text-title {
+  font-size: 2.125rem;
+  line-height: 1.2;
+}
+
+.text-title-lg {
+  font-size: 3rem;
+  line-height: 1.15;
+}
+
+// The larger text steps start at lg.
+@include media-breakpoint-up(lg) {
+  .section-title {
+    font-size: 3rem;
+    line-height: 1.15;
+  }
+}
+
+// ---------- Navigation bar ----------
+.navbar {
+  background-color: $sand;
+
+  .navbar-brand {
+    font-family: $font-family-display;
+    font-weight: 900;
+    line-height: 1.25;
+    margin-right: 0;
+  }
+
+  .nav-link {
+    --bs-nav-link-padding-x: 1rem;
+
+    &:hover {
+      background-color: $plaster;
+    }
+
+    &.active {
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+  }
+}
+
+.navbar-toggler {
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  padding: 0;
+  border: 0;
+  background-color: $plaster;
+  color: $ink;
+
+  &:hover {
+    background-color: $robe;
+  }
+}
+
+@include media-breakpoint-up(lg) {
+  .navbar-nav {
+    margin-right: -1rem; // Lines the last word up with the page edge.
+  }
+}
+
+// ---------- Buttons ----------
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 3.25rem;
+}
+
+// button-variant() is Bootstrap's own mixin for making button colours.
+.btn-primary {
+  @include button-variant(
+    $background: $brick, $border: $brick, $color: $sand,
+    $hover-background: $ink, $hover-border: $ink, $hover-color: $sand,
+    $active-background: $ink, $active-border: $ink, $active-color: $sand
+  );
+}
+
+.btn-secondary {
+  @include button-variant(
+    $background: $plaster, $border: $plaster, $color: $ink,
+    $hover-background: $robe, $hover-border: $robe, $hover-color: $ink,
+    $active-background: $robe, $active-border: $robe, $active-color: $ink
+  );
+}
+
+.btn-text {
+  --bs-btn-color: #{$brick};
+  --bs-btn-hover-color: #{$brick};
+  --bs-btn-hover-bg: #{$plaster};
+  --bs-btn-active-color: #{$brick};
+  --bs-btn-active-bg: #{$plaster};
+  --bs-btn-padding-x: 1rem;
+}
+
+.btn-chip {
+  --bs-btn-color: #{$ink};
+  --bs-btn-bg: #{$sand};
+  --bs-btn-active-color: #{$sand};
+  --bs-btn-active-bg: #{$brick};
+  --bs-btn-padding-x: 1rem;
+  --bs-btn-font-weight: 400;
+  min-height: 0;
+  transition: none;
+
+  .btn-check:checked + & {
+    --bs-btn-font-weight: 600;
+  }
+
+  .btn-check:not(:checked) + &:hover {
+    background-color: $robe;
+  }
+}
+
+// ---------- Form ----------
+.form-control {
+  min-height: 3.25rem;
+}
+
+.form-text,
+.invalid-feedback {
+  line-height: 1.45;
+}
+
+.invalid-feedback {
+  font-weight: 600;
+}
+
+// ---------- Accordion ----------
+.accordion-item {
+  border-width: 0 0 2px;
+
+  &:first-of-type {
+    border-top: 0;
+  }
+}
+
+.accordion-button {
+  gap: 1rem;
+  font-family: $font-family-sans-serif; // The button sits inside a heading.
+  line-height: $line-height-base;
+  font-weight: 600;
+
+  &:not(.collapsed) {
+    box-shadow: none;
+  }
+}
+
+.accordion-body {
+  padding-top: 0;
+  padding-bottom: 1.5rem;
+}
+
+// ---------- Images, icons and shapes ----------
+.icon {
+  display: block;
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+.icon-box {
+  display: grid;
+  flex-shrink: 0;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+}
+
+.framed {
+  border: 2px solid $ink;
+}
+
+.square {
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+// ---------- Poster ----------
+// The tilted name and the painting that is too big for the page.
+.poster-title {
+  transform: rotate(-5deg);
+  transform-origin: left;
+  font-size: 3.5rem;
+  line-height: 0.95;
+
+  em {
+    font-size: 0.45em;
+  }
+
+  @include media-breakpoint-up(sm) {
+    font-size: 5.5rem;
+  }
+
+  @include media-breakpoint-up(xl) {
+    font-size: 7.5rem;
+  }
+}
+
+.poster-image {
+  display: block;
+  width: 135%;
+  height: auto;
+  margin-left: -15%;
+  transform: rotate(-5deg);
+
+  &:hover {
+    transform: none;
+  }
+
+  @include media-breakpoint-up(lg) {
+    width: 165%;
+    margin-left: 0;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    transition: transform 500ms cubic-bezier(0.4, 0, 0.2, 1);
+  }
+}
+
+// ---------- Close-up ----------
+.detail-frame {
+  aspect-ratio: 2 / 1;
+  overflow: hidden;
+  border: 2px solid $sand;
+}
+
+.detail-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+
+  @media (prefers-reduced-motion: no-preference) {
+    transition: transform 700ms cubic-bezier(0.4, 0, 0.2, 1);
+  }
+}
+
+.detail-text {
+  min-height: 3.5rem;
+}
+
+// ---------- Footer ----------
+.text-link {
+  color: inherit;
+  text-underline-offset: 4px;
+
+  &:hover {
+    color: inherit;
+    text-decoration: none;
+  }
+}
+
+.footer-link {
+  display: inline-block;
+  padding-block: 0.25rem;
+  color: inherit;
+  text-underline-offset: 4px;
+
+  &:hover {
+    color: inherit;
+    text-decoration: none;
+  }
+}
+
+.on-dark {
+  --focus-ring: #{$candle};
+
+  .btn-chip {
+    --bs-btn-active-color: #{$ink};
+    --bs-btn-active-bg: #{$candle};
+  }
+}

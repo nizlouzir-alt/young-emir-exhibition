@@ -1,0 +1,84 @@
+/* Styles for the project overview. Plain CSS: no Tailwind and no Bootstrap.
+   The colours and fonts are the same as on the exhibition pages. */
+@font-face {
+  font-family: "Playfair Display";
+  src: url("../assets/fonts/playfair-display-latin-wght-normal.woff2") format("woff2");
+  font-weight: 400 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Oswald";
+  src: url("../assets/fonts/oswald-latin-wght-normal.woff2") format("woff2");
+  font-weight: 200 700;
+  font-display: swap;
+}
+
+:root {
+  --ink: #1e1a16;
+  --sand: #efe6d4;
+  --brick: #9f3420;
+  --plaster: #e4d6b5;
+  --candle: #e8cf7a;
+  --tile: #0d4c63;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--sand);
+  color: var(--ink);
+  font: 1.125rem/1.5 "Oswald", "Arial Narrow", sans-serif;
+}
+
+h1, h2, h3 { margin: 0; font-family: "Playfair Display", Georgia, serif; font-weight: 900; line-height: 1.15; text-wrap: balance; }
+h1 { font-size: 2.5rem; }
+h2 { font-size: 2.125rem; }
+h3 { font-size: 1.5rem; }
+p { max-width: 38rem; margin: .75rem 0 0; text-wrap: pretty; }
+img { display: block; max-width: 100%; height: auto; }
+a { display: inline-block; padding: .25rem 0; color: var(--brick); text-underline-offset: 4px; }
+a:hover { text-decoration: none; }
+:focus-visible { outline: 3px solid var(--brick); outline-offset: 3px; }
+
+/* The content is at most 72rem wide and never touches the screen edge. */
+.wrap { max-width: 77rem; margin: 0 auto; padding: 3rem 1.5rem; }
+.intro { padding-bottom: 0; }
+.intro p { font-size: 1.1875rem; }
+
+.skip { position: fixed; top: -5rem; left: .75rem; z-index: 1; padding: .5rem 1rem; background: var(--plaster); }
+.skip:focus { top: .75rem; }
+
+.button { padding: .75rem 1.75rem; background: var(--brick); color: var(--sand); font-weight: 600; text-decoration: none; }
+.button:hover { background: var(--ink); }
+
+/* ---------- The two versions ---------- */
+.screen { width: 100%; margin-top: 1.5rem; border: 2px solid var(--ink); }
+.caption { margin-bottom: 2.5rem; }
+.versions { display: grid; gap: 2.5rem; }
+.versions article { min-width: 0; }
+pre { margin: 1rem 0 1.25rem; padding: 1rem; white-space: pre-wrap; background: var(--plaster); font-size: .9375rem; }
+
+/* ---------- The learning guide ---------- */
+.guide { background: var(--tile); color: var(--sand); }
+.guide a { color: var(--candle); }
+.guide :focus-visible { outline-color: var(--candle); }
+.parts { display: grid; gap: 1.5rem 2.5rem; margin: 2rem 0; padding: 0; list-style: none; }
+.parts a { font-size: 1.1875rem; font-weight: 600; }
+.parts p { margin-top: .25rem; }
+.guide .light { background: var(--candle); color: var(--ink); }
+.guide .light:hover { background: var(--sand); }
+
+.goals { max-width: 44rem; margin: 1rem 0 0; padding-left: 1.25rem; }
+.goals li { margin-top: .5rem; }
+footer.wrap { padding-top: 0; font-size: .9375rem; }
+
+@media (min-width: 48rem) {
+  h1 { max-width: 14em; font-size: 4rem; }
+  h2 { font-size: 3rem; }
+  .wrap { padding: 5rem 2.5rem; }
+  .intro { padding-bottom: 0; }
+  .versions { grid-template-columns: 1fr 1fr; }
+  .parts { grid-template-columns: repeat(3, 1fr); }
+}

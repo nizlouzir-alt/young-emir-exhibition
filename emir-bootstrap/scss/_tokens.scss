@@ -1,0 +1,129 @@
+// The exhibition's own values, given to Bootstrap BEFORE it is imported.
+// Bootstrap marks its own values with !default: "only use this if nothing is
+// set yet". So we change the framework here instead of overriding it later.
+
+// ---------- Colours ----------
+$ink: #1e1a16;
+$sand: #efe6d4;
+$brick: #9f3420;
+$candle: #e8cf7a;
+$robe: #b5dd7f;
+$wine: #8a1538;
+$sash: #2f6b52;
+$plaster: #e4d6b5;
+$tile: #0d4c63;
+
+$primary: $brick;
+$secondary: $plaster;
+$success: $sash;
+$warning: $candle;
+$danger: $wine;
+$light: $sand;
+$dark: $ink;
+
+$body-bg: $sand;
+$body-color: $ink;
+$border-color: $ink;
+$border-width: 2px;
+
+// ---------- Breakpoints ----------
+// Same as Tailwind's defaults, so both versions change at the same widths.
+$grid-breakpoints: (
+  xs: 0,
+  sm: 640px,
+  md: 768px,
+  lg: 1024px,
+  xl: 1280px,
+  xxl: 1536px
+);
+
+// ---------- Spacing ----------
+// 1-5 are Bootstrap's own steps. The rest are extra steps the design needs,
+// named after their size in pixels: mt-32 is 32px.
+$spacer: 1rem;
+$spacers: (
+  0: 0,
+  1: 0.25rem,
+  2: 0.5rem,
+  3: 1rem,
+  4: 1.5rem,
+  5: 3rem,
+  12: 0.75rem,
+  20: 1.25rem,
+  32: 2rem,
+  40: 2.5rem,
+  64: 4rem,
+  80: 5rem,
+  96: 6rem
+);
+
+// ---------- Typography ----------
+$enable-rfs: false; // No automatic font scaling: we choose the sizes.
+$font-family-sans-serif: "Oswald", "Arial Narrow", sans-serif;
+$font-family-display: "Playfair Display", Georgia, serif;
+$font-size-base: 1.125rem;
+$headings-font-family: $font-family-display;
+$headings-font-weight: 900;
+$headings-line-height: 1.25;
+$h3-font-size: 1.5rem;
+$headings-margin-bottom: 0; // Margins are set with utilities in the HTML.
+$paragraph-margin-bottom: 0;
+$legend-font-size: $font-size-base;
+
+// ---------- Shape ----------
+$enable-rounded: false; // The poster has square corners.
+$border-radius: 0;
+$box-shadow: 0 12px 32px rgba($ink, 0.3);
+
+// ---------- Components ----------
+$transition-collapse: none; // Open and close at once, like the other version.
+$enable-validation-icons: false;
+
+$btn-padding-y: 0.75rem;
+$btn-padding-x: 2rem;
+$btn-font-weight: 600;
+$btn-border-width: 0;
+$btn-border-radius: 0;
+$btn-focus-box-shadow: none;
+$btn-active-box-shadow: none;
+$btn-transition: color 150ms, background-color 150ms;
+
+$nav-link-padding-y: 0.75rem;
+$nav-link-transition: none;
+$navbar-padding-y: 0.75rem;
+$navbar-nav-link-padding-x: 1rem;
+$navbar-brand-font-size: 1.5rem;
+$navbar-brand-padding-y: 0;
+$navbar-light-color: $ink;
+$navbar-light-hover-color: $ink;
+$navbar-light-active-color: $ink;
+
+$card-border-width: 2px;
+$card-border-color: $ink;
+
+$form-label-font-weight: 600;
+$form-text-margin-top: 0.5rem;
+$form-text-font-size: 0.9375rem;
+$form-text-color: $ink;
+$form-feedback-margin-top: 0.25rem;
+$form-feedback-font-size: 0.9375rem;
+$input-padding-y: 0.75rem;
+$input-padding-x: 1rem;
+$input-border-width: 2px;
+$input-border-color: $ink;
+$input-focus-border-color: $ink;
+$input-focus-box-shadow: none;
+
+$accordion-padding-x: 0;
+$accordion-padding-y: 1rem;
+$accordion-border-radius: 0;
+$accordion-border-width: 2px;
+$accordion-border-color: $ink;
+$accordion-button-active-bg: transparent;
+$accordion-button-active-color: $ink;
+$accordion-button-focus-box-shadow: none;
+$accordion-transition: none;
+$accordion-icon-width: 1.5rem;
+$accordion-icon-transform: rotate(45deg);
+$accordion-button-icon: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='#{$ink}' stroke-width='2' stroke-linecap='round'><path d='M12 5v14M5 12h14'/></svg>");
+$accordion-button-active-icon: $accordion-button-icon;

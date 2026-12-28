@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-28",
+  "lighthouse": "13.9.1",
+  "chrome": "159",
+  "runs": 3,
+  "landing": {
+    "mobile": {
+      "emir-tailwind": {
+        "performance": 98,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "seo": 100,
+        "fcp": 751.8490999999999,
+        "lcp": 2476.8491,
+        "tbt": 0,
+        "cls": 0.0003271384941119913,
+        "bytes": 1987896,
+        "performanceRuns": [
+          98,
+          98,
+          98
+        ],
+        "failed": []
+      },
+      "emir-bootstrap": {
+        "performance": 97,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "seo": 100,
+        "fcp": 904.1894,
+        "lcp": 2554.1893999999998,
+        "tbt": 0,
+        "cls": 0,
+        "bytes": 2033619,
+        "performanceRuns": [
+          97,
+          97,
+          97
+        ],
+        "failed": []
+      }
+    },
+    "desktop": {
+      "emir-tailwind": {
+        "performance": 98,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "seo": 100,
+        "fcp": 201.2634,
+        "lcp": 1061.2540000000001,
+        "tbt": 0,
+        "cls": 0,
+        "bytes": 3059755,
+        "performanceRuns": [
+          98,
+          99,
+          98
+        ],
+        "failed": []
+      },
+      "emir-bootstrap": {
+        "performance": 98,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "seo": 100,
+        "fcp": 242.98880000000003,
+        "lcp": 1062.9888,
+        "tbt": 0,
+        "cls": 0.0003217993624956229,
+        "bytes": 3105478,
+        "performanceRuns": [
+          98,
+          98,
+          98
+        ],
+        "failed": []
+      }
+    }
+  },
+  "others": {
+    "emir-tailwind/listamadurinn.html": {
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "cls": 0.0002608762198668794
+    },
+    "index.html": {
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "cls": 0
+    },
+    "emir-bootstrap/listamadurinn.html": {
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "cls": 0.0002608762198668794
+    },
+    "learning-guide/": {
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "cls": 0
+    },
+    "learning-guide/chapter-6.html": {
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "cls": 0
+    },
+    "learning-guide/chapter-5.html": {
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "cls": 0
+    }
+  }
+}
