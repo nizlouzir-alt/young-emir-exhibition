@@ -29,10 +29,11 @@
 <div class="layout">
 <nav class="chapters" aria-label="Chapters / Kaflar">
 <details open data-chapters><summary><span class="is" lang="is">Kaflar</span><span class="en" lang="en">Chapters</span></summary>
-<h2><span class="is" lang="is">Tæknilegar útskýringar</span><span class="en" lang="en">Technical explanations</span></h2><ul><li><a href="chapter-1.html">1. CSS frameworks</a></li><li><a href="chapter-2.html">2. <span class="is" lang="is">Þróunarumhverfi</span><span class="en" lang="en">Development environment</span></a></li><li><a href="chapter-3.html">3. Tailwind CSS</a></li><li><a href="chapter-4.html">4. Bootstrap</a></li></ul>
-<h2><span class="is" lang="is">Samanburður á útfærslum</span><span class="en" lang="en">Comparison</span></h2><ul><li><a href="chapter-5.html">5. <span class="is" lang="is">Eining fyrir einingu</span><span class="en" lang="en">Component by component</span></a></li><li><a href="chapter-7.html">7. <span class="is" lang="is">Tailwind og Bootstrap borin saman</span><span class="en" lang="en">Framework comparison</span></a></li></ul>
-<h2><span class="is" lang="is">Gagnvirkar æfingar</span><span class="en" lang="en">Interactive exercises</span></h2><ul><li><a href="chapter-6.html" aria-current="page">6. <span class="is" lang="is">Æfingar</span><span class="en" lang="en">Playground</span></a></li></ul>
-<h2><span class="is" lang="is">Samantekt</span><span class="en" lang="en">Summary</span></h2><ul><li><a href="chapter-8.html">8. <span class="is" lang="is">Lærdómur</span><span class="en" lang="en">Lessons learned</span></a></li></ul>
+<h2><span class="is" lang="is">Byrjaðu hér</span><span class="en" lang="en">Start here</span></h2><ul><li><a href="chapter-0.html">0. <span class="is" lang="is">Úr hverju er vefsíða gerð?</span><span class="en" lang="en">What is a web page made of?</span></a></li></ul>
+<h2><span class="is" lang="is">Tæknilegar útskýringar</span><span class="en" lang="en">Technical explanations</span></h2><ul><li><a href="chapter-1.html">1. <span class="is" lang="is">Tvær leiðir til að gefa spjaldi útlit</span><span class="en" lang="en">CSS frameworks</span></a></li><li><a href="chapter-2.html">2. <span class="is" lang="is">Frá verkefnamöppu að vefsíðu</span><span class="en" lang="en">Development environment</span></a></li><li><a href="chapter-3.html">3. <span class="is" lang="is">Hvernig varð sýningarvefurinn til með Tailwind CSS?</span><span class="en" lang="en">Tailwind CSS</span></a></li><li><a href="chapter-4.html">4. <span class="is" lang="is">Hvernig varð sami vefur til með Bootstrap?</span><span class="en" lang="en">Bootstrap</span></a></li></ul>
+<h2><span class="is" lang="is">Samanburður á útfærslum</span><span class="en" lang="en">Comparison</span></h2><ul><li><a href="chapter-5.html">5. <span class="is" lang="is">Tíu hlutar sýningarvefsins bornir saman</span><span class="en" lang="en">Component by component</span></a></li><li><a href="chapter-7.html">7. <span class="is" lang="is">Hvað segja mælingarnar okkur?</span><span class="en" lang="en">Framework comparison</span></a></li></ul>
+<h2><span class="is" lang="is">Gagnvirkar æfingar</span><span class="en" lang="en">Interactive exercises</span></h2><ul><li><a href="chapter-6.html" aria-current="page">6. <span class="is" lang="is">Prófaðu hvað breytist á skjánum</span><span class="en" lang="en">Playground</span></a></li></ul>
+<h2><span class="is" lang="is">Samantekt</span><span class="en" lang="en">Summary</span></h2><ul><li><a href="chapter-8.html">8. <span class="is" lang="is">Hvað lærðist við gerð vefjanna?</span><span class="en" lang="en">Lessons learned</span></a></li></ul>
 <h2><span class="is" lang="is">Verkefnið</span><span class="en" lang="en">The project</span></h2><ul><li><a href="../"><span class="is" lang="is">Yfirlit</span><span class="en" lang="en">Project overview</span></a></li><li><a href="../emir-tailwind/">The Young Emir – Tailwind</a></li><li><a href="../emir-bootstrap/">The Young Emir – Bootstrap</a></li></ul>
 </details>
 <script>
@@ -42,66 +43,261 @@ if (!matchMedia("(min-width: 64rem)").matches) document.querySelector("[data-cha
 </script>
 </nav>
 <main id="content">
-<p class="group"><span class="is" lang="is">Gagnvirkar æfingar</span><span class="en" lang="en">Interactive exercises</span></p><h1>6. <span class="is" lang="is">Æfingar</span><span class="en" lang="en">Playground</span></h1>
-<p class="intro"><span class="is" lang="is">Breyttu gildi og sjáðu útkomuna, Tailwind-klasann, Bootstrap-klasann og CSS-ið á sama tíma. Sýnishornið sjálft notar bara venjulegt CSS.</span><span class="en" lang="en">Change a value and see the result, the Tailwind class, the Bootstrap class and the CSS at the same time. The preview itself uses only native CSS.</span></p>
+<p class="group"><span class="is" lang="is">Gagnvirkar æfingar</span><span class="en" lang="en">Interactive exercises</span></p><h1>6. <span class="is" lang="is">Prófaðu hvað breytist á skjánum</span><span class="en" lang="en">Playground</span></h1>
+<p class="intro"><span class="is" lang="is">Ellefu æfingar. Þú breytir einu gildi og sérð strax hvað breytist á skjánum og í kóðanum.</span><span class="en" lang="en">Change a value and see the result, the Tailwind class, the Bootstrap class and the CSS at the same time. The preview itself uses only native CSS.</span></p>
+<div class="chapter-start is" lang="is"><h2>Um hvað fjallar kaflinn?</h2>
+<p>Hvað færir spjaldið frá næsta spjaldi og hvað færir textann frá rammanum? Hér geturðu reynt hvort tveggja. Byrjaðu á fyrstu þremur æfingunum í röð. Veldu svo þá æfingu sem hjálpar þér að svara næstu spurningu.</p>
+<h3><span>Hvaða grunnþekkingu þarftu að hafa?</span></h3>
+<p>Þú þekkir innra bil og ramma úr kafla 0. Þú þarft hvorki að setja upp forrit né skrifa kóða.</p>
+<h3><span>Hvað munt þú læra í þessum kafla?</span></h3>
+<ul><li>Þú lærir að velja rétta stillingu fyrir bil.</li><li>Þú lærir að stýra röðun og stærð.</li><li>Þú lærir að prófa hvar uppsetning breytist.</li></ul>
+<h3><span>Hugtök sem þú munt kynnast</span></h3>
+<div class="table small"><table><thead><tr><th scope="col">Hugtak</th><th scope="col">Merking</th></tr></thead><tbody><tr><th scope="row">Viðmið</th><td>stærðin sem við berum breytinguna saman við</td></tr><tr><th scope="row">rem</th><td>eining sem miðast við grunnletur, hér 16 pixla</td></tr><tr><th scope="row">px</th><td>CSS-pixill</td></tr><tr><th scope="row">Sýnishorn</th><td>hlutinn á skjánum sem breytist þegar þú velur gildi</td></tr></tbody></table></div>
+<h2>Svona notarðu æfingarnar</h2>
+<p>Við hverja æfingu sérðu sýnishorn og eina eða fleiri stillingar. Sýnið notar venjulegt CSS. Fyrir neðan það geturðu borið saman CSS-regluna og nöfnin sem þú myndir nota í hvorum ramma. Ef bein samsvörun er ekki til útskýrum við hvað þarf að gera sérstaklega.</p>
+<p>Í fyrstu þremur æfingunum miðum við við 16 pixla grunnletur. Taflan sýnir hvernig ólík heiti geta lýst sama bili.</p>
+<div class="table small" role="region" tabindex="0" aria-label="Um hvað fjallar kaflinn?"><table><thead><tr><th scope="col">Bil</th><th scope="col">Tailwind, innra bil</th><th scope="col">Bootstrap í verkefninu, innra bil</th></tr></thead><tbody><tr><th scope="row">1rem eða 16 px</th><td><code>p-4</code></td><td><code>p-3</code></td></tr><tr><th scope="row">1.5rem eða 24 px</th><td><code>p-6</code></td><td><code>p-4</code></td></tr><tr><th scope="row">2rem eða 32 px</th><td><code>p-8</code></td><td><code>p-32</code> með viðbót verkefnisins</td></tr></tbody></table></div>
+<p>Þrep 32 er viðbót í bilatöflu sýningarvefsins. Ef þú notar Bootstrap án þeirrar viðbótar geturðu skrifað <code>padding: 2rem;</code> í eigin CSS.</p></div>
 <section id="p-margin">
-<h2>Margin</h2>
-<p><span class="is" lang="is">Margin er bilið fyrir utan element. Hvíta svæðið er kassinn utan um það.</span><span class="en" lang="en">Margin is the space outside an element. The white area is the box around it.</span></p>
-<div class="experiment" data-experiment="margin"><noscript><p>JavaScript is needed for the experiments. / Æfingarnar þurfa JavaScript.</p></noscript></div>
+<h2><span class="is" lang="is">Ytra bil (margin)</span><span class="en" lang="en">Margin</span></h2>
+<div class="is lesson" lang="is"><h3><span class="step">1</span> <span>Hvað lærirðu í þessari æfingu?</span></h3>
+<p>Í þessari æfingu lærirðu að færa spjald frá jaðri svæðisins sem það er inni í.</p>
+<h3><span class="step">2</span> <span>Hvernig er æfingin sett upp?</span></h3>
+<p>Finndu ytri brún spjaldsins og hvíta flötinn umhverfis það. Fylgstu með vinstri brúninni.</p>
+<div class="experiment" data-experiment="margin"><p>Æfingin sjálf þarf JavaScript. Hér sérðu valkostina í töflu.</p><div class="table small"><table><caption>Margin</caption><thead><tr><th scope="col">Gildi</th><th scope="col">Tailwind</th><th scope="col">Bootstrap</th><th scope="col">CSS</th></tr></thead><tbody><tr><th scope="row">0rem (0 px)</th><td><code>m-0</code></td><td><code>m-0</code></td><td><code>margin: 0rem</code></td></tr><tr><th scope="row">0.25rem (4 px)</th><td><code>m-1</code></td><td><code>m-1</code></td><td><code>margin: 0.25rem</code></td></tr><tr><th scope="row">0.5rem (8 px)</th><td><code>m-2</code></td><td><code>m-2</code></td><td><code>margin: 0.5rem</code></td></tr><tr><th scope="row">1rem (16 px)</th><td><code>m-4</code></td><td><code>m-3</code></td><td><code>margin: 1rem</code></td></tr><tr><th scope="row">1.5rem (24 px)</th><td><code>m-6</code></td><td><code>m-4</code></td><td><code>margin: 1.5rem</code></td></tr><tr><th scope="row">2rem (32 px)</th><td><code>m-8</code></td><td>Enginn samsvarandi klasi í þessum kvarða. Viðbót verkefnisins: <code>m-32</code></td><td><code>margin: 2rem</code></td></tr><tr><th scope="row">3rem (48 px)</th><td><code>m-12</code></td><td><code>m-5</code></td><td><code>margin: 3rem</code></td></tr></tbody></table></div></div>
+<h3><span class="step">3</span> <span>Æfingin skref fyrir skref</span></h3>
+<ol class="steps"><li>Veldu 0rem í <button type="button" class="term" popovertarget="term-margin">Margin</button>.</li><li>Veldu 1rem.</li><li>Veldu 2rem og skoðaðu bilið vinstra megin.</li><li>Veldu „Endurstilla“ þegar þú hefur borið niðurstöðuna saman við skýringuna.</li></ol>
+<h3><span class="step">4</span> <span>Hverju áttu að taka eftir?</span></h3>
+<p>Bilið fer úr 0 í 16 <button type="button" class="term" popovertarget="term-pixel">pixla</button> og síðan í 32 pixla. Skoðaðu hvar ramminn byrjar.</p>
+<h3><span class="step">5</span> <span>Hvað skýrir muninn?</span></h3>
+<p>Margin bætir við bili utan við rammann. Textinn þarf ekki að færast frá innri brún hans.</p>
+<h3><span class="step">6</span> <span>Prófaðu þig</span></h3>
+<p>Hvar myndirðu bæta við plássi fyrir ofan spjald?</p>
+<details class="answer"><summary><span class="when-closed">Sýna svar</span><span class="when-open">Fela svar</span></summary><div class="fold"><p>Með margin-top á spjaldinu. Sú stilling snertir aðeins efri hliðina.</p></div></details></div>
+<div class="en" lang="en"><p>Margin is the space outside an element. The white area is the box around it.</p>
+<div class="experiment" data-experiment="margin"><noscript><p>JavaScript is needed for the experiments. / Æfingarnar þurfa JavaScript.</p></noscript></div></div>
 </section>
 <section id="p-padding">
-<h2>Padding</h2>
-<p><span class="is" lang="is">Padding er bilið inni í elementi, á milli brúnar og innihalds.</span><span class="en" lang="en">Padding is the space inside an element, between the edge and the content.</span></p>
+<h2><span class="is" lang="is">Innra bil (padding)</span><span class="en" lang="en">Padding</span></h2>
+<div class="is lesson" lang="is"><h3><span class="step">1</span> <span>Hvað lærirðu í þessari æfingu?</span></h3>
+<p>Í þessari æfingu lærirðu að greina á milli stærðar innihalds og bilsins í kringum það.</p>
+<h3><span class="step">2</span> <span>Hvernig er æfingin sett upp?</span></h3>
+<p>Ljósi reiturinn með orðinu Emir er innihaldið. Bláa svæðið sýnir <button type="button" class="term" popovertarget="term-padding">innra bilið</button>. Í upphafi er það 1rem.</p>
+<div class="experiment" data-experiment="padding"><p>Æfingin sjálf þarf JavaScript. Hér sérðu valkostina í töflu.</p><div class="table small"><table><caption>Padding</caption><thead><tr><th scope="col">Gildi</th><th scope="col">Tailwind</th><th scope="col">Bootstrap</th><th scope="col">CSS</th></tr></thead><tbody><tr><th scope="row">0rem (0 px)</th><td><code>p-0</code></td><td><code>p-0</code></td><td><code>padding: 0rem</code></td></tr><tr><th scope="row">0.25rem (4 px)</th><td><code>p-1</code></td><td><code>p-1</code></td><td><code>padding: 0.25rem</code></td></tr><tr><th scope="row">0.5rem (8 px)</th><td><code>p-2</code></td><td><code>p-2</code></td><td><code>padding: 0.5rem</code></td></tr><tr><th scope="row">1rem (16 px)</th><td><code>p-4</code></td><td><code>p-3</code></td><td><code>padding: 1rem</code></td></tr><tr><th scope="row">1.5rem (24 px)</th><td><code>p-6</code></td><td><code>p-4</code></td><td><code>padding: 1.5rem</code></td></tr><tr><th scope="row">2rem (32 px)</th><td><code>p-8</code></td><td>Enginn samsvarandi klasi í þessum kvarða. Viðbót verkefnisins: <code>p-32</code></td><td><code>padding: 2rem</code></td></tr><tr><th scope="row">3rem (48 px)</th><td><code>p-12</code></td><td><code>p-5</code></td><td><code>padding: 3rem</code></td></tr></tbody></table></div></div>
+<h3><span class="step">3</span> <span>Æfingin skref fyrir skref</span></h3>
+<ol class="steps"><li>Veldu 0rem í Padding.</li><li>Veldu 3rem og skoðaðu allar fjórar hliðarnar.</li><li>Veldu 1.5rem og lestu bæði klasaheitin.</li><li>Veldu „Endurstilla“ þegar þú hefur borið niðurstöðuna saman við skýringuna.</li></ol>
+<h3><span class="step">4</span> <span>Hverju áttu að taka eftir?</span></h3>
+<p>Bláa svæðið hverfur fyrst og verður síðan 48 pixlar á hverri hlið. Í lokin er það 24 pixlar.</p>
+<h3><span class="step">5</span> <span>Hvað skýrir muninn?</span></h3>
+<p>Í þessu sýni heldur innihaldið stærð sinni og ytri kassinn vex. Ef heildarbreidd væri föst gæti textinn fengið minna pláss.</p>
+<h3><span class="step">6</span> <span>Prófaðu þig</span></h3>
+<p>Hvaða tveir klasar gefa 24 pixla við þetta viðmið?</p>
+<details class="answer"><summary><span class="when-closed">Sýna svar</span><span class="when-open">Fela svar</span></summary><div class="fold"><p>p-6 í Tailwind og p-4 í Bootstrap. Leitaðu að stærðinni í töflunni fremur en að bera saman tölurnar í nöfnunum.</p></div></details></div>
+<div class="en" lang="en"><div class="lesson"><h3><span class="step">1</span> What do you practise here?</h3>
+<p>You practise changing the empty space inside a box. This space is called <button type="button" class="term" popovertarget="term-padding">padding</button>.</p><p>Think of a picture in a frame. The cardboard between the frame and the picture is the padding.</p>
+<h3><span class="step">2</span> What is what on the screen?</h3>
+<dl class="parts"><div><dt>The light box with the word Emir</dt><dd>The content. It never changes size in this exercise.</dd></div><div><dt>The blue area around it</dt><dd>The padding. This is what you change.</dd></div><div><dt>The list named Padding</dt><dd>Here you choose how large the space is. <button type="button" class="term" popovertarget="term-rem">rem</button> is a unit, and the number in brackets is the size in <button type="button" class="term" popovertarget="term-pixel">pixels</button>.</dd></div><div><dt>Tailwind and Bootstrap</dt><dd>The <button type="button" class="term" popovertarget="term-class">class</button> you would write to get this space in each framework.</dd></div><div><dt>Native CSS</dt><dd>The same instruction written in ordinary <button type="button" class="term" popovertarget="term-css">CSS</button>.</dd></div></dl>
+<h3><span class="step">3</span> Do this</h3>
+<ol class="steps"><li>Look at the box before you change anything. The space is <code>1rem</code>, which is 16 pixels.</li><li>Open the list and choose <code>0rem</code>. The blue area disappears.</li><li>Choose <code>3rem</code>. The blue area becomes large on all four sides.</li><li>Choose <code>1.5rem</code> and read the class names. Tailwind says <code>p-6</code> and Bootstrap says <code>p-4</code>.</li><li>Press Reset to go back to the beginning.</li></ol>
 <div class="experiment" data-experiment="padding"><noscript><p>JavaScript is needed for the experiments. / Æfingarnar þurfa JavaScript.</p></noscript></div>
+<h3><span class="step">4</span> What should you notice?</h3>
+<ul><li>The light box with the text always stays the same size. Only the space around it changes.</li><li>The whole box grows, because the padding is part of the box.</li><li>The class names are different, but the CSS below them is the same.</li></ul>
+<h3><span class="step">5</span> Why did it happen?</h3>
+<p>The browser puts the padding between the edge of the box and its content. More padding pushes the edge further away.</p><p>The names differ because the frameworks count in different ways. In Tailwind you multiply the number by 4 pixels: 6 × 4 = 24. In Bootstrap the numbers are steps in a fixed list, and step 4 is 24 pixels.</p>
+<h3><span class="step">6</span> Test yourself</h3>
+<p>Which Tailwind class gives 32 pixels of padding? Work it out first, then check in the exercise.</p><details><summary>Show the answer</summary><div class="fold"><p><code>p-8</code>, because 8 × 4 = 32. Choose <code>2rem</code> to see it. Bootstrap has no ready class for this size.</p></div></details></div></div>
 </section>
 <section id="p-gap">
-<h2>Gap</h2>
-<p><span class="is" lang="is">Gap er bilið á milli barna í Flexbox eða Grid. Það bætir engu við ytri brúnirnar.</span><span class="en" lang="en">Gap is the space between children in Flexbox or Grid. It adds nothing at the outer edges.</span></p>
-<div class="experiment" data-experiment="gap"><noscript><p>JavaScript is needed for the experiments. / Æfingarnar þurfa JavaScript.</p></noscript></div>
+<h2><span class="is" lang="is">Bil á milli hluta (gap)</span><span class="en" lang="en">Gap</span></h2>
+<div class="is lesson" lang="is"><h3><span class="step">1</span> <span>Hvað lærirðu í þessari æfingu?</span></h3>
+<p>Í þessari æfingu lærirðu að auka bilið milli spjalda án þess að bæta bili utan um allan hópinn.</p>
+<h3><span class="step">2</span> <span>Hvernig er æfingin sett upp?</span></h3>
+<p>Skoðaðu tvö samliggjandi spjöld og vinstri jaðar fyrsta spjaldsins.</p>
+<div class="experiment" data-experiment="gap"><p>Æfingin sjálf þarf JavaScript. Hér sérðu valkostina í töflu.</p><div class="table small"><table><caption>Gap</caption><thead><tr><th scope="col">Gildi</th><th scope="col">Tailwind</th><th scope="col">Bootstrap</th><th scope="col">CSS</th></tr></thead><tbody><tr><th scope="row">0rem (0 px)</th><td><code>gap-0</code></td><td><code>gap-0</code></td><td><code>gap: 0rem</code></td></tr><tr><th scope="row">0.25rem (4 px)</th><td><code>gap-1</code></td><td><code>gap-1</code></td><td><code>gap: 0.25rem</code></td></tr><tr><th scope="row">0.5rem (8 px)</th><td><code>gap-2</code></td><td><code>gap-2</code></td><td><code>gap: 0.5rem</code></td></tr><tr><th scope="row">1rem (16 px)</th><td><code>gap-4</code></td><td><code>gap-3</code></td><td><code>gap: 1rem</code></td></tr><tr><th scope="row">1.5rem (24 px)</th><td><code>gap-6</code></td><td><code>gap-4</code></td><td><code>gap: 1.5rem</code></td></tr><tr><th scope="row">2rem (32 px)</th><td><code>gap-8</code></td><td>Enginn samsvarandi klasi í þessum kvarða. Viðbót verkefnisins: <code>gap-32</code></td><td><code>gap: 2rem</code></td></tr><tr><th scope="row">3rem (48 px)</th><td><code>gap-12</code></td><td><code>gap-5</code></td><td><code>gap: 3rem</code></td></tr></tbody></table></div></div>
+<h3><span class="step">3</span> <span>Æfingin skref fyrir skref</span></h3>
+<ol class="steps"><li>Veldu 0rem í Gap.</li><li>Veldu 0.5rem.</li><li>Veldu 1.5rem og berðu saman bilin innan og utan hópsins.</li><li>Veldu „Endurstilla“ þegar þú hefur borið niðurstöðuna saman við skýringuna.</li></ol>
+<h3><span class="step">4</span> <span>Hverju áttu að taka eftir?</span></h3>
+<p>Á milli spjaldanna bætast fyrst 8 og síðan alls 24 pixlar við miðað við upphafið.</p>
+<h3><span class="step">5</span> <span>Hvað skýrir muninn?</span></h3>
+<p>Gap lýsir bilinu milli eininga í hópi. Viðbótarbil við ystu brúnir kemur frá öðrum stillingum.</p>
+<h3><span class="step">6</span> <span>Prófaðu þig</span></h3>
+<p>Hve mörg bil eru milli þriggja spjalda í einni röð?</p>
+<details class="answer"><summary><span class="when-closed">Sýna svar</span><span class="when-open">Fela svar</span></summary><div class="fold"><p>Tvö. Við 24 pixla tekur bilið samtals 48 pixla.</p></div></details></div>
+<div class="en" lang="en"><p>Gap is the space between children in Flexbox or Grid. It adds nothing at the outer edges.</p>
+<div class="experiment" data-experiment="gap"><noscript><p>JavaScript is needed for the experiments. / Æfingarnar þurfa JavaScript.</p></noscript></div></div>
 </section>
 <section id="p-flexbox">
-<h2>Flexbox</h2>
-<p><span class="is" lang="is">Flexbox raðar börnum í eina röð eða dálk. Prófaðu að leyfa fleiri línur þegar þau komast ekki fyrir.</span><span class="en" lang="en">Flexbox places children in one row or column. Try turning on wrapping when they do not fit.</span></p>
-<div class="experiment" data-experiment="flexbox"><noscript><p>JavaScript is needed for the experiments. / Æfingarnar þurfa JavaScript.</p></noscript></div>
+<h2><span class="is" lang="is">Röðun með Flexbox</span><span class="en" lang="en">Flexbox</span></h2>
+<div class="is lesson" lang="is"><h3><span class="step">1</span> <span>Hvað lærirðu í þessari æfingu?</span></h3>
+<p>Í þessari æfingu lærirðu að breyta stefnu raðar og leyfa hlutum að færast í næstu línu.</p>
+<h3><span class="step">2</span> <span>Hvernig er æfingin sett upp?</span></h3>
+<p>Flexbox raðar hlutum eftir einum meginási. Stefna ræður hvort þú lest röðina til hliðar eða ofan frá.</p>
+<div class="experiment" data-experiment="flexbox"><p>Æfingin sjálf þarf JavaScript. Hér sérðu valkostina í töflu.</p><div class="table small"><table><caption>Stefna</caption><thead><tr><th scope="col">Gildi</th><th scope="col">Tailwind</th><th scope="col">Bootstrap</th><th scope="col">CSS</th></tr></thead><tbody><tr><th scope="row">row</th><td><code>flex-row</code></td><td><code>flex-row</code></td><td><code>flex-direction: row</code></td></tr><tr><th scope="row">row-reverse</th><td><code>flex-row-reverse</code></td><td><code>flex-row-reverse</code></td><td><code>flex-direction: row-reverse</code></td></tr><tr><th scope="row">column</th><td><code>flex-col</code></td><td><code>flex-column</code></td><td><code>flex-direction: column</code></td></tr></tbody></table></div><div class="table small"><table><caption>Skipta í fleiri línur</caption><thead><tr><th scope="col">Gildi</th><th scope="col">Tailwind</th><th scope="col">Bootstrap</th><th scope="col">CSS</th></tr></thead><tbody><tr><th scope="row">nowrap</th><td><code>flex-nowrap</code></td><td><code>flex-nowrap</code></td><td><code>flex-wrap: nowrap</code></td></tr><tr><th scope="row">wrap</th><td><code>flex-wrap</code></td><td><code>flex-wrap</code></td><td><code>flex-wrap: wrap</code></td></tr></tbody></table></div></div>
+<h3><span class="step">3</span> <span>Æfingin skref fyrir skref</span></h3>
+<ol class="steps"><li>Veldu row og nowrap.</li><li>Breyttu Stefnu í row-reverse.</li><li>Veldu aftur row og síðan wrap í mjóu sýni.</li><li>Veldu column.</li><li>Veldu „Endurstilla“ þegar þú hefur borið niðurstöðuna saman við skýringuna.</li></ol>
+<h3><span class="step">4</span> <span>Hverju áttu að taka eftir?</span></h3>
+<p>Í öfugri röð skipta endarnir um stað. Þegar wrap er virkt færast hlutir sem komast ekki fyrir niður í næstu línu. Í síðasta skrefinu raðast þeir niður.</p>
+<h3><span class="step">5</span> <span>Hvað skýrir muninn?</span></h3>
+<p>Stefna ræður meginásnum. Wrap gefur leyfi til línuskipta þegar plássið þrýtur.</p>
+<h3><span class="step">6</span> <span>Prófaðu þig</span></h3>
+<p>Af hverju gæti wrap virst áhrifalaust?</p>
+<details class="answer"><summary><span class="when-closed">Sýna svar</span><span class="when-open">Fela svar</span></summary><div class="fold"><p>Ef allir hlutirnir rúmast í einni línu er engin ástæða til að byrja á annarri.</p></div></details></div>
+<div class="en" lang="en"><p>Flexbox places children in one row or column. Try turning on wrapping when they do not fit.</p>
+<div class="experiment" data-experiment="flexbox"><noscript><p>JavaScript is needed for the experiments. / Æfingarnar þurfa JavaScript.</p></noscript></div></div>
 </section>
 <section id="p-grid">
-<h2>CSS Grid</h2>
-<p><span class="is" lang="is">Grid raðar börnum í dálka og raðir á sama tíma.</span><span class="en" lang="en">Grid places children in columns and rows at the same time.</span></p>
-<div class="experiment" data-experiment="grid"><noscript><p>JavaScript is needed for the experiments. / Æfingarnar þurfa JavaScript.</p></noscript></div>
+<h2><span class="is" lang="is">Dálkar í CSS Grid</span><span class="en" lang="en">CSS Grid</span></h2>
+<div class="is lesson" lang="is"><h3><span class="step">1</span> <span>Hvað lærirðu í þessari æfingu?</span></h3>
+<p>Í þessari æfingu lærirðu að skipta sama fleti í jafnbreiða dálka.</p>
+<h3><span class="step">2</span> <span>Hvernig er æfingin sett upp?</span></h3>
+<p>Hver reitur er einn hluti af grind. Fyrsta talan í repeat segir hversu oft dálkurinn er endurtekinn.</p>
+<div class="experiment" data-experiment="grid"><p>Æfingin sjálf þarf JavaScript. Hér sérðu valkostina í töflu.</p><div class="table small"><table><caption>Dálkar</caption><thead><tr><th scope="col">Gildi</th><th scope="col">Tailwind</th><th scope="col">Bootstrap</th><th scope="col">CSS</th></tr></thead><tbody><tr><th scope="row">repeat(1, minmax(0, 1fr))</th><td><code>grid-cols-1</code></td><td>Enginn samsvarandi klasi í þessum kvarða</td><td><code>grid-template-columns: repeat(1, minmax(0, 1fr))</code></td></tr><tr><th scope="row">repeat(2, minmax(0, 1fr))</th><td><code>grid-cols-2</code></td><td>Enginn samsvarandi klasi í þessum kvarða</td><td><code>grid-template-columns: repeat(2, minmax(0, 1fr))</code></td></tr><tr><th scope="row">repeat(3, minmax(0, 1fr))</th><td><code>grid-cols-3</code></td><td>Enginn samsvarandi klasi í þessum kvarða</td><td><code>grid-template-columns: repeat(3, minmax(0, 1fr))</code></td></tr><tr><th scope="row">repeat(4, minmax(0, 1fr))</th><td><code>grid-cols-4</code></td><td>Enginn samsvarandi klasi í þessum kvarða</td><td><code>grid-template-columns: repeat(4, minmax(0, 1fr))</code></td></tr></tbody></table></div></div>
+<h3><span class="step">3</span> <span>Æfingin skref fyrir skref</span></h3>
+<ol class="steps"><li>Veldu einn dálk.</li><li>Veldu tvo dálka.</li><li>Veldu fjóra og skoðaðu breidd fyrsta reitsins.</li><li>Veldu „Endurstilla“ þegar þú hefur borið niðurstöðuna saman við skýringuna.</li></ol>
+<h3><span class="step">4</span> <span>Hverju áttu að taka eftir?</span></h3>
+<p>Reitirnir mjókka eftir því sem fleiri dálkar deila sama rými.</p>
+<h3><span class="step">5</span> <span>Hvað skýrir muninn?</span></h3>
+<p>1fr táknar einn hlut af lausu plássi. minmax(0, 1fr) leyfir dálkinum að mjókka niður í núll. Venjuleg row í Bootstrap notar Flexbox. Sambærilegt útlit getur því byggst á annarri aðferð.</p>
+<h3><span class="step">6</span> <span>Prófaðu þig</span></h3>
+<p>Hvað verður um fjórða spjaldið ef dálkarnir eru þrír og hvert spjald tekur einn reit?</p>
+<details class="answer"><summary><span class="when-closed">Sýna svar</span><span class="when-open">Fela svar</span></summary><div class="fold"><p>Við venjulega röðun færist það fremst í næstu röð.</p></div></details></div>
+<div class="en" lang="en"><p>Grid places children in columns and rows at the same time.</p>
+<div class="experiment" data-experiment="grid"><noscript><p>JavaScript is needed for the experiments. / Æfingarnar þurfa JavaScript.</p></noscript></div></div>
 </section>
 <section id="p-alignment">
-<h2><span class="is" lang="is">Jöfnun</span><span class="en" lang="en">Alignment</span></h2>
-<p><span class="is" lang="is">Í Flexbox-röð færir justify hluti til hliðar og align færir þá upp og niður.</span><span class="en" lang="en">In a Flexbox row, justify moves things sideways and align moves them up and down.</span></p>
-<div class="experiment" data-experiment="alignment"><noscript><p>JavaScript is needed for the experiments. / Æfingarnar þurfa JavaScript.</p></noscript></div>
+<h2><span class="is" lang="is">Jöfnun í röð</span><span class="en" lang="en">Alignment</span></h2>
+<div class="is lesson" lang="is"><h3><span class="step">1</span> <span>Hvað lærirðu í þessari æfingu?</span></h3>
+<p>Í þessari æfingu lærirðu að færa hluti eftir röðinni og þvert á hana.</p>
+<h3><span class="step">2</span> <span>Hvernig er æfingin sett upp?</span></h3>
+<p>Hér liggur röðin frá vinstri til hægri. Gættu þess að laust pláss sé bæði til hliðar og fyrir ofan hlutina.</p>
+<div class="experiment" data-experiment="alignment"><p>Æfingin sjálf þarf JavaScript. Hér sérðu valkostina í töflu.</p><div class="table small"><table><caption>Eftir röðinni</caption><thead><tr><th scope="col">Gildi</th><th scope="col">Tailwind</th><th scope="col">Bootstrap</th><th scope="col">CSS</th></tr></thead><tbody><tr><th scope="row">flex-start</th><td><code>justify-start</code></td><td><code>justify-content-start</code></td><td><code>justify-content: flex-start</code></td></tr><tr><th scope="row">center</th><td><code>justify-center</code></td><td><code>justify-content-center</code></td><td><code>justify-content: center</code></td></tr><tr><th scope="row">flex-end</th><td><code>justify-end</code></td><td><code>justify-content-end</code></td><td><code>justify-content: flex-end</code></td></tr><tr><th scope="row">space-between</th><td><code>justify-between</code></td><td><code>justify-content-between</code></td><td><code>justify-content: space-between</code></td></tr></tbody></table></div><div class="table small"><table><caption>Þvert á röðina</caption><thead><tr><th scope="col">Gildi</th><th scope="col">Tailwind</th><th scope="col">Bootstrap</th><th scope="col">CSS</th></tr></thead><tbody><tr><th scope="row">flex-start</th><td><code>items-start</code></td><td><code>align-items-start</code></td><td><code>align-items: flex-start</code></td></tr><tr><th scope="row">center</th><td><code>items-center</code></td><td><code>align-items-center</code></td><td><code>align-items: center</code></td></tr><tr><th scope="row">flex-end</th><td><code>items-end</code></td><td><code>align-items-end</code></td><td><code>align-items: flex-end</code></td></tr><tr><th scope="row">stretch</th><td><code>items-stretch</code></td><td><code>align-items-stretch</code></td><td><code>align-items: stretch</code></td></tr></tbody></table></div></div>
+<h3><span class="step">3</span> <span>Æfingin skref fyrir skref</span></h3>
+<ol class="steps"><li>Veldu flex-start í báðum listum.</li><li>Veldu center undir „Eftir röðinni“.</li><li>Veldu center undir „Þvert á röðina“.</li><li>Breyttu fyrra valinu í space-between.</li><li>Veldu „Endurstilla“ þegar þú hefur borið niðurstöðuna saman við skýringuna.</li></ol>
+<h3><span class="step">4</span> <span>Hverju áttu að taka eftir?</span></h3>
+<p>Hópurinn færist fyrst að miðju lárétt og svo lóðrétt. Að lokum dreifist lausa plássið milli hlutanna.</p>
+<h3><span class="step">5</span> <span>Hvað skýrir muninn?</span></h3>
+<p>justify-content stýrir dreifingu eftir meginás. align-items stýrir jöfnun þvert á þann ás.</p>
+<h3><span class="step">6</span> <span>Prófaðu þig</span></h3>
+<p>Hvernig færðu hópinn neðst til hægri í þessari röð?</p>
+<details class="answer"><summary><span class="when-closed">Sýna svar</span><span class="when-open">Fela svar</span></summary><div class="fold"><p>Veldu flex-end í báðum listum. Ef röðin verður að dálki skipta ásarnir um hlutverk.</p></div></details></div>
+<div class="en" lang="en"><p>In a Flexbox row, justify moves things sideways and align moves them up and down.</p>
+<div class="experiment" data-experiment="alignment"><noscript><p>JavaScript is needed for the experiments. / Æfingarnar þurfa JavaScript.</p></noscript></div></div>
 </section>
 <section id="p-size">
 <h2><span class="is" lang="is">Breidd og hæð</span><span class="en" lang="en">Width and height</span></h2>
-<p><span class="is" lang="is">Prósentur miðast við elementið utan um. Hvíta svæðið er 9rem á hæð.</span><span class="en" lang="en">Percentages are measured from the element around it. The white area is 9rem high.</span></p>
-<div class="experiment" data-experiment="size"><noscript><p>JavaScript is needed for the experiments. / Æfingarnar þurfa JavaScript.</p></noscript></div>
+<div class="is lesson" lang="is"><h3><span class="step">1</span> <span>Hvað lærirðu í þessari æfingu?</span></h3>
+<p>Í þessari æfingu lærirðu að bera saman hlutfallslega stærð og fasta lengd í <button type="button" class="term" popovertarget="term-rem">rem</button>.</p>
+<h3><span class="step">2</span> <span>Hvernig er æfingin sett upp?</span></h3>
+<p>Hvíta svæðið er 9rem á hæð, eða 144 pixlar við grunnletur sýnisins. Mældu litaða reitinn miðað við það.</p>
+<div class="experiment" data-experiment="size"><p>Æfingin sjálf þarf JavaScript. Hér sérðu valkostina í töflu.</p><div class="table small"><table><caption>Breidd</caption><thead><tr><th scope="col">Gildi</th><th scope="col">Tailwind</th><th scope="col">Bootstrap</th><th scope="col">CSS</th></tr></thead><tbody><tr><th scope="row">25%</th><td><code>w-1/4</code></td><td><code>w-25</code></td><td><code>width: 25%</code></td></tr><tr><th scope="row">50%</th><td><code>w-1/2</code></td><td><code>w-50</code></td><td><code>width: 50%</code></td></tr><tr><th scope="row">75%</th><td><code>w-3/4</code></td><td><code>w-75</code></td><td><code>width: 75%</code></td></tr><tr><th scope="row">100%</th><td><code>w-full</code></td><td><code>w-100</code></td><td><code>width: 100%</code></td></tr><tr><th scope="row">8rem (128 px)</th><td><code>w-32</code></td><td>Enginn samsvarandi klasi í þessum kvarða</td><td><code>width: 8rem</code></td></tr></tbody></table></div><div class="table small"><table><caption>Hæð</caption><thead><tr><th scope="col">Gildi</th><th scope="col">Tailwind</th><th scope="col">Bootstrap</th><th scope="col">CSS</th></tr></thead><tbody><tr><th scope="row">auto</th><td><code>h-auto</code></td><td><code>h-auto</code></td><td><code>height: auto</code></td></tr><tr><th scope="row">50%</th><td><code>h-1/2</code></td><td><code>h-50</code></td><td><code>height: 50%</code></td></tr><tr><th scope="row">100%</th><td><code>h-full</code></td><td><code>h-100</code></td><td><code>height: 100%</code></td></tr><tr><th scope="row">5rem (80 px)</th><td><code>h-20</code></td><td>Enginn samsvarandi klasi í þessum kvarða</td><td><code>height: 5rem</code></td></tr></tbody></table></div></div>
+<h3><span class="step">3</span> <span>Æfingin skref fyrir skref</span></h3>
+<ol class="steps"><li>Veldu 50% breidd.</li><li>Veldu 50% hæð.</li><li>Haltu breiddinni og veldu 5rem hæð.</li><li>Veldu „Endurstilla“ þegar þú hefur borið niðurstöðuna saman við skýringuna.</li></ol>
+<h3><span class="step">4</span> <span>Hverju áttu að taka eftir?</span></h3>
+<p>Hálf hæð gefur 72 pixla. Síðasta val gefur 80 pixla.</p>
+<h3><span class="step">5</span> <span>Hvað skýrir muninn?</span></h3>
+<p>Prósentan miðast hér við hæð ytri reitsins sem er skilgreind fyrir fram. Rem miðast við grunnleturstærð. Fyrir föstu gildin í sýninu getur þurft eigið CSS í Bootstrap.</p>
+<h3><span class="step">6</span> <span>Prófaðu þig</span></h3>
+<p>Hvað gerist við 100% hæð?</p>
+<details class="answer"><summary><span class="when-closed">Sýna svar</span><span class="when-open">Fela svar</span></summary><div class="fold"><p>Reiturinn nýtir alla skilgreinda hæðina, hér 144 pixla.</p></div></details></div>
+<div class="en" lang="en"><p>Percentages are measured from the element around it. The white area is 9rem high.</p>
+<div class="experiment" data-experiment="size"><noscript><p>JavaScript is needed for the experiments. / Æfingarnar þurfa JavaScript.</p></noscript></div></div>
 </section>
 <section id="p-radius">
-<h2>Border radius</h2>
-<p><span class="is" lang="is">Border radius rúnnar hornin.</span><span class="en" lang="en">Border radius rounds the corners.</span></p>
-<div class="experiment" data-experiment="radius"><noscript><p>JavaScript is needed for the experiments. / Æfingarnar þurfa JavaScript.</p></noscript></div>
+<h2><span class="is" lang="is">Ávöl horn (border-radius)</span><span class="en" lang="en">Border radius</span></h2>
+<div class="is lesson" lang="is"><h3><span class="step">1</span> <span>Hvað lærirðu í þessari æfingu?</span></h3>
+<p>Í þessari æfingu lærirðu að stjórna sveigju horna.</p>
+<h3><span class="step">2</span> <span>Hvernig er æfingin sett upp?</span></h3>
+<p>Finndu efra vinstra horn rétthyrningsins. Breidd og hæð haldast óbreyttar.</p>
+<div class="experiment" data-experiment="radius"><p>Æfingin sjálf þarf JavaScript. Hér sérðu valkostina í töflu.</p><div class="table small"><table><caption>Horn</caption><thead><tr><th scope="col">Gildi</th><th scope="col">Tailwind</th><th scope="col">Bootstrap</th><th scope="col">CSS</th></tr></thead><tbody><tr><th scope="row">0</th><td><code>rounded-none</code></td><td><code>rounded-0</code></td><td><code>border-radius: 0</code></td></tr><tr><th scope="row">0.25rem (4 px)</th><td><code>rounded-sm</code></td><td><code>rounded-1</code></td><td><code>border-radius: 0.25rem</code></td></tr><tr><th scope="row">0.375rem (6 px)</th><td><code>rounded-md</code></td><td><code>rounded-2</code></td><td><code>border-radius: 0.375rem</code></td></tr><tr><th scope="row">0.5rem (8 px)</th><td><code>rounded-lg</code></td><td><code>rounded-3</code></td><td><code>border-radius: 0.5rem</code></td></tr><tr><th scope="row">1rem (16 px)</th><td><code>rounded-2xl</code></td><td><code>rounded-4</code></td><td><code>border-radius: 1rem</code></td></tr><tr><th scope="row">2rem (32 px)</th><td><code>rounded-4xl</code></td><td><code>rounded-5</code></td><td><code>border-radius: 2rem</code></td></tr><tr><th scope="row">50rem (800 px)</th><td><code>rounded-full</code></td><td><code>rounded-pill</code></td><td><code>border-radius: 50rem</code></td></tr></tbody></table></div></div>
+<h3><span class="step">3</span> <span>Æfingin skref fyrir skref</span></h3>
+<ol class="steps"><li>Veldu 0 í Horn.</li><li>Veldu 0.5rem.</li><li>Veldu 50rem.</li><li>Veldu „Endurstilla“ þegar þú hefur borið niðurstöðuna saman við skýringuna.</li></ol>
+<h3><span class="step">4</span> <span>Hverju áttu að taka eftir?</span></h3>
+<p>Fyrst er hornið hvasst. Síðan verður það ávalt. Að lokum verða endar langs rétthyrnings hálfhringlaga.</p>
+<h3><span class="step">5</span> <span>Hvað skýrir muninn?</span></h3>
+<p>Vafrinn takmarkar sveigjuna svo hornin skarist ekki. Sýningarvefurinn notar hvöss horn en hér geturðu prófað aðra hönnun.</p>
+<h3><span class="step">6</span> <span>Prófaðu þig</span></h3>
+<p>Verður langur rétthyrningur að hring við mjög hátt gildi?</p>
+<details class="answer"><summary><span class="when-closed">Sýna svar</span><span class="when-open">Fela svar</span></summary><div class="fold"><p>Nei. Til þess þurfa hæð og breidd líka að vera jafnar.</p></div></details></div>
+<div class="en" lang="en"><p>Border radius rounds the corners.</p>
+<div class="experiment" data-experiment="radius"><noscript><p>JavaScript is needed for the experiments. / Æfingarnar þurfa JavaScript.</p></noscript></div></div>
 </section>
 <section id="p-typography">
-<h2><span class="is" lang="is">Leturfræði</span><span class="en" lang="en">Typography</span></h2>
-<p><span class="is" lang="is">Stærð, þykkt og stíll vinna saman að því að sýna hvað skiptir mestu máli.</span><span class="en" lang="en">Size, weight and style work together to show what is most important.</span></p>
-<div class="experiment" data-experiment="typography"><noscript><p>JavaScript is needed for the experiments. / Æfingarnar þurfa JavaScript.</p></noscript></div>
+<h2><span class="is" lang="is">Stærð, þykkt og stíll leturs</span><span class="en" lang="en">Typography</span></h2>
+<div class="is lesson" lang="is"><h3><span class="step">1</span> <span>Hvað lærirðu í þessari æfingu?</span></h3>
+<p>Í þessari æfingu lærirðu að greina hvaða stilling breytir útliti stafa.</p>
+<h3><span class="step">2</span> <span>Hvernig er æfingin sett upp?</span></h3>
+<p>Lestu sömu setninguna eftir hvert skref. Skoðaðu bæði stafina og hvar línan brotnar.</p>
+<div class="experiment" data-experiment="typography"><p>Æfingin sjálf þarf JavaScript. Hér sérðu valkostina í töflu.</p><div class="table small"><table><caption>Stærð</caption><thead><tr><th scope="col">Gildi</th><th scope="col">Tailwind</th><th scope="col">Bootstrap</th><th scope="col">CSS</th></tr></thead><tbody><tr><th scope="row">1rem (16 px)</th><td><code>text-base</code></td><td><code>fs-6</code></td><td><code>font-size: 1rem</code></td></tr><tr><th scope="row">1.25rem (20 px)</th><td><code>text-xl</code></td><td><code>fs-5</code></td><td><code>font-size: 1.25rem</code></td></tr><tr><th scope="row">1.5rem (24 px)</th><td><code>text-2xl</code></td><td><code>fs-4</code></td><td><code>font-size: 1.5rem</code></td></tr><tr><th scope="row">2rem (32 px)</th><td><code>text-[2rem]</code></td><td><code>fs-2</code></td><td><code>font-size: 2rem</code></td></tr><tr><th scope="row">2.25rem (36 px)</th><td><code>text-4xl</code></td><td>Enginn samsvarandi klasi í þessum kvarða</td><td><code>font-size: 2.25rem</code></td></tr></tbody></table></div><div class="table small"><table><caption>Þykkt</caption><thead><tr><th scope="col">Gildi</th><th scope="col">Tailwind</th><th scope="col">Bootstrap</th><th scope="col">CSS</th></tr></thead><tbody><tr><th scope="row">300</th><td><code>font-light</code></td><td><code>fw-light</code></td><td><code>font-weight: 300</code></td></tr><tr><th scope="row">400</th><td><code>font-normal</code></td><td><code>fw-normal</code></td><td><code>font-weight: 400</code></td></tr><tr><th scope="row">600</th><td><code>font-semibold</code></td><td><code>fw-semibold</code></td><td><code>font-weight: 600</code></td></tr><tr><th scope="row">700</th><td><code>font-bold</code></td><td><code>fw-bold</code></td><td><code>font-weight: 700</code></td></tr></tbody></table></div><div class="table small"><table><caption>Stíll</caption><thead><tr><th scope="col">Gildi</th><th scope="col">Tailwind</th><th scope="col">Bootstrap</th><th scope="col">CSS</th></tr></thead><tbody><tr><th scope="row">normal</th><td><code>not-italic</code></td><td><code>fst-normal</code></td><td><code>font-style: normal</code></td></tr><tr><th scope="row">italic</th><td><code>italic</code></td><td><code>fst-italic</code></td><td><code>font-style: italic</code></td></tr></tbody></table></div></div>
+<h3><span class="step">3</span> <span>Æfingin skref fyrir skref</span></h3>
+<ol class="steps"><li>Veldu 1rem, 400 og normal.</li><li>Breyttu aðeins stærð í 2rem.</li><li>Breyttu þykkt í 700.</li><li>Veldu italic.</li><li>Veldu „Endurstilla“ þegar þú hefur borið niðurstöðuna saman við skýringuna.</li></ol>
+<h3><span class="step">4</span> <span>Hverju áttu að taka eftir?</span></h3>
+<p>Stafirnir stækka, verða síðan feitari og að lokum skáletraðir. Línuskipti geta breyst.</p>
+<h3><span class="step">5</span> <span>Hvað skýrir muninn?</span></h3>
+<p>Stærð, þykkt og stíll eru aðskildar stillingar. Niðurstaðan fer líka eftir því hvaða leturgerðir og þykktir eru til. Sumir tilbúnir klasar breyta jafnframt línuhæð eða stærð eftir breidd.</p>
+<h3><span class="step">6</span> <span>Prófaðu þig</span></h3>
+<p>Hvernig færðu upprétt feitt letur án þess að minnka það?</p>
+<details class="answer"><summary><span class="when-closed">Sýna svar</span><span class="when-open">Fela svar</span></summary><div class="fold"><p>Veldu normal undir Stíll og haltu þykktinni 700 og stærðinni óbreyttri.</p></div></details></div>
+<div class="en" lang="en"><p>Size, weight and style work together to show what is most important.</p>
+<div class="experiment" data-experiment="typography"><noscript><p>JavaScript is needed for the experiments. / Æfingarnar þurfa JavaScript.</p></noscript></div></div>
 </section>
 <section id="p-colours">
-<h2><span class="is" lang="is">Litir</span><span class="en" lang="en">Colours</span></h2>
-<p><span class="is" lang="is">Prófaðu liti sýningarinnar og fylgstu með litaskilunum. Hvaða pör er erfitt að lesa?</span><span class="en" lang="en">Try the exhibition's colours and watch the contrast. Which pairs are hard to read?</span></p>
-<div class="experiment" data-experiment="colours"><noscript><p>JavaScript is needed for the experiments. / Æfingarnar þurfa JavaScript.</p></noscript></div>
+<h2><span class="is" lang="is">Litir og læsileiki</span><span class="en" lang="en">Colours</span></h2>
+<div class="is lesson" lang="is"><h3><span class="step">1</span> <span>Hvað lærirðu í þessari æfingu?</span></h3>
+<p>Í þessari æfingu lærirðu að skoða litaskil milli texta og bakgrunns.</p>
+<h3><span class="step">2</span> <span>Hvernig er æfingin sett upp?</span></h3>
+<p>Litaskil lýsa mun á birtu litanna. Hærra hlutfall gefur meiri birtumun. Stillingarnar eru áfram læsilegar þótt sýnið verði erfitt að lesa.</p>
+<div class="experiment" data-experiment="colours"><p>Æfingin sjálf þarf JavaScript. Hér sérðu valkostina í töflu.</p><div class="table small"><table><caption>Bakgrunnur</caption><thead><tr><th scope="col">Gildi</th><th scope="col">Tailwind</th><th scope="col">Bootstrap</th><th scope="col">CSS</th></tr></thead><tbody><tr><th scope="row">ink</th><td><code>bg-ink</code></td><td><code>bg-ink</code></td><td><code>background-color: #1e1a16</code></td></tr><tr><th scope="row">tile</th><td><code>bg-tile</code></td><td><code>bg-tile</code></td><td><code>background-color: #0d4c63</code></td></tr><tr><th scope="row">brick</th><td><code>bg-brick</code></td><td><code>bg-brick</code></td><td><code>background-color: #9f3420</code></td></tr><tr><th scope="row">sash</th><td><code>bg-sash</code></td><td><code>bg-sash</code></td><td><code>background-color: #2f6b52</code></td></tr><tr><th scope="row">robe</th><td><code>bg-robe</code></td><td><code>bg-robe</code></td><td><code>background-color: #b5dd7f</code></td></tr><tr><th scope="row">plaster</th><td><code>bg-plaster</code></td><td><code>bg-plaster</code></td><td><code>background-color: #e4d6b5</code></td></tr><tr><th scope="row">sand</th><td><code>bg-sand</code></td><td><code>bg-sand</code></td><td><code>background-color: #efe6d4</code></td></tr></tbody></table></div><div class="table small"><table><caption>Texti</caption><thead><tr><th scope="col">Gildi</th><th scope="col">Tailwind</th><th scope="col">Bootstrap</th><th scope="col">CSS</th></tr></thead><tbody><tr><th scope="row">sand</th><td><code>text-sand</code></td><td><code>text-sand</code></td><td><code>color: #efe6d4</code></td></tr><tr><th scope="row">ink</th><td><code>text-ink</code></td><td><code>text-ink</code></td><td><code>color: #1e1a16</code></td></tr><tr><th scope="row">brick</th><td><code>text-brick</code></td><td><code>text-brick</code></td><td><code>color: #9f3420</code></td></tr><tr><th scope="row">candle</th><td><code>text-candle</code></td><td><code>text-candle</code></td><td><code>color: #e8cf7a</code></td></tr></tbody></table></div></div>
+<h3><span class="step">3</span> <span>Æfingin skref fyrir skref</span></h3>
+<ol class="steps"><li>Veldu ink sem bakgrunn og sand sem texta.</li><li>Breyttu aðeins bakgrunninum í sand.</li><li>Veldu ink sem textalit.</li><li>Veldu „Endurstilla“ þegar þú hefur borið niðurstöðuna saman við skýringuna.</li></ol>
+<h3><span class="step">4</span> <span>Hverju áttu að taka eftir?</span></h3>
+<p>Þegar báðir litir heita sand hverfa stafirnir í bakgrunninn. Textinn er enn til staðar.</p>
+<h3><span class="step">5</span> <span>Hvað skýrir muninn?</span></h3>
+<p>Sami litur á báðum flötum gefur hlutfallið 1:1. Í Tailwind eru nöfnin valin í @theme. Í Bootstrap útbýr verkefnið sérstaka <button type="button" class="term" popovertarget="term-class">klasa</button> úr litaskrá með verkfæri sem kallast Utilities API.</p>
+<h3><span class="step">6</span> <span>Prófaðu þig</span></h3>
+<p>Hvað gerist ef þú víxlar ink og sand?</p>
+<details class="answer"><summary><span class="when-closed">Sýna svar</span><span class="when-open">Fela svar</span></summary><div class="fold"><p>Birtumunurinn helst sá sami en ljós og dökk svæði skipta um hlutverk.</p></div></details></div>
+<div class="en" lang="en"><p>Try the exhibition's colours and watch the contrast. Which pairs are hard to read?</p>
+<div class="experiment" data-experiment="colours"><noscript><p>JavaScript is needed for the experiments. / Æfingarnar þurfa JavaScript.</p></noscript></div></div>
 </section>
 <section id="p-breakpoints">
-<h2>Responsive breakpoints</h2>
-<p><span class="is" lang="is">Dragðu til að breyta skjábreiddinni. Fjöldi dálka breytist við 768 og 1024 pixla.</span><span class="en" lang="en">Drag to change the screen width. The number of columns changes at 768 and 1024 pixels.</span></p>
-<div class="experiment" data-experiment="breakpoints"><noscript><p>JavaScript is needed for the experiments. / Æfingarnar þurfa JavaScript.</p></noscript></div>
+<h2><span class="is" lang="is">Brotpunktar og breidd glugga</span><span class="en" lang="en">Responsive breakpoints</span></h2>
+<div class="is lesson" lang="is"><h3><span class="step">1</span> <span>Hvað lærirðu í þessari æfingu?</span></h3>
+<p>Í þessari æfingu lærirðu að finna nákvæmlega hvenær röðunin breytist.</p>
+<h3><span class="step">2</span> <span>Hvernig er æfingin sett upp?</span></h3>
+<p>Sleðinn sýnir breidd ímyndaðs glugga. Hann byrjar við 700 pixla. Sýnið notar mörk sýningarverkefnisins. Listarnir sýna líka upphafleg mörk rammanna.</p>
+<div class="experiment" data-experiment="breakpoints"><p>Æfingin sjálf þarf JavaScript. Hér sérðu valkostina í töflu.</p><div class="table small"><table><caption>Sjálfgefin mörk rammanna</caption><thead><tr><th scope="col">Þrep</th><th scope="col">Tailwind</th><th scope="col">Bootstrap</th></tr></thead><tbody><tr><th scope="row">sm</th><td>640 px</td><td>576 px</td></tr><tr><th scope="row">md</th><td>768 px</td><td>768 px</td></tr><tr><th scope="row">lg</th><td>1024 px</td><td>992 px</td></tr><tr><th scope="row">xl</th><td>1280 px</td><td>1200 px</td></tr></tbody></table></div></div>
+<h3><span class="step">3</span> <span>Æfingin skref fyrir skref</span></h3>
+<ol class="steps"><li>Stilltu á 767 pixla.</li><li>Auktu um einn pixil.</li><li>Prófaðu 1000 pixla og berðu saman listana.</li><li>Farðu úr 1023 í 1024 pixla.</li><li>Veldu „Endurstilla“ þegar þú hefur borið niðurstöðuna saman við skýringuna.</li></ol>
+<h3><span class="step">4</span> <span>Hverju áttu að taka eftir?</span></h3>
+<p>Fylgstu með dálkafjölda við 768 og 1024 pixla. Við 1000 pixla eru listarnir ósammála um hvort lg sé virkt.</p>
+<h3><span class="step">5</span> <span>Hvað skýrir muninn?</span></h3>
+<p>Sjálfgefið lg í Bootstrap byrjar við 992 pixla. Hér var það fært í 1024 til samræmis við Tailwind við viðmið verkefnisins.</p>
+<h3><span class="step">6</span> <span>Prófaðu þig</span></h3>
+<p>Hvernig geturðu prófað hvort breytingin hafi tekist?</p>
+<details class="answer"><summary><span class="when-closed">Sýna svar</span><span class="when-open">Fela svar</span></summary><div class="fold"><p>Berðu báða sýningarvefi saman við 1000 pixla. Reglur fyrir lg ættu enn að vera óvirkar í báðum útgáfum.</p></div></details></div>
+<div class="en" lang="en"><p>Drag to change the screen width. The number of columns changes at 768 and 1024 pixels.</p>
+<div class="experiment" data-experiment="breakpoints"><noscript><p>JavaScript is needed for the experiments. / Æfingarnar þurfa JavaScript.</p></noscript></div></div>
 </section>
-<nav class="around" aria-label="Previous and next / Fyrri og næsti"><a href="chapter-5.html"><small><span class="is" lang="is">Fyrri kafli</span><span class="en" lang="en">Previous</span></small> 5. <span class="is" lang="is">Eining fyrir einingu</span><span class="en" lang="en">Component by component</span></a><a href="chapter-7.html"><small><span class="is" lang="is">Næsti kafli</span><span class="en" lang="en">Next</span></small> 7. <span class="is" lang="is">Tailwind og Bootstrap borin saman</span><span class="en" lang="en">Framework comparison</span></a></nav>
+<section id="recap-6" class="is">
+<h2><span class="is" lang="is">Samantekt og spurningar</span><span class="en" lang="en">Samantekt og spurningar</span></h2>
+<div class="is lesson" lang="is"><p>Þú hefur séð að eitt gildi getur átt ólík nöfn. Í næsta kafla skoðum við hvaða mun er raunverulega hægt að mæla.</p>
+<h3><span class="step">1</span> <span>Hvaða bil skilur textann frá rammanum?</span></h3>
+<details class="answer"><summary><span class="when-closed">Sýna svar</span><span class="when-open">Fela svar</span></summary><div class="fold"><p>Innra bil, padding.</p></div></details>
+<h3><span class="step">2</span> <span>Hvaða stilling býr til bil milli reita án þess að bæta við ytri jöðrum?</span></h3>
+<details class="answer"><summary><span class="when-closed">Sýna svar</span><span class="when-open">Fela svar</span></summary><div class="fold"><p>Gap á einingunni sem heldur utan um reitina.</p></div></details>
+<h3><span class="step">3</span> <span>Af hverju er 1000 px gagnlegt próf?</span></h3>
+<details class="answer"><summary><span class="when-closed">Sýna svar</span><span class="when-open">Fela svar</span></summary><div class="fold"><p>Breiddin liggur milli sjálfgefins lg í Bootstrap og lg í þessu verkefni.</p></div></details></div>
+
+</section>
+<nav class="around" aria-label="Previous and next / Fyrri og næsti"><a href="chapter-5.html"><small><span class="is" lang="is">Fyrri kafli</span><span class="en" lang="en">Previous</span></small> 5. <span class="is" lang="is">Tíu hlutar sýningarvefsins bornir saman</span><span class="en" lang="en">Component by component</span></a><a href="chapter-7.html"><small><span class="is" lang="is">Næsti kafli</span><span class="en" lang="en">Next</span></small> 7. <span class="is" lang="is">Hvað segja mælingarnar okkur?</span><span class="en" lang="en">Framework comparison</span></a></nav>
+<div class="term-box" id="term-margin" popover><p><strong><span class="is" lang="is">Margin</span><span class="en" lang="en">Margin</span></strong></p><p><span class="is" lang="is">Auða bilið fyrir utan kassa, á milli hans og þess sem er við hliðina.</span><span class="en" lang="en">The empty space outside a box, between it and its neighbours.</span></p><p><a href="chapter-6.html#p-margin"><span class="is" lang="is">Lesa meira</span><span class="en" lang="en">Read more</span></a></p><button type="button" popovertarget="term-margin" popovertargetaction="hide"><span class="is" lang="is">Loka</span><span class="en" lang="en">Close</span></button></div>
+<div class="term-box" id="term-pixel" popover><p><strong><span class="is" lang="is">Pixill (px)</span><span class="en" lang="en">Pixel (px)</span></strong></p><p><span class="is" lang="is">Litla einingin sem er notuð til að mæla stærðir á skjá.</span><span class="en" lang="en">The small unit used to measure sizes on a screen.</span></p><p><a href="chapter-0.html#s-pixel"><span class="is" lang="is">Lesa meira</span><span class="en" lang="en">Read more</span></a></p><button type="button" popovertarget="term-pixel" popovertargetaction="hide"><span class="is" lang="is">Loka</span><span class="en" lang="en">Close</span></button></div>
+<div class="term-box" id="term-padding" popover><p><strong><span class="is" lang="is">Padding</span><span class="en" lang="en">Padding</span></strong></p><p><span class="is" lang="is">Auða bilið inni í kassa, á milli brúnar og innihalds.</span><span class="en" lang="en">The empty space inside a box, between its edge and its content.</span></p><p><a href="chapter-6.html#p-padding"><span class="is" lang="is">Lesa meira</span><span class="en" lang="en">Read more</span></a></p><button type="button" popovertarget="term-padding" popovertargetaction="hide"><span class="is" lang="is">Loka</span><span class="en" lang="en">Close</span></button></div>
+<div class="term-box" id="term-rem" popover><p><strong><span class="is" lang="is">rem</span><span class="en" lang="en">rem</span></strong></p><p><span class="is" lang="is">Mælieining sem fylgir leturstærð lesandans. 1rem er venjulega 16 pixlar.</span><span class="en" lang="en">A unit that follows the reader's text size. 1rem is normally 16 pixels.</span></p><p><a href="chapter-0.html#s-pixel"><span class="is" lang="is">Lesa meira</span><span class="en" lang="en">Read more</span></a></p><button type="button" popovertarget="term-rem" popovertargetaction="hide"><span class="is" lang="is">Loka</span><span class="en" lang="en">Close</span></button></div>
+<div class="term-box" id="term-class" popover><p><strong><span class="is" lang="is">Klasi</span><span class="en" lang="en">Class</span></strong></p><p><span class="is" lang="is">Nafn sem þú gefur HTML-einingu svo CSS finni hana.</span><span class="en" lang="en">A name you give an element, so that CSS can find it.</span></p><p><a href="chapter-0.html#s-class"><span class="is" lang="is">Lesa meira</span><span class="en" lang="en">Read more</span></a></p><button type="button" popovertarget="term-class" popovertargetaction="hide"><span class="is" lang="is">Loka</span><span class="en" lang="en">Close</span></button></div>
+<div class="term-box" id="term-css" popover><p><strong><span class="is" lang="is">CSS</span><span class="en" lang="en">CSS</span></strong></p><p><span class="is" lang="is">Málið sem ræður hvernig síða lítur út: litir, stærðir og bil.</span><span class="en" lang="en">The language that decides how a page looks: colours, sizes and spacing.</span></p><p><a href="chapter-0.html#s-css"><span class="is" lang="is">Lesa meira</span><span class="en" lang="en">Read more</span></a></p><button type="button" popovertarget="term-css" popovertargetaction="hide"><span class="is" lang="is">Loka</span><span class="en" lang="en">Close</span></button></div>
 </main>
-<nav class="toc" aria-label="On this page / Á þessari síðu"><h2><span class="is" lang="is">Á þessari síðu</span><span class="en" lang="en">On this page</span></h2><ul><li><a href="#p-margin">Margin</a></li><li><a href="#p-padding">Padding</a></li><li><a href="#p-gap">Gap</a></li><li><a href="#p-flexbox">Flexbox</a></li><li><a href="#p-grid">CSS Grid</a></li><li><a href="#p-alignment"><span class="is" lang="is">Jöfnun</span><span class="en" lang="en">Alignment</span></a></li><li><a href="#p-size"><span class="is" lang="is">Breidd og hæð</span><span class="en" lang="en">Width and height</span></a></li><li><a href="#p-radius">Border radius</a></li><li><a href="#p-typography"><span class="is" lang="is">Leturfræði</span><span class="en" lang="en">Typography</span></a></li><li><a href="#p-colours"><span class="is" lang="is">Litir</span><span class="en" lang="en">Colours</span></a></li><li><a href="#p-breakpoints">Responsive breakpoints</a></li></ul></nav>
+<nav class="toc" aria-label="On this page / Á þessari síðu"><h2><span class="is" lang="is">Á þessari síðu</span><span class="en" lang="en">On this page</span></h2><ul><li><a href="#p-margin"><span class="is" lang="is">Ytra bil (margin)</span><span class="en" lang="en">Margin</span></a></li><li><a href="#p-padding"><span class="is" lang="is">Innra bil (padding)</span><span class="en" lang="en">Padding</span></a></li><li><a href="#p-gap"><span class="is" lang="is">Bil á milli hluta (gap)</span><span class="en" lang="en">Gap</span></a></li><li><a href="#p-flexbox"><span class="is" lang="is">Röðun með Flexbox</span><span class="en" lang="en">Flexbox</span></a></li><li><a href="#p-grid"><span class="is" lang="is">Dálkar í CSS Grid</span><span class="en" lang="en">CSS Grid</span></a></li><li><a href="#p-alignment"><span class="is" lang="is">Jöfnun í röð</span><span class="en" lang="en">Alignment</span></a></li><li><a href="#p-size"><span class="is" lang="is">Breidd og hæð</span><span class="en" lang="en">Width and height</span></a></li><li><a href="#p-radius"><span class="is" lang="is">Ávöl horn (border-radius)</span><span class="en" lang="en">Border radius</span></a></li><li><a href="#p-typography"><span class="is" lang="is">Stærð, þykkt og stíll leturs</span><span class="en" lang="en">Typography</span></a></li><li><a href="#p-colours"><span class="is" lang="is">Litir og læsileiki</span><span class="en" lang="en">Colours</span></a></li><li><a href="#p-breakpoints"><span class="is" lang="is">Brotpunktar og breidd glugga</span><span class="en" lang="en">Responsive breakpoints</span></a></li><li class="is"><a href="#recap-6"><span class="is" lang="is">Samantekt og spurningar</span><span class="en" lang="en">Samantekt og spurningar</span></a></li></ul></nav>
 </div>
 </body>
 </html>

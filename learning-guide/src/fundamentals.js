@@ -1,77 +1,7 @@
-// Chapters 1 and 2. Every text is [English, Icelandic].
+// Only the English texts here are shown. The Icelandic ones are in text/chapter-N.is.md.
+// Chapter 2. Every text is [English, Icelandic].
 const TW = "emir-tailwind/";
 const BS = "emir-bootstrap/";
-
-export const frameworks = [
-  {
-    type: "concept", id: "css-framework", title: "CSS framework",
-    definition: ["A CSS framework is a collection of ready-made CSS that you use through class names in your HTML.", "CSS framework er safn af tilbúnu CSS sem þú notar með því að skrifa klasanöfn í HTML-ið."],
-    purpose: ["Every website needs spacing, columns, buttons and layouts that fit all screens. A framework solves these common problems once, so you do not start from nothing each time.", "Allir vefir þurfa bil, dálka, hnappa og útlit sem passar á alla skjái. Framework leysir þessi algengu verkefni einu sinni, svo þú þurfir ekki að byrja frá grunni í hvert skipti."],
-    how: ["You add the framework's CSS file to the page. When an element has a class the framework knows, the browser uses the styles behind it.", "Þú tengir CSS-skrá við síðuna. Þegar element er með klasa sem framework-ið þekkir notar vafrinn stílana á bak við hann."],
-    where: ["The same button link exists in both versions, with different class names.", "Sami hnappur er í báðum útgáfum, með ólíkum klasanöfnum."],
-    code: [[TW + "index.html", 'btn btn-secondary mt-8'], [BS + "index.html", 'btn btn-secondary mt-32']],
-    explain: ["Both lines make the same beige button with 32 pixels of space above it. `btn` and `btn-secondary` come from Bootstrap in one version. In the other we wrote them ourselves with Tailwind.", "Báðar línur búa til sama drapplitaða hnappinn með 32 pixla bili fyrir ofan. `btn` og `btn-secondary` koma frá Bootstrap í annarri útgáfunni. Í hinni skrifuðum við þá sjálf með Tailwind."],
-    mistake: ["Using a framework to avoid learning CSS. When something looks wrong, you need CSS to understand why.", "Að nota framework til að sleppa við að læra CSS. Þegar eitthvað lítur rangt út þarftu að kunna CSS til að skilja ástæðuna."],
-    best: ["Learn the CSS property behind each class you use. The playground in chapter 6 shows both.", "Lærðu hvaða CSS-eigindi er á bak við hvern klasa. Æfingarnar í kafla 6 sýna hvort tveggja."],
-    related: ["html-css-relationship", "utility-first", "component-based"],
-    docs: [["MDN: CSS", "https://developer.mozilla.org/en-US/docs/Web/CSS"], ["Tailwind CSS", "https://tailwindcss.com/docs/styling-with-utility-classes"], ["Bootstrap", "https://getbootstrap.com/docs/5.3/getting-started/introduction/"]],
-  },
-  {
-    type: "concept", id: "html-css-relationship", title: ["HTML, CSS and the framework", "HTML, CSS og framework"],
-    definition: ["HTML says what something is. CSS says how it looks. A framework is only CSS (and sometimes JavaScript) that someone else has written.", "HTML segir hvað hlutur er. CSS segir hvernig hann lítur út. Framework er bara CSS (og stundum JavaScript) sem einhver annar hefur skrifað."],
-    purpose: ["Knowing the border between them tells you where to look when something breaks.", "Ef þú þekkir mörkin á milli þeirra veistu hvar þú átt að leita þegar eitthvað bilar."],
-    how: ["The `class` attribute in HTML connects the two. A CSS rule that starts with a dot, such as `.btn`, applies to every element with that class.", "`class` í HTML tengir þetta tvennt saman. CSS-regla sem byrjar á punkti, til dæmis `.btn`, gildir um öll element með þeim klasa."],
-    where: ["Each page links to one CSS file in its `<head>`.", "Hvor síða tengir við eina CSS-skrá í `<head>`."],
-    code: [[TW + "index.html", '<link rel="stylesheet"'], [TW + "src/input.css", "  .btn-primary {", "  }"]],
-    explain: ["The first line loads the finished CSS. The second example is the rule for the red button: every element with `class=\"btn-primary\"` gets it.", "Fyrri línan sækir tilbúna CSS-ið. Seinna dæmið er reglan fyrir rauða hnappinn: öll element með `class=\"btn-primary\"` fá hana."],
-    mistake: ["Choosing an HTML element because of how it looks. A link that goes somewhere is `<a>`, even when it looks like a button.", "Að velja HTML-element eftir útliti. Tengill sem fer eitthvert er `<a>`, líka þegar hann lítur út eins og hnappur."],
-    best: ["Write meaningful HTML first. Add classes afterwards.", "Skrifaðu fyrst HTML sem hefur merkingu. Bættu svo klösum við."],
-    related: ["css-framework", "utility-class"],
-    docs: [["MDN: class attribute", "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Global_attributes/class"], ["MDN: HTML elements", "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements"]],
-  },
-  {
-    type: "concept", id: "utility-first", title: "Utility-first CSS",
-    definition: ["Utility-first means building a design from many small classes that each do one thing.", "Utility-first þýðir að byggja útlit úr mörgum litlum klösum sem gera hver sinn hlut."],
-    purpose: ["You can style an element without inventing a class name or switching to another file.", "Þú getur stílað element án þess að finna upp klasanafn eða skipta yfir í aðra skrá."],
-    how: ["Each class sets one or a few CSS properties. You read the design directly from the HTML.", "Hver klasi stillir eitt eða fá CSS-eigindi. Þú lest útlitið beint úr HTML-inu."],
-    where: ["This is Tailwind's main method. The step cards show it well.", "Þetta er aðalaðferð Tailwind. Spjöldin með skrefunum sýna hana vel."],
-    code: [[TW + "index.html", '<li class="border-2 border-ink bg-plaster p-6 lg:p-8">', "</li>"]],
-    explain: ["`border-2 border-ink` draws a dark frame that is 2 pixels thick, `bg-plaster` sets the beige background and `p-6` adds 24 pixels of padding. `lg:p-8` raises it to 32 pixels on wide screens.", "`border-2 border-ink` teiknar dökkan ramma sem er 2 pixlar á þykkt, `bg-plaster` setur drapplitaða bakgrunninn og `p-6` bætir við 24 pixla padding. `lg:p-8` hækkar það í 32 pixla á breiðum skjám."],
-    mistake: ["Thinking utilities are the same as inline styles. Utilities also handle hover, focus and screen sizes, and they follow a fixed scale.", "Að halda að utility-klasar séu það sama og inline style. Þeir ráða líka við hover, focus og skjástærðir og fylgja föstum kvarða."],
-    best: ["Keep classes in a steady order, for example layout, spacing, text, colour.", "Hafðu klasana í fastri röð, til dæmis layout, bil, texti, litur."],
-    related: ["component-based", "utility-class"],
-    docs: [["Tailwind: Styling with utility classes", "https://tailwindcss.com/docs/styling-with-utility-classes"]],
-  },
-  {
-    type: "concept", id: "component-based", title: "Component-based styling",
-    definition: ["Component-based styling gives a whole part, such as a card or a button, one class that sets many properties at once.", "Component-based styling gefur heilli einingu, til dæmis spjaldi eða hnappi, einn klasa sem stillir mörg eigindi í einu."],
-    purpose: ["You get a finished part with one word, and it looks the same everywhere.", "Þú færð tilbúna einingu með einu orði og hún lítur eins út alls staðar."],
-    how: ["The framework has already decided the look. You adjust it through variables or extra classes.", "Framework-ið hefur þegar ákveðið útlitið. Þú breytir því með breytum eða viðbótarklösum."],
-    where: ["Bootstrap's `card` holds the same cards. Notice that utilities are used here too.", "`card` í Bootstrap heldur utan um sömu spjöldin. Taktu eftir að hér eru líka notaðir utility-klasar."],
-    code: [[BS + "index.html", '<li class="col">', "</li>"]],
-    explain: ["`card` brings the structure and the frame. `bg-plaster` and `p-4` are utilities that adjust it. `col` belongs to the grid.", "`card` sér um uppbygginguna og rammann. `bg-plaster` og `p-4` eru utility-klasar sem laga það til. `col` tilheyrir grid-kerfinu."],
-    mistake: ["Overriding a component until nothing of the original is left. Then it is only in the way.", "Að yfirskrifa einingu þangað til ekkert er eftir af upprunalega útlitinu. Þá er hún bara fyrir."],
-    best: ["Change the framework's variables first. Override only what they do not reach.", "Breyttu fyrst breytum framework-sins. Yfirskrifaðu aðeins það sem þær ná ekki til."],
-    related: ["utility-first", "bs-components", "bs-customisation"],
-    docs: [["Bootstrap: Cards", "https://getbootstrap.com/docs/5.3/components/card/"]],
-  },
-  {
-    id: "framework-pros-cons", title: ["Advantages and disadvantages", "Kostir og gallar"],
-    blocks: [{ columns: [
-      { title: ["Advantages", "Kostir"], items: [
-        ["Common problems are already solved and tested.", "Algeng vandamál eru þegar leyst og prófuð."],
-        ["Fixed scales for spacing and type keep the design consistent.", "Fastir kvarðar fyrir bil og letur halda útlitinu samræmdu."],
-        ["Others who know the framework understand your code sooner.", "Aðrir sem þekkja framework-ið skilja kóðann þinn fyrr."],
-      ] },
-      { title: ["Disadvantages", "Gallar"], items: [
-        ["You must learn the framework as well as CSS.", "Þú þarft að læra framework-ið til viðbótar við CSS."],
-        ["Visitors may download CSS that the page never uses.", "Gestir gætu sótt CSS sem síðan notar aldrei."],
-        ["A framework's default look can work against your own design.", "Sjálfgefið útlit getur unnið gegn þinni eigin hönnun."],
-        ["Dependencies need updates, and a new version can break something. Chapter 8 has a real example.", "Pakka þarf að uppfæra og ný útgáfa getur skemmt eitthvað. Í kafla 8 er raunverulegt dæmi."],
-      ] },
-    ] }],
-  },
-];
 
 export const environment = [
   {

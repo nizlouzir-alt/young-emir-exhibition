@@ -1,3 +1,4 @@
+// Only the English texts here are shown. The Icelandic ones are in text/chapter-N.is.md.
 // Chapter 5. Every text is [English, Icelandic].
 const TW = "emir-tailwind/index.html";
 const BS = "emir-bootstrap/index.html";

@@ -1,36 +1,15 @@
-// What each concept in chapters 1-4 is about: the box at the top of the
+// Only the English texts here are shown. The Icelandic ones are in text/chapter-N.is.md.
+// What each concept in chapters 2-4 is about: the box at the top of the
 // concept, what it shows, and the words that are marked in the code.
 //   about: one plain sentence
 //   show:  images: [file, alt, caption], or flow: steps, or tree, or swatches
 //   mark:  words marked yellow in the code example
-const button = ["show-button.jpg", "Beige button with a frame around it"];
 const card = ["show-card.jpg", "Three cards with a frame around the first one"];
 const buttons = ["show-buttons.jpg", "A red button and a text button with frames around them"];
 const phone = ["show-phone.jpg", "On a phone the text and the painting are below each other", ["Phone, 375 pixels: one column", "Sími, 375 pixlar: einn dálkur"]];
 const wide = ["show-wide.jpg", "On a wide screen the text and the painting are side by side", ["Wide screen, 1280 pixels: two columns", "Breiður skjár, 1280 pixlar: tveir dálkar"]];
 
 export default {
-  // ---------- Chapter 1 ----------
-  "css-framework": {
-    about: ["What a CSS framework does for you. Look at the framed button: we did not write its colour and shape for this one place. Two class names bring them.", "Hvað CSS framework gerir fyrir þig. Horfðu á hnappinn í rammanum: litur hans og lögun voru ekki skrifuð sérstaklega fyrir þennan stað. Tvö klasanöfn sjá um það."],
-    show: { images: [[...button, ["The button that both code examples below create", "Hnappurinn sem bæði kóðadæmin hér fyrir neðan búa til"]]] },
-    mark: ["btn", "btn-secondary"],
-  },
-  "html-css-relationship": {
-    about: ["How a class name in the HTML turns into a look on the screen.", "Hvernig klasanafn í HTML verður að útliti á skjánum."],
-    show: { flow: [["HTML: `class=\"btn-primary\"`", "HTML: `class=\"btn-primary\"`"], ["CSS: the rule `.btn-primary`", "CSS: reglan `.btn-primary`"], ["Screen: a red button", "Skjárinn: rauður hnappur"]] },
-    mark: ["css/styles.css", ".btn-primary"],
-  },
-  "utility-first": {
-    about: ["The method of building one card from many small classes. Each marked class changes one thing you can see on the framed card.", "Aðferðin að byggja eitt spjald úr mörgum litlum klösum. Hver merktur klasi breytir einu atriði sem þú sérð á spjaldinu í rammanum."],
-    show: { images: [[...card, ["A dark frame, beige background and space inside, all from small classes", "Dökkur rammi, drapplitaður bakgrunnur og bil að innan, allt úr litlum klösum"]]] },
-    mark: ["border-2", "border-ink", "bg-plaster", "p-6", "lg:p-8"],
-  },
-  "component-based": {
-    about: ["The opposite method: one class, `card`, creates most of the same card.", "Hin aðferðin: einn klasi, `card`, býr til mest af sama spjaldinu."],
-    show: { images: [[...card, ["The same card as before, now made with Bootstrap's `card`", "Sama spjald og áðan, nú gert með `card` úr Bootstrap"]]] },
-    mark: ["card"],
-  },
   // ---------- Chapter 2 ----------
   "project-structure": {
     about: ["How the project's folders are arranged, and how a page finds a picture in another folder.", "Hvernig möppum verkefnisins er raðað og hvernig síða finnur mynd í annarri möppu."],

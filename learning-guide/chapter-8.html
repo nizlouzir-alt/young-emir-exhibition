@@ -11,6 +11,7 @@
 <script src="js/language.js"></script>
 <script src="js/search-index.js" defer></script>
 <script src="js/guide.js" defer></script>
+<script src="js/examples.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#content"><span class="is" lang="is">Beint í efni</span><span class="en" lang="en">Skip to content</span></a>
@@ -27,10 +28,11 @@
 <div class="layout">
 <nav class="chapters" aria-label="Chapters / Kaflar">
 <details open data-chapters><summary><span class="is" lang="is">Kaflar</span><span class="en" lang="en">Chapters</span></summary>
-<h2><span class="is" lang="is">Tæknilegar útskýringar</span><span class="en" lang="en">Technical explanations</span></h2><ul><li><a href="chapter-1.html">1. CSS frameworks</a></li><li><a href="chapter-2.html">2. <span class="is" lang="is">Þróunarumhverfi</span><span class="en" lang="en">Development environment</span></a></li><li><a href="chapter-3.html">3. Tailwind CSS</a></li><li><a href="chapter-4.html">4. Bootstrap</a></li></ul>
-<h2><span class="is" lang="is">Samanburður á útfærslum</span><span class="en" lang="en">Comparison</span></h2><ul><li><a href="chapter-5.html">5. <span class="is" lang="is">Eining fyrir einingu</span><span class="en" lang="en">Component by component</span></a></li><li><a href="chapter-7.html">7. <span class="is" lang="is">Tailwind og Bootstrap borin saman</span><span class="en" lang="en">Framework comparison</span></a></li></ul>
-<h2><span class="is" lang="is">Gagnvirkar æfingar</span><span class="en" lang="en">Interactive exercises</span></h2><ul><li><a href="chapter-6.html">6. <span class="is" lang="is">Æfingar</span><span class="en" lang="en">Playground</span></a></li></ul>
-<h2><span class="is" lang="is">Samantekt</span><span class="en" lang="en">Summary</span></h2><ul><li><a href="chapter-8.html" aria-current="page">8. <span class="is" lang="is">Lærdómur</span><span class="en" lang="en">Lessons learned</span></a></li></ul>
+<h2><span class="is" lang="is">Byrjaðu hér</span><span class="en" lang="en">Start here</span></h2><ul><li><a href="chapter-0.html">0. <span class="is" lang="is">Úr hverju er vefsíða gerð?</span><span class="en" lang="en">What is a web page made of?</span></a></li></ul>
+<h2><span class="is" lang="is">Tæknilegar útskýringar</span><span class="en" lang="en">Technical explanations</span></h2><ul><li><a href="chapter-1.html">1. <span class="is" lang="is">Tvær leiðir til að gefa spjaldi útlit</span><span class="en" lang="en">CSS frameworks</span></a></li><li><a href="chapter-2.html">2. <span class="is" lang="is">Frá verkefnamöppu að vefsíðu</span><span class="en" lang="en">Development environment</span></a></li><li><a href="chapter-3.html">3. <span class="is" lang="is">Hvernig varð sýningarvefurinn til með Tailwind CSS?</span><span class="en" lang="en">Tailwind CSS</span></a></li><li><a href="chapter-4.html">4. <span class="is" lang="is">Hvernig varð sami vefur til með Bootstrap?</span><span class="en" lang="en">Bootstrap</span></a></li></ul>
+<h2><span class="is" lang="is">Samanburður á útfærslum</span><span class="en" lang="en">Comparison</span></h2><ul><li><a href="chapter-5.html">5. <span class="is" lang="is">Tíu hlutar sýningarvefsins bornir saman</span><span class="en" lang="en">Component by component</span></a></li><li><a href="chapter-7.html">7. <span class="is" lang="is">Hvað segja mælingarnar okkur?</span><span class="en" lang="en">Framework comparison</span></a></li></ul>
+<h2><span class="is" lang="is">Gagnvirkar æfingar</span><span class="en" lang="en">Interactive exercises</span></h2><ul><li><a href="chapter-6.html">6. <span class="is" lang="is">Prófaðu hvað breytist á skjánum</span><span class="en" lang="en">Playground</span></a></li></ul>
+<h2><span class="is" lang="is">Samantekt</span><span class="en" lang="en">Summary</span></h2><ul><li><a href="chapter-8.html" aria-current="page">8. <span class="is" lang="is">Hvað lærðist við gerð vefjanna?</span><span class="en" lang="en">Lessons learned</span></a></li></ul>
 <h2><span class="is" lang="is">Verkefnið</span><span class="en" lang="en">The project</span></h2><ul><li><a href="../"><span class="is" lang="is">Yfirlit</span><span class="en" lang="en">Project overview</span></a></li><li><a href="../emir-tailwind/">The Young Emir – Tailwind</a></li><li><a href="../emir-bootstrap/">The Young Emir – Bootstrap</a></li></ul>
 </details>
 <script>
@@ -40,26 +42,95 @@ if (!matchMedia("(min-width: 64rem)").matches) document.querySelector("[data-cha
 </script>
 </nav>
 <main id="content">
-<p class="group"><span class="is" lang="is">Samantekt</span><span class="en" lang="en">Summary</span></p><h1>8. <span class="is" lang="is">Lærdómur</span><span class="en" lang="en">Lessons learned</span></h1>
+<p class="group"><span class="is" lang="is">Samantekt</span><span class="en" lang="en">Summary</span></p><h1>8. <span class="is" lang="is">Hvað lærðist við gerð vefjanna?</span><span class="en" lang="en">Lessons learned</span></h1>
 <p class="intro"><span class="is" lang="is">Vandamál sem komu upp í þessu verkefni og í Sila-verkefninu sem grunnurinn kemur úr, og hvernig þau voru leyst.</span><span class="en" lang="en">Problems that came up in this project, and in the Sila project whose structure it is built on, and how they were solved.</span></p>
+<div class="chapter-start is" lang="is"><h2>Um hvað fjallar kaflinn?</h2>
+<p>Hnappur getur litið vel út á mynd en fengið tvo ramma þegar þú velur hann með lyklaborði. Þess vegna skiptir máli hvernig þú prófar vefinn. Hér skoðum við vandamál úr sýningarverkefninu og vinnunni við Sila sem það byggir á.</p>
+<h3><span>Hvaða grunnþekkingu þarftu að hafa?</span></h3>
+<p>Rifjaðu upp fókus, breytur og brotpunkta úr köflum 3 og 4. Lestu fyrst lýsinguna á vandanum og skoðaðu kóðann á eftir.</p>
+<h3><span>Hvað munt þú læra í þessum kafla?</span></h3>
+<ul><li>Þú lærir að greina einkenni frá orsök.</li><li>Þú lærir að velja próf sem sýnir hvort lagfæring virkar.</li><li>Þú lærir að greina á milli þess sem var gert og tillagna að úrbótum.</li></ul>
+<h3><span>Hugtök sem þú munt kynnast</span></h3>
+<div class="table small"><table><thead><tr><th scope="col">Hugtak</th><th scope="col">Merking</th></tr></thead><tbody><tr><th scope="row">Útgáfunúmer</th><td>auðkenni á tiltekinni gerð hugbúnaðar</td></tr><tr><th scope="row">Erfðir</th><td>þegar stilling færist frá ytri einingu til innri einingar</td></tr><tr><th scope="row">Aðgengispróf</th><td>athugun á því hvort fólk geti skynjað efni og notað viðmót</td></tr></tbody></table></div>
+<h2>Hvernig lesum við dæmin?</h2>
+<p>Fyrst er lýst því sem kom upp og hvernig brugðist var við því. Undir „Prófaðu sjálf eða sjálfur“ eru tillögur að því hvernig þú getur kannað niðurstöðuna. Þær eru aðskildar frá frásögninni af verkefninu.</p>
+<div class="live" data-live="problems" hidden>
+<p>Veldu vandamál og skoðaðu það í fjórum skrefum. Reyndu að giska á lausnina áður en þú ýtir á „Næsta skref“.</p>
+<div class="choices" role="group" aria-label="Veldu vandamál"><button type="button" data-choose="l-sass" aria-pressed="true">Þegar útgáfur verkfæra passa ekki saman</button><button type="button" data-choose="l-breakpoints" aria-pressed="false">Sama heiti en ólík breidd</button><button type="button" data-choose="l-focus" aria-pressed="false">Tvær útlínur á sama hnappi</button><button type="button" data-choose="l-font" aria-pressed="false">Af hverju breyttist letur spurningarinnar?</button><button type="button" data-choose="l-status" aria-pressed="false">Hvernig fær skjálesari að vita að textinn breyttist?</button><button type="button" data-choose="l-jump" aria-pressed="false">Af hverju færðist textinn meðan síðan opnaðist?</button></div>
+<div data-panel="l-sass"><ol class="path">
+<li><strong>Aðstæður.</strong><p>Sass les stílskrárnar áður en þær verða að CSS. Fall er nafngreind aðgerð. Hér snýst ágreiningurinn um aðgerðir sem lesa litagildi.</p></li>
+<li><strong>Skýring.</strong><p>Í upphaflegu verkefnalýsingunni er vandinn rakinn til þess hvernig Bootstrap 5.3.9 notar föllin <code>red()</code>, <code>green()</code> og <code>blue()</code>. Þetta var staðfest með prófun 29. desember 2026. Sass 2.3.0 þekkir ekki lengur <code>red()</code> sem fall og vinnslan stöðvaðist með villunni <code>Undefined operation &quot;red(#9f3420) &gt; 0&quot;</code>.</p></li>
+<li><strong>Úrbót.</strong><p>Í verkefninu var Sass fest í útgáfu 1.78.0.</p></li>
+<li><strong>Prófun.</strong><p>Finndu útgáfunúmerið í package.json og berðu saman við læstu útgáfuna í package-lock.json. Staðfestu útgáfu sem var í notkun þegar villan kom upp í vinnsluskrá.</p></li></ol>
+<p><a href="#l-sass">Lesa allt um þetta vandamál</a></p></div>
+<div data-panel="l-breakpoints" hidden><ol class="path">
+<li><strong>Aðstæður.</strong><p>Þegar tvær síður breytast á ólíkum tíma getur munurinn farið fram hjá þér ef þú prófar aðeins mjög mjóan og mjög breiðan glugga.</p></li>
+<li><strong>Skýring.</strong><p><code>lg</code> byrjar við 992 pixla í Bootstrap en 1024 í Tailwind. Síðurnar hefðu litið ólíkt út þar á milli.</p></li>
+<li><strong>Úrbót.</strong><p>Bootstrap fékk sömu tölur og Tailwind, í einum Sass-lista.</p></li>
+<li><strong>Prófun.</strong><p>Berðu saman 991, 992, 1023 og 1024 <button type="button" class="term" popovertarget="term-pixel">pixla</button>. Athugaðu nákvæmlega hvenær valmyndarhnappurinn hverfur.</p></li></ol>
+<p><a href="#l-breakpoints">Lesa allt um þetta vandamál</a></p></div>
+<div data-panel="l-focus" hidden><ol class="path">
+<li><strong>Aðstæður.</strong><p>Outline teiknar útlínu. Box-shadow getur líka líkst útlínu ef skugginn dreifist jafnt kringum hnappinn.</p></li>
+<li><strong>Skýring.</strong><p>Bootstrap bætti við annarri útlínu. Þegar hnappur fékk fókus birtust líka litirnir sem áttu að sjást þegar bendillinn fór yfir hann.</p></li>
+<li><strong>Úrbót.</strong><p>Við töldum upp einingarnar sem áttu að fá sömu útlínu og fjarlægðum aukaskuggann.</p></li>
+<li><strong>Prófun.</strong><p>Notaðu Tab og síðan Shift+Tab. Á hverju skrefi á ein greinileg útlína að sýna hvar þú ert, líka á dökkum fleti.</p></li></ol>
+<p><a href="#l-focus">Lesa allt um þetta vandamál</a></p></div>
+<div data-panel="l-font" hidden><ol class="path">
+<li><strong>Aðstæður.</strong><p>Ytri fyrirsögnin og hnappurinn inni í henni geta deilt leturgerð vegna erfða. Sérstök regla á hnappinum getur breytt henni.</p></li>
+<li><strong>Skýring.</strong><p>Í Bootstrap er spurningahnappurinn inni í fyrirsögn, svo hann erfði fyrirsagnaletrið.</p></li>
+<li><strong>Úrbót.</strong><p>Hnappurinn fékk meginmálsletrið aftur.</p></li>
+<li><strong>Prófun.</strong><p>Berðu letur spurningar saman við meginmál og fyrirsögn. Skoðaðu síðan opna og lokaða spurningu.</p></li></ol>
+<p><a href="#l-font">Lesa allt um þetta vandamál</a></p></div>
+<div data-panel="l-status" hidden><ol class="path">
+<li><strong>Aðstæður.</strong><p>Myndatextinn stendur inni í figcaption. Innri span-eining afmarkar nákvæmlega orðin sem uppfærast. Hlutverkið status gefur hjálpartækjum til kynna að breytingin skipti máli.</p></li>
+<li><strong>Skýring.</strong><p>Textinn undir nærmyndinni breytist, svo <code>role=&quot;status&quot;</code> var sett beint á <code>&lt;figcaption&gt;</code>. Sú <button type="button" class="term" popovertarget="term-element">HTML-eining</button> má ekki hafa það hlutverk.</p></li>
+<li><strong>Úrbót.</strong><p>Hlutverkið fór á <code>&lt;span&gt;</code> inni í <code>&lt;figcaption&gt;</code>.</p></li>
+<li><strong>Prófun.</strong><p>Veldu aðra nærmynd með skjálesara í gangi. Athugaðu hvort nýi textinn heyrist án þess að þú þurfir að færa fókusinn.</p></li></ol>
+<p><a href="#l-status">Lesa allt um þetta vandamál</a></p></div>
+<div data-panel="l-jump" hidden><ol class="path">
+<li><strong>Aðstæður.</strong><p>Ef sýnilegur listi lokast skyndilega losnar plássið sem hann tók. Efnið fyrir neðan færist þá upp.</p></li>
+<li><strong>Skýring.</strong><p>Í síma birtist kaflalistinn opinn og JavaScript lokaði honum augnabliki síðar. Allur textinn hoppaði upp.</p></li>
+<li><strong>Úrbót.</strong><p>Stuttur JavaScript-kóði beint á eftir listanum lokar honum áður en síðan er teiknuð.</p></li>
+<li><strong>Prófun.</strong><p>Opnaðu námsvefinn í mjóum glugga. Endurhladdu og fylgstu með fyrsta augnablikinu. Athugaðu líka hvort hægt sé að opna listann á eftir.</p></li></ol>
+<p><a href="#l-jump">Lesa allt um þetta vandamál</a></p></div>
+<p class="step-controls"><button type="button" data-next>Næsta skref</button> <span role="status" data-status></span></p>
+</div></div>
 <section id="l-sass">
-<h2><span class="is" lang="is">Bootstrap og nýjasta Sass</span><span class="en" lang="en">Bootstrap and the newest Sass</span></h2>
-<p><span class="is" lang="is">Vandamál: Nýjasta Sass er útgáfa 2, en Bootstrap 5.3.9 notar föllin <code>red()</code>, <code>green()</code> og <code>blue()</code> sem Sass 2 fjarlægði.</span><span class="en" lang="en">Problem: the newest Sass is version 2, but Bootstrap 5.3.9 uses the functions <code>red()</code>, <code>green()</code> and <code>blue()</code>, which Sass 2 removed.</span></p>
-<p><span class="is" lang="is">Lausn: Við notum Sass 1.78.0, sömu útgáfu og Bootstrap er sjálft þróað með.</span><span class="en" lang="en">Solution: we use Sass 1.78.0, the same version Bootstrap itself is developed with.</span></p>
+<h2><span class="is" lang="is">Þegar útgáfur verkfæra passa ekki saman</span><span class="en" lang="en">Bootstrap and the newest Sass</span></h2>
+<div class="is lesson" lang="is"><p>Sass les stílskrárnar áður en þær verða að CSS. Fall er nafngreind aðgerð. Hér snýst ágreiningurinn um aðgerðir sem lesa litagildi.</p>
+<h3><span>Hvað kom upp?</span></h3>
+<p>Í upphaflegu verkefnalýsingunni er vandinn rakinn til þess hvernig Bootstrap 5.3.9 notar föllin <code>red()</code>, <code>green()</code> og <code>blue()</code>. Þetta var staðfest með prófun 29. desember 2026. Sass 2.3.0 þekkir ekki lengur <code>red()</code> sem fall og vinnslan stöðvaðist með villunni <code>Undefined operation &quot;red(#9f3420) &gt; 0&quot;</code>.</p>
+<h3><span>Hvernig var það leyst?</span></h3>
+<p>Í verkefninu var Sass fest í útgáfu 1.78.0.</p>
 <div class="code">
-<div class="code-bar"><span class="tag bootstrap">Bootstrap</span><span class="file">emir-bootstrap/package.json</span><button type="button" data-copy><span class="is" lang="is">Afrita</span><span class="en" lang="en">Copy</span></button></div>
+<div class="code-bar"><span class="tag bootstrap">Bootstrap</span><span class="file">emir-bootstrap/package.json</span><button type="button" data-copy>Afrita</button></div>
 <pre role="group" tabindex="0" aria-label="emir-bootstrap/package.json"><code><span class="hljs-attr">&quot;devDependencies&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
   <span class="hljs-attr">&quot;sass&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-string">&quot;1.78.0&quot;</span>
 <span class="hljs-punctuation">}</span></code></pre>
 </div>
-<p><span class="is" lang="is">Lærdómur: Nýjasta útgáfan er ekki alltaf sú rétta. Pakkarnir þurfa að passa saman.</span><span class="en" lang="en">Lesson: the newest version is not always the right one. The packages must fit together.</span></p>
+<h3><span>Hvað má læra af þessu?</span></h3>
+<p>Nýjasta útgáfan er ekki alltaf sú rétta. Pakkarnir þurfa að passa saman.</p>
+<h3><span>Prófaðu sjálf eða sjálfur</span></h3>
+<p>Finndu útgáfunúmerið í package.json og berðu saman við læstu útgáfuna í package-lock.json. Staðfestu útgáfu sem var í notkun þegar villan kom upp í vinnsluskrá.</p></div>
+<div class="en" lang="en"><p>Problem: the newest Sass is version 2, but Bootstrap 5.3.9 uses the functions <code>red()</code>, <code>green()</code> and <code>blue()</code>, which Sass 2 removed.</p>
+<p>Solution: we use Sass 1.78.0, the same version Bootstrap itself is developed with.</p>
+<div class="code">
+<div class="code-bar"><span class="tag bootstrap">Bootstrap</span><span class="file">emir-bootstrap/package.json</span><button type="button" data-copy>Copy</button></div>
+<pre role="group" tabindex="0" aria-label="emir-bootstrap/package.json"><code><span class="hljs-attr">&quot;devDependencies&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">&quot;sass&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-string">&quot;1.78.0&quot;</span>
+<span class="hljs-punctuation">}</span></code></pre>
+</div>
+<p>Lesson: the newest version is not always the right one. The packages must fit together.</p></div>
 </section>
 <section id="l-breakpoints">
-<h2><span class="is" lang="is">Breakpoints voru ólík</span><span class="en" lang="en">The breakpoints were different</span></h2>
-<p><span class="is" lang="is">Vandamál: <code>lg</code> byrjar við 992 pixla í Bootstrap en 1024 í Tailwind. Síðurnar hefðu litið ólíkt út þar á milli.</span><span class="en" lang="en">Problem: <code>lg</code> starts at 992 pixels in Bootstrap and 1024 in Tailwind. The pages would have looked different in between.</span></p>
-<p><span class="is" lang="is">Lausn: Bootstrap fékk sömu tölur og Tailwind, í einum Sass-lista.</span><span class="en" lang="en">Solution: Bootstrap got the same numbers as Tailwind, in one Sass list.</span></p>
+<h2><span class="is" lang="is">Sama heiti en ólík breidd</span><span class="en" lang="en">The breakpoints were different</span></h2>
+<div class="is lesson" lang="is"><p>Þegar tvær síður breytast á ólíkum tíma getur munurinn farið fram hjá þér ef þú prófar aðeins mjög mjóan og mjög breiðan glugga.</p>
+<h3><span>Hvað kom upp?</span></h3>
+<p><code>lg</code> byrjar við 992 pixla í Bootstrap en 1024 í Tailwind. Síðurnar hefðu litið ólíkt út þar á milli.</p>
+<h3><span>Hvernig var það leyst?</span></h3>
+<p>Bootstrap fékk sömu tölur og Tailwind, í einum Sass-lista.</p>
 <div class="code">
-<div class="code-bar"><span class="tag bootstrap">Bootstrap</span><span class="file">emir-bootstrap/scss/_tokens.scss</span><button type="button" data-copy><span class="is" lang="is">Afrita</span><span class="en" lang="en">Copy</span></button></div>
+<div class="code-bar"><span class="tag bootstrap">Bootstrap</span><span class="file">emir-bootstrap/scss/_tokens.scss</span><button type="button" data-copy>Afrita</button></div>
 <pre role="group" tabindex="0" aria-label="emir-bootstrap/scss/_tokens.scss"><code><span class="hljs-variable">$grid-breakpoints</span>: (
   xs: <span class="hljs-number">0</span>,
   sm: <span class="hljs-number">640px</span>,
@@ -69,14 +140,34 @@ if (!matchMedia("(min-width: 64rem)").matches) document.querySelector("[data-cha
   xxl: <span class="hljs-number">1536px</span>
 );</code></pre>
 </div>
-<p><span class="is" lang="is">Lærdómur: Ákveddu sameiginlegar reglur áður en þú berð saman. Annars ertu bara að mæla sjálfgefnar stillingar.</span><span class="en" lang="en">Lesson: decide the shared rules before you compare. Otherwise you are measuring default settings.</span></p>
+<h3><span>Hvað má læra af þessu?</span></h3>
+<p>Ákveddu sameiginlegar reglur áður en þú berð saman. Annars ertu bara að mæla sjálfgefnar stillingar.</p>
+<h3><span>Prófaðu sjálf eða sjálfur</span></h3>
+<p>Berðu saman 991, 992, 1023 og 1024 <button type="button" class="term" popovertarget="term-pixel">pixla</button>. Athugaðu nákvæmlega hvenær valmyndarhnappurinn hverfur.</p></div>
+<div class="en" lang="en"><p>Problem: <code>lg</code> starts at 992 pixels in Bootstrap and 1024 in Tailwind. The pages would have looked different in between.</p>
+<p>Solution: Bootstrap got the same numbers as Tailwind, in one Sass list.</p>
+<div class="code">
+<div class="code-bar"><span class="tag bootstrap">Bootstrap</span><span class="file">emir-bootstrap/scss/_tokens.scss</span><button type="button" data-copy>Copy</button></div>
+<pre role="group" tabindex="0" aria-label="emir-bootstrap/scss/_tokens.scss"><code><span class="hljs-variable">$grid-breakpoints</span>: (
+  xs: <span class="hljs-number">0</span>,
+  sm: <span class="hljs-number">640px</span>,
+  md: <span class="hljs-number">768px</span>,
+  lg: <span class="hljs-number">1024px</span>,
+  xl: <span class="hljs-number">1280px</span>,
+  xxl: <span class="hljs-number">1536px</span>
+);</code></pre>
+</div>
+<p>Lesson: decide the shared rules before you compare. Otherwise you are measuring default settings.</p></div>
 </section>
 <section id="l-focus">
-<h2><span class="is" lang="is">Tveir focus-hringir í Bootstrap</span><span class="en" lang="en">Two focus rings in Bootstrap</span></h2>
-<p><span class="is" lang="is">Vandamál: Bootstrap teiknaði sinn eigin focus-hring til viðbótar við okkar og gaf hnöppum í focus hover-litina.</span><span class="en" lang="en">Problem: Bootstrap drew its own focus ring as well as ours, and gave focused buttons the hover colours.</span></p>
-<p><span class="is" lang="is">Lausn: Við nefndum þessar einingar með nafni og slökktum á aukahringnum.</span><span class="en" lang="en">Solution: we listed those components by name and turned off the extra ring.</span></p>
+<h2><span class="is" lang="is">Tvær útlínur á sama hnappi</span><span class="en" lang="en">Two focus rings in Bootstrap</span></h2>
+<div class="is lesson" lang="is"><p>Outline teiknar útlínu. Box-shadow getur líka líkst útlínu ef skugginn dreifist jafnt kringum hnappinn.</p>
+<h3><span>Hvað kom upp?</span></h3>
+<p>Bootstrap bætti við annarri útlínu. Þegar hnappur fékk fókus birtust líka litirnir sem áttu að sjást þegar bendillinn fór yfir hann.</p>
+<h3><span>Hvernig var það leyst?</span></h3>
+<p>Við töldum upp einingarnar sem áttu að fá sömu útlínu og fjarlægðum aukaskuggann.</p>
 <div class="code">
-<div class="code-bar"><span class="tag bootstrap">Bootstrap</span><span class="file">emir-bootstrap/scss/_custom.scss</span><button type="button" data-copy><span class="is" lang="is">Afrita</span><span class="en" lang="en">Copy</span></button></div>
+<div class="code-bar"><span class="tag bootstrap">Bootstrap</span><span class="file">emir-bootstrap/scss/_custom.scss</span><button type="button" data-copy>Afrita</button></div>
 <pre role="group" tabindex="0" aria-label="emir-bootstrap/scss/_custom.scss"><code><span class="hljs-comment">// One visible keyboard focus style. Bootstrap removes the outline from its own</span>
 <span class="hljs-comment">// components, so they are listed here by name to get it back.</span>
 <span class="hljs-selector-pseudo">:focus-visible</span>,
@@ -92,44 +183,119 @@ if (!matchMedia("(min-width: 64rem)").matches) document.querySelector("[data-cha
   <span class="hljs-attribute">box-shadow</span>: none; <span class="hljs-comment">// Bootstrap&#x27;s own ring, which would show as a second one.</span>
 }</code></pre>
 </div>
-<p><span class="is" lang="is">Lærdómur: Þetta sást ekki á venjulegum skjámyndum. Það fannst með því að bera saman hverja stöðu: hover, focus, villu og opið.</span><span class="en" lang="en">Lesson: this was not visible in ordinary screenshots. It was found by comparing each state: hover, focus, error and open.</span></p>
+<h3><span>Hvað má læra af þessu?</span></h3>
+<p>Þetta sást ekki á venjulegum skjámyndum. Það fannst með því að bera saman hverja stöðu: hover, focus, villu og opið.</p>
+<h3><span>Prófaðu sjálf eða sjálfur</span></h3>
+<p>Notaðu Tab og síðan Shift+Tab. Á hverju skrefi á ein greinileg útlína að sýna hvar þú ert, líka á dökkum fleti.</p></div>
+<div class="en" lang="en"><p>Problem: Bootstrap drew its own focus ring as well as ours, and gave focused buttons the hover colours.</p>
+<p>Solution: we listed those components by name and turned off the extra ring.</p>
+<div class="code">
+<div class="code-bar"><span class="tag bootstrap">Bootstrap</span><span class="file">emir-bootstrap/scss/_custom.scss</span><button type="button" data-copy>Copy</button></div>
+<pre role="group" tabindex="0" aria-label="emir-bootstrap/scss/_custom.scss"><code><span class="hljs-comment">// One visible keyboard focus style. Bootstrap removes the outline from its own</span>
+<span class="hljs-comment">// components, so they are listed here by name to get it back.</span>
+<span class="hljs-selector-pseudo">:focus-visible</span>,
+<span class="hljs-selector-class">.btn</span><span class="hljs-selector-pseudo">:focus-visible</span>,
+<span class="hljs-selector-class">.nav-link</span><span class="hljs-selector-pseudo">:focus-visible</span>,
+<span class="hljs-selector-class">.navbar-toggler</span><span class="hljs-selector-pseudo">:focus</span>,
+<span class="hljs-selector-class">.accordion-button</span><span class="hljs-selector-pseudo">:focus-visible</span>,
+<span class="hljs-selector-class">.form-control</span><span class="hljs-selector-pseudo">:focus</span>,
+<span class="hljs-selector-class">.form-control</span><span class="hljs-selector-class">.is-invalid</span><span class="hljs-selector-pseudo">:focus</span>,
+<span class="hljs-selector-class">.btn-check</span><span class="hljs-selector-pseudo">:focus-visible</span> + <span class="hljs-selector-class">.btn</span> {
+  <span class="hljs-attribute">outline</span>: <span class="hljs-number">3px</span> solid <span class="hljs-built_in">var</span>(--focus-ring, #{<span class="hljs-variable">$brick</span>});
+  <span class="hljs-attribute">outline-offset</span>: <span class="hljs-number">3px</span>;
+  <span class="hljs-attribute">box-shadow</span>: none; <span class="hljs-comment">// Bootstrap&#x27;s own ring, which would show as a second one.</span>
+}</code></pre>
+</div>
+<p>Lesson: this was not visible in ordinary screenshots. It was found by comparing each state: hover, focus, error and open.</p></div>
 </section>
 <section id="l-font">
-<h2><span class="is" lang="is">Spurningarnar voru með rangt letur</span><span class="en" lang="en">The questions had the wrong font</span></h2>
-<p><span class="is" lang="is">Vandamál: Í Bootstrap er spurningahnappurinn inni í fyrirsögn, svo hann erfði fyrirsagnaletrið.</span><span class="en" lang="en">Problem: in Bootstrap the question button sits inside a heading, so it inherited the heading font.</span></p>
-<p><span class="is" lang="is">Lausn: Hnappurinn fékk meginmálsletrið aftur.</span><span class="en" lang="en">Solution: the button got the body font back.</span></p>
+<h2><span class="is" lang="is">Af hverju breyttist letur spurningarinnar?</span><span class="en" lang="en">The questions had the wrong font</span></h2>
+<div class="is lesson" lang="is"><p>Ytri fyrirsögnin og hnappurinn inni í henni geta deilt leturgerð vegna erfða. Sérstök regla á hnappinum getur breytt henni.</p>
+<h3><span>Hvað kom upp?</span></h3>
+<p>Í Bootstrap er spurningahnappurinn inni í fyrirsögn, svo hann erfði fyrirsagnaletrið.</p>
+<h3><span>Hvernig var það leyst?</span></h3>
+<p>Hnappurinn fékk meginmálsletrið aftur.</p>
 <div class="code">
-<div class="code-bar"><span class="tag bootstrap">Bootstrap</span><span class="file">emir-bootstrap/scss/_custom.scss</span><button type="button" data-copy><span class="is" lang="is">Afrita</span><span class="en" lang="en">Copy</span></button></div>
+<div class="code-bar"><span class="tag bootstrap">Bootstrap</span><span class="file">emir-bootstrap/scss/_custom.scss</span><button type="button" data-copy>Afrita</button></div>
 <pre role="group" tabindex="0" aria-label="emir-bootstrap/scss/_custom.scss"><code><span class="hljs-selector-class">.accordion-button</span> {
   <span class="hljs-attribute">gap</span>: <span class="hljs-number">1rem</span>;
   <span class="hljs-attribute">font-family</span>: <span class="hljs-variable">$font-family-sans-serif</span>; <span class="hljs-comment">// The button sits inside a heading.</span>
   <span class="hljs-selector-tag">line</span>-<span class="hljs-attribute">height</span>: <span class="hljs-variable">$line-height-base</span>;</code></pre>
 </div>
-<p><span class="is" lang="is">Lærdómur: Mörg CSS-eigindi erfast frá elementinu utan um. Leitaðu upp á við þegar stíll kemur á óvart.</span><span class="en" lang="en">Lesson: many CSS properties are inherited from the element around. Look upwards when a style comes as a surprise.</span></p>
+<h3><span>Hvað má læra af þessu?</span></h3>
+<p>Mörg CSS-eigindi erfast frá elementinu utan um. Leitaðu upp á við þegar stíll kemur á óvart.</p>
+<h3><span>Prófaðu sjálf eða sjálfur</span></h3>
+<p>Berðu letur spurningar saman við meginmál og fyrirsögn. Skoðaðu síðan opna og lokaða spurningu.</p></div>
+<div class="en" lang="en"><p>Problem: in Bootstrap the question button sits inside a heading, so it inherited the heading font.</p>
+<p>Solution: the button got the body font back.</p>
+<div class="code">
+<div class="code-bar"><span class="tag bootstrap">Bootstrap</span><span class="file">emir-bootstrap/scss/_custom.scss</span><button type="button" data-copy>Copy</button></div>
+<pre role="group" tabindex="0" aria-label="emir-bootstrap/scss/_custom.scss"><code><span class="hljs-selector-class">.accordion-button</span> {
+  <span class="hljs-attribute">gap</span>: <span class="hljs-number">1rem</span>;
+  <span class="hljs-attribute">font-family</span>: <span class="hljs-variable">$font-family-sans-serif</span>; <span class="hljs-comment">// The button sits inside a heading.</span>
+  <span class="hljs-selector-tag">line</span>-<span class="hljs-attribute">height</span>: <span class="hljs-variable">$line-height-base</span>;</code></pre>
+</div>
+<p>Lesson: many CSS properties are inherited from the element around. Look upwards when a style comes as a surprise.</p></div>
 </section>
 <section id="l-status">
-<h2><span class="is" lang="is">Hlutverk á röngum stað</span><span class="en" lang="en">A role in the wrong place</span></h2>
-<p><span class="is" lang="is">Vandamál: Textinn undir nærmyndinni breytist, svo <code>role=&quot;status&quot;</code> var sett beint á <code>&lt;figcaption&gt;</code>. Það element má ekki hafa það hlutverk.</span><span class="en" lang="en">Problem: the text under the close-up changes, so it had <code>role=&quot;status&quot;</code> directly on <code>&lt;figcaption&gt;</code>. That element may not have that role.</span></p>
-<p><span class="is" lang="is">Lausn: Hlutverkið fór á <code>&lt;span&gt;</code> inni í <code>&lt;figcaption&gt;</code>.</span><span class="en" lang="en">Solution: the role moved to a <code>&lt;span&gt;</code> inside <code>&lt;figcaption&gt;</code>.</span></p>
+<h2><span class="is" lang="is">Hvernig fær skjálesari að vita að textinn breyttist?</span><span class="en" lang="en">A role in the wrong place</span></h2>
+<div class="is lesson" lang="is"><p>Myndatextinn stendur inni í figcaption. Innri span-eining afmarkar nákvæmlega orðin sem uppfærast. Hlutverkið status gefur hjálpartækjum til kynna að breytingin skipti máli.</p>
+<h3><span>Hvað kom upp?</span></h3>
+<p>Textinn undir nærmyndinni breytist, svo <code>role=&quot;status&quot;</code> var sett beint á <code>&lt;figcaption&gt;</code>. Sú <button type="button" class="term" popovertarget="term-element">HTML-eining</button> má ekki hafa það hlutverk.</p>
+<h3><span>Hvernig var það leyst?</span></h3>
+<p>Hlutverkið fór á <code>&lt;span&gt;</code> inni í <code>&lt;figcaption&gt;</code>.</p>
 <div class="code">
-<div class="code-bar"><span class="tag tailwind">Tailwind</span><span class="file">emir-tailwind/index.html</span><button type="button" data-copy><span class="is" lang="is">Afrita</span><span class="en" lang="en">Copy</span></button></div>
+<div class="code-bar"><span class="tag tailwind">Tailwind</span><span class="file">emir-tailwind/index.html</span><button type="button" data-copy>Afrita</button></div>
 <pre role="group" tabindex="0" aria-label="emir-tailwind/index.html"><code><span class="hljs-tag">&lt;<span class="hljs-name">figcaption</span> <span class="hljs-attr">class</span>=<span class="hljs-string">&quot;mt-4 min-h-14 max-w-2xl&quot;</span>&gt;</span><span class="hljs-tag">&lt;<span class="hljs-name">span</span> <span class="hljs-attr">role</span>=<span class="hljs-string">&quot;status&quot;</span> <span class="hljs-attr">data-detail-text</span>&gt;</span>Olía á striga, 45,5 × 90 sentimetrar. Frummyndin er í Louvre Abu Dhabi.<span class="hljs-tag">&lt;/<span class="hljs-name">span</span>&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">figcaption</span>&gt;</span></code></pre>
 </div>
-<p><span class="is" lang="is">Lærdómur: Síðan leit eins út og virkaði eins fyrir og eftir. Aðeins sjálfvirka aðgengisprófið sýndi villuna.</span><span class="en" lang="en">Lesson: the page looked and worked the same before and after. Only the automatic accessibility test showed the mistake.</span></p>
+<h3><span>Hvað má læra af þessu?</span></h3>
+<p>Síðan leit eins út og virkaði eins fyrir og eftir. Aðeins sjálfvirka aðgengisprófið sýndi villuna.</p>
+<h3><span>Prófaðu sjálf eða sjálfur</span></h3>
+<p>Veldu aðra nærmynd með skjálesara í gangi. Athugaðu hvort nýi textinn heyrist án þess að þú þurfir að færa fókusinn.</p></div>
+<div class="en" lang="en"><p>Problem: the text under the close-up changes, so it had <code>role=&quot;status&quot;</code> directly on <code>&lt;figcaption&gt;</code>. That element may not have that role.</p>
+<p>Solution: the role moved to a <code>&lt;span&gt;</code> inside <code>&lt;figcaption&gt;</code>.</p>
+<div class="code">
+<div class="code-bar"><span class="tag tailwind">Tailwind</span><span class="file">emir-tailwind/index.html</span><button type="button" data-copy>Copy</button></div>
+<pre role="group" tabindex="0" aria-label="emir-tailwind/index.html"><code><span class="hljs-tag">&lt;<span class="hljs-name">figcaption</span> <span class="hljs-attr">class</span>=<span class="hljs-string">&quot;mt-4 min-h-14 max-w-2xl&quot;</span>&gt;</span><span class="hljs-tag">&lt;<span class="hljs-name">span</span> <span class="hljs-attr">role</span>=<span class="hljs-string">&quot;status&quot;</span> <span class="hljs-attr">data-detail-text</span>&gt;</span>Olía á striga, 45,5 × 90 sentimetrar. Frummyndin er í Louvre Abu Dhabi.<span class="hljs-tag">&lt;/<span class="hljs-name">span</span>&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">figcaption</span>&gt;</span></code></pre>
+</div>
+<p>Lesson: the page looked and worked the same before and after. Only the automatic accessibility test showed the mistake.</p></div>
 </section>
 <section id="l-jump">
-<h2><span class="is" lang="is">Námsvefurinn hoppaði við hleðslu</span><span class="en" lang="en">This guide jumped while loading</span></h2>
-<p><span class="is" lang="is">Vandamál: Í síma birtist kaflalistinn opinn og JavaScript lokaði honum augnabliki síðar. Allur textinn hoppaði upp.</span><span class="en" lang="en">Problem: on a phone the chapter list was drawn open, and JavaScript closed it a moment later. All the text jumped upwards.</span></p>
-<p><span class="is" lang="is">Lausn: Lítil skrifta beint á eftir listanum lokar honum áður en síðan er teiknuð.</span><span class="en" lang="en">Solution: a small script right after the list closes it before the page is drawn.</span></p>
-<p><span class="is" lang="is">Lærdómur: Síðan leit rétt út á öllum skjámyndum, því þær voru teknar eftir hleðslu. Lighthouse fann þetta, því það fylgist líka með hleðslunni.</span><span class="en" lang="en">Lesson: the page looked right in every screenshot, because they were taken after loading. Lighthouse found it, because it also watches the loading.</span></p>
+<h2><span class="is" lang="is">Af hverju færðist textinn meðan síðan opnaðist?</span><span class="en" lang="en">This guide jumped while loading</span></h2>
+<div class="is lesson" lang="is"><p>Ef sýnilegur listi lokast skyndilega losnar plássið sem hann tók. Efnið fyrir neðan færist þá upp.</p>
+<h3><span>Hvað kom upp?</span></h3>
+<p>Í síma birtist kaflalistinn opinn og JavaScript lokaði honum augnabliki síðar. Allur textinn hoppaði upp.</p>
+<h3><span>Hvernig var það leyst?</span></h3>
+<p>Stuttur JavaScript-kóði beint á eftir listanum lokar honum áður en síðan er teiknuð.</p>
+<h3><span>Hvað má læra af þessu?</span></h3>
+<p>Síðan leit rétt út á öllum skjámyndum, því þær voru teknar eftir hleðslu. Lighthouse fann þetta, því það fylgist líka með hleðslunni.</p>
+<h3><span>Prófaðu sjálf eða sjálfur</span></h3>
+<p>Opnaðu námsvefinn í mjóum glugga. Endurhladdu og fylgstu með fyrsta augnablikinu. Athugaðu líka hvort hægt sé að opna listann á eftir.</p></div>
+<div class="en" lang="en"><p>Problem: on a phone the chapter list was drawn open, and JavaScript closed it a moment later. All the text jumped upwards.</p>
+<p>Solution: a small script right after the list closes it before the page is drawn.</p>
+<p>Lesson: the page looked right in every screenshot, because they were taken after loading. Lighthouse found it, because it also watches the loading.</p></div>
 </section>
 <section id="l-decisions">
 <h2><span class="is" lang="is">Ákvarðanir</span><span class="en" lang="en">Decisions</span></h2>
-<ul><li><span class="is" lang="is">Bakgrunnur, dökki liturinn og letrið koma af veggspjaldinu. Hinir litirnir koma úr málverkinu.</span><span class="en" lang="en">The background, ink and fonts come from the poster. The other colours come from the painting.</span></li><li><span class="is" lang="is">Letrið er geymt í verkefninu, svo síðan er ekki háð öðrum vef.</span><span class="en" lang="en">The fonts are stored in the project, so the page does not depend on another website.</span></li><li><span class="is" lang="is">Valmyndin í Bootstrap opnast án hreyfingar, svo báðar útgáfur hegði sér eins.</span><span class="en" lang="en">Bootstrap's menu opens without animation, so both versions behave the same.</span></li><li><span class="is" lang="is">Skrifta sækir kóðadæmin hér úr frumskránum, svo þau geta ekki verið röng án þess að próf láti vita.</span><span class="en" lang="en">Code examples in this guide are copied from the source files by a script, so they cannot be wrong without a test failing.</span></li></ul>
+<div class="is lesson" lang="is"><ul><li>Bakgrunnur, dökki liturinn og letrið koma af veggspjaldinu. Hinir litirnir koma úr málverkinu.</li><li>Letrið er geymt í verkefninu, svo síðan er ekki háð öðrum vef.</li><li>Valmyndin í Bootstrap opnast án hreyfingar, svo báðar útgáfur hegði sér eins.</li><li>Forrit sækir dæmin úr frumskránum. Prófin hjálpa til við að finna frávik.</li></ul></div>
+<div class="en" lang="en"><ul><li>The background, ink and fonts come from the poster. The other colours come from the painting.</li><li>The fonts are stored in the project, so the page does not depend on another website.</li><li>Bootstrap's menu opens without animation, so both versions behave the same.</li><li>Code examples in this guide are copied from the source files by a script, so they cannot be wrong without a test failing.</li></ul></div>
 </section>
 <section id="l-improvements">
-<h2><span class="is" lang="is">Hvað mætti bæta</span><span class="en" lang="en">What could be better</span></h2>
-<ul><li><span class="is" lang="is">Hlaða aðeins Collapse úr Bootstrap í stað allrar JavaScript-skrárinnar.</span><span class="en" lang="en">Load only Bootstrap's Collapse instead of the whole JavaScript file.</span></li><li><span class="is" lang="is">Fjarlægja utility-klasa úr Bootstrap sem síðurnar nota ekki.</span><span class="en" lang="en">Remove Bootstrap utilities the pages do not use.</span></li><li><span class="is" lang="is">Nærmyndin hleður 3000 pixla breiðri mynd í öllum tækjum. Símar gætu fengið minni mynd.</span><span class="en" lang="en">The close-up loads a picture that is 3000 pixels wide on all devices. Phones could get a smaller one.</span></li><li><span class="is" lang="is">Haus og fótur eru endurteknir á báðum síðum. Sniðmátatól gæti geymt þá á einum stað.</span><span class="en" lang="en">The header and footer are repeated on both pages. A template tool could keep them in one place.</span></li><li><span class="is" lang="is">Prófa með raunverulegu fólki og skjálesara.</span><span class="en" lang="en">Test with real people and a screen reader.</span></li></ul>
+<h2><span class="is" lang="is">Hvað mætti bæta?</span><span class="en" lang="en">What could be better</span></h2>
+<div class="is lesson" lang="is"><p>Þetta eru hugmyndir að næstu skrefum.</p>
+<ul><li>Hlaða aðeins Collapse úr Bootstrap í stað allrar JavaScript-skrárinnar.</li><li>Fjarlægja <button type="button" class="term" popovertarget="term-class">klasa</button> fyrir einstakar stillingar úr Bootstrap sem síðurnar nota ekki.</li><li>Nærmyndin hleður 3000 pixla breiðri mynd í öllum tækjum. Símar gætu fengið minni mynd.</li><li>Haus og fótur eru endurteknir á báðum síðum. Sniðmátatól gæti geymt þá á einum stað.</li><li>Prófa með raunverulegu fólki og skjálesara.</li></ul></div>
+<div class="en" lang="en"><ul><li>Load only Bootstrap's Collapse instead of the whole JavaScript file.</li><li>Remove Bootstrap utilities the pages do not use.</li><li>The close-up loads a picture that is 3000 pixels wide on all devices. Phones could get a smaller one.</li><li>The header and footer are repeated on both pages. A template tool could keep them in one place.</li><li>Test with real people and a screen reader.</li></ul></div>
+</section>
+<section id="recap-8" class="is">
+<h2><span class="is" lang="is">Samantekt og spurningar</span><span class="en" lang="en">Samantekt og spurningar</span></h2>
+<div class="is lesson" lang="is"><p>Prófaðu vefinn meðan hann hleðst, með lyklaborði og við ólíkar breiddir. Veldu síðan eitt dæmi til að segja frá með eigin orðum.</p>
+<h3><span class="step">1</span> <span>Hvernig mátti sjá tvöfalda rammann?</span></h3>
+<details class="answer"><summary><span class="when-closed">Sýna svar</span><span class="when-open">Fela svar</span></summary><div class="fold"><p>Með því að færa fókus á hnapp með lyklaborði.</p></div></details>
+<h3><span class="step">2</span> <span>Af hverju sást tilfærslan ekki á lokamynd?</span></h3>
+<details class="answer"><summary><span class="when-closed">Sýna svar</span><span class="when-open">Fela svar</span></summary><div class="fold"><p>Efnið hafði þegar færst þegar myndin var tekin.</p></div></details>
+<h3><span class="step">3</span> <span>Hvað er enn tillaga?</span></h3>
+<details class="answer"><summary><span class="when-closed">Sýna svar</span><span class="when-open">Fela svar</span></summary><div class="fold"><p>Að senda minni nærmynd í síma. Prófa þyrfti að bera saman gagnamagn og myndgæði.</p></div></details></div>
+
 </section>
 <section id="l-reflections">
 <h2><span class="is" lang="is">Mínar hugleiðingar</span><span class="en" lang="en">My reflections</span></h2>
@@ -139,9 +305,12 @@ if (!matchMedia("(min-width: 64rem)").matches) document.querySelector("[data-cha
 <h3><span class="is" lang="is">Hvort framework-ið myndi ég velja næst og af hverju?</span><span class="en" lang="en">Which framework would I choose next time, and why?</span></h3><p class="translation"><span class="is" lang="is">Óskrifað enn.</span><span class="en" lang="en">Not written yet.</span></p>
 <h3><span class="is" lang="is">Hvað vil ég læra næst?</span><span class="en" lang="en">What do I want to learn next?</span></h3><p class="translation"><span class="is" lang="is">Óskrifað enn.</span><span class="en" lang="en">Not written yet.</span></p>
 </section>
-<nav class="around" aria-label="Previous and next / Fyrri og næsti"><a href="chapter-7.html"><small><span class="is" lang="is">Fyrri kafli</span><span class="en" lang="en">Previous</span></small> 7. <span class="is" lang="is">Tailwind og Bootstrap borin saman</span><span class="en" lang="en">Framework comparison</span></a><span></span></nav>
+<nav class="around" aria-label="Previous and next / Fyrri og næsti"><a href="chapter-7.html"><small><span class="is" lang="is">Fyrri kafli</span><span class="en" lang="en">Previous</span></small> 7. <span class="is" lang="is">Hvað segja mælingarnar okkur?</span><span class="en" lang="en">Framework comparison</span></a><span></span></nav>
+<div class="term-box" id="term-pixel" popover><p><strong><span class="is" lang="is">Pixill (px)</span><span class="en" lang="en">Pixel (px)</span></strong></p><p><span class="is" lang="is">Litla einingin sem er notuð til að mæla stærðir á skjá.</span><span class="en" lang="en">The small unit used to measure sizes on a screen.</span></p><p><a href="chapter-0.html#s-pixel"><span class="is" lang="is">Lesa meira</span><span class="en" lang="en">Read more</span></a></p><button type="button" popovertarget="term-pixel" popovertargetaction="hide"><span class="is" lang="is">Loka</span><span class="en" lang="en">Close</span></button></div>
+<div class="term-box" id="term-element" popover><p><strong><span class="is" lang="is">HTML-eining (element)</span><span class="en" lang="en">Element</span></strong></p><p><span class="is" lang="is">Einn hluti af síðu: upphafsmerki, innihald og lokamerki saman.</span><span class="en" lang="en">One part of a page: the opening tag, the content and the closing tag together.</span></p><p><a href="chapter-0.html#s-element"><span class="is" lang="is">Lesa meira</span><span class="en" lang="en">Read more</span></a></p><button type="button" popovertarget="term-element" popovertargetaction="hide"><span class="is" lang="is">Loka</span><span class="en" lang="en">Close</span></button></div>
+<div class="term-box" id="term-class" popover><p><strong><span class="is" lang="is">Klasi</span><span class="en" lang="en">Class</span></strong></p><p><span class="is" lang="is">Nafn sem þú gefur HTML-einingu svo CSS finni hana.</span><span class="en" lang="en">A name you give an element, so that CSS can find it.</span></p><p><a href="chapter-0.html#s-class"><span class="is" lang="is">Lesa meira</span><span class="en" lang="en">Read more</span></a></p><button type="button" popovertarget="term-class" popovertargetaction="hide"><span class="is" lang="is">Loka</span><span class="en" lang="en">Close</span></button></div>
 </main>
-<nav class="toc" aria-label="On this page / Á þessari síðu"><h2><span class="is" lang="is">Á þessari síðu</span><span class="en" lang="en">On this page</span></h2><ul><li><a href="#l-sass"><span class="is" lang="is">Bootstrap og nýjasta Sass</span><span class="en" lang="en">Bootstrap and the newest Sass</span></a></li><li><a href="#l-breakpoints"><span class="is" lang="is">Breakpoints voru ólík</span><span class="en" lang="en">The breakpoints were different</span></a></li><li><a href="#l-focus"><span class="is" lang="is">Tveir focus-hringir í Bootstrap</span><span class="en" lang="en">Two focus rings in Bootstrap</span></a></li><li><a href="#l-font"><span class="is" lang="is">Spurningarnar voru með rangt letur</span><span class="en" lang="en">The questions had the wrong font</span></a></li><li><a href="#l-status"><span class="is" lang="is">Hlutverk á röngum stað</span><span class="en" lang="en">A role in the wrong place</span></a></li><li><a href="#l-jump"><span class="is" lang="is">Námsvefurinn hoppaði við hleðslu</span><span class="en" lang="en">This guide jumped while loading</span></a></li><li><a href="#l-decisions"><span class="is" lang="is">Ákvarðanir</span><span class="en" lang="en">Decisions</span></a></li><li><a href="#l-improvements"><span class="is" lang="is">Hvað mætti bæta</span><span class="en" lang="en">What could be better</span></a></li><li><a href="#l-reflections"><span class="is" lang="is">Mínar hugleiðingar</span><span class="en" lang="en">My reflections</span></a></li></ul></nav>
+<nav class="toc" aria-label="On this page / Á þessari síðu"><h2><span class="is" lang="is">Á þessari síðu</span><span class="en" lang="en">On this page</span></h2><ul><li><a href="#l-sass"><span class="is" lang="is">Þegar útgáfur verkfæra passa ekki saman</span><span class="en" lang="en">Bootstrap and the newest Sass</span></a></li><li><a href="#l-breakpoints"><span class="is" lang="is">Sama heiti en ólík breidd</span><span class="en" lang="en">The breakpoints were different</span></a></li><li><a href="#l-focus"><span class="is" lang="is">Tvær útlínur á sama hnappi</span><span class="en" lang="en">Two focus rings in Bootstrap</span></a></li><li><a href="#l-font"><span class="is" lang="is">Af hverju breyttist letur spurningarinnar?</span><span class="en" lang="en">The questions had the wrong font</span></a></li><li><a href="#l-status"><span class="is" lang="is">Hvernig fær skjálesari að vita að textinn breyttist?</span><span class="en" lang="en">A role in the wrong place</span></a></li><li><a href="#l-jump"><span class="is" lang="is">Af hverju færðist textinn meðan síðan opnaðist?</span><span class="en" lang="en">This guide jumped while loading</span></a></li><li><a href="#l-decisions"><span class="is" lang="is">Ákvarðanir</span><span class="en" lang="en">Decisions</span></a></li><li><a href="#l-improvements"><span class="is" lang="is">Hvað mætti bæta?</span><span class="en" lang="en">What could be better</span></a></li><li class="is"><a href="#recap-8"><span class="is" lang="is">Samantekt og spurningar</span><span class="en" lang="en">Samantekt og spurningar</span></a></li><li><a href="#l-reflections"><span class="is" lang="is">Mínar hugleiðingar</span><span class="en" lang="en">My reflections</span></a></li></ul></nav>
 </div>
 </body>
 </html>

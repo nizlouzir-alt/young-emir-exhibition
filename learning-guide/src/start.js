@@ -6,7 +6,8 @@ export default {
   ],
   howTitle: ["How to use the guide", "Svona notar þú námsvefinn"],
   how: [
-    ["New to this? Read chapters 1 to 4 in order.", "Ef þú ert að byrja skaltu lesa kafla 1 til 4 í röð."],
+    ["Never written code? Start with chapter 0. It explains every word you need.", "Hefur þú aldrei skrifað kóða? Byrjaðu á kafla 0. Þar er hvert orð sem þú þarft útskýrt."],
+    ["Then read chapters 1 to 4 in order.", "Lestu svo kafla 1 til 4 í röð."],
     ["Want to see the difference? Go to chapters 5 and 7.", "Viltu sjá muninn? Farðu í kafla 5 og 7."],
     ["Want to try things yourself? Open the playground in chapter 6.", "Viltu prófa þig áfram? Opnaðu æfingarnar í kafla 6."],
     ["Technical terms are in English, because that is how you meet them in code and documentation. The explanations are in both languages: switch at the top.", "Tæknileg hugtök eru á ensku, því þannig birtast þau í kóða og skjölum. Útskýringarnar eru á báðum málum og þú skiptir efst á síðunni."],

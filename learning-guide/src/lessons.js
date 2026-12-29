@@ -1,3 +1,4 @@
+// Only the English texts here are shown. The Icelandic ones are in text/chapter-N.is.md.
 // Chapter 8. Only things that really happened in this project.
 import reflections from "./reflections.js";
 

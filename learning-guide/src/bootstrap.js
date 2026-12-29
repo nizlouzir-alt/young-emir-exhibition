@@ -1,3 +1,4 @@
+// Only the English texts here are shown. The Icelandic ones are in text/chapter-N.is.md.
 // Chapter 4. Every text is [English, Icelandic].
 const HTML = "emir-bootstrap/index.html";
 const PRIVACY = "emir-bootstrap/listamadurinn.html";

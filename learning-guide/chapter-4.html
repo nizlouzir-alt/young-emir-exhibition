@@ -11,6 +11,7 @@
 <script src="js/language.js"></script>
 <script src="js/search-index.js" defer></script>
 <script src="js/guide.js" defer></script>
+<script src="js/examples.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#content"><span class="is" lang="is">Beint í efni</span><span class="en" lang="en">Skip to content</span></a>
@@ -27,10 +28,11 @@
 <div class="layout">
 <nav class="chapters" aria-label="Chapters / Kaflar">
 <details open data-chapters><summary><span class="is" lang="is">Kaflar</span><span class="en" lang="en">Chapters</span></summary>
-<h2><span class="is" lang="is">Tæknilegar útskýringar</span><span class="en" lang="en">Technical explanations</span></h2><ul><li><a href="chapter-1.html">1. CSS frameworks</a></li><li><a href="chapter-2.html">2. <span class="is" lang="is">Þróunarumhverfi</span><span class="en" lang="en">Development environment</span></a></li><li><a href="chapter-3.html">3. Tailwind CSS</a></li><li><a href="chapter-4.html" aria-current="page">4. Bootstrap</a></li></ul>
-<h2><span class="is" lang="is">Samanburður á útfærslum</span><span class="en" lang="en">Comparison</span></h2><ul><li><a href="chapter-5.html">5. <span class="is" lang="is">Eining fyrir einingu</span><span class="en" lang="en">Component by component</span></a></li><li><a href="chapter-7.html">7. <span class="is" lang="is">Tailwind og Bootstrap borin saman</span><span class="en" lang="en">Framework comparison</span></a></li></ul>
-<h2><span class="is" lang="is">Gagnvirkar æfingar</span><span class="en" lang="en">Interactive exercises</span></h2><ul><li><a href="chapter-6.html">6. <span class="is" lang="is">Æfingar</span><span class="en" lang="en">Playground</span></a></li></ul>
-<h2><span class="is" lang="is">Samantekt</span><span class="en" lang="en">Summary</span></h2><ul><li><a href="chapter-8.html">8. <span class="is" lang="is">Lærdómur</span><span class="en" lang="en">Lessons learned</span></a></li></ul>
+<h2><span class="is" lang="is">Byrjaðu hér</span><span class="en" lang="en">Start here</span></h2><ul><li><a href="chapter-0.html">0. <span class="is" lang="is">Úr hverju er vefsíða gerð?</span><span class="en" lang="en">What is a web page made of?</span></a></li></ul>
+<h2><span class="is" lang="is">Tæknilegar útskýringar</span><span class="en" lang="en">Technical explanations</span></h2><ul><li><a href="chapter-1.html">1. <span class="is" lang="is">Tvær leiðir til að gefa spjaldi útlit</span><span class="en" lang="en">CSS frameworks</span></a></li><li><a href="chapter-2.html">2. <span class="is" lang="is">Frá verkefnamöppu að vefsíðu</span><span class="en" lang="en">Development environment</span></a></li><li><a href="chapter-3.html">3. <span class="is" lang="is">Hvernig varð sýningarvefurinn til með Tailwind CSS?</span><span class="en" lang="en">Tailwind CSS</span></a></li><li><a href="chapter-4.html" aria-current="page">4. <span class="is" lang="is">Hvernig varð sami vefur til með Bootstrap?</span><span class="en" lang="en">Bootstrap</span></a></li></ul>
+<h2><span class="is" lang="is">Samanburður á útfærslum</span><span class="en" lang="en">Comparison</span></h2><ul><li><a href="chapter-5.html">5. <span class="is" lang="is">Tíu hlutar sýningarvefsins bornir saman</span><span class="en" lang="en">Component by component</span></a></li><li><a href="chapter-7.html">7. <span class="is" lang="is">Hvað segja mælingarnar okkur?</span><span class="en" lang="en">Framework comparison</span></a></li></ul>
+<h2><span class="is" lang="is">Gagnvirkar æfingar</span><span class="en" lang="en">Interactive exercises</span></h2><ul><li><a href="chapter-6.html">6. <span class="is" lang="is">Prófaðu hvað breytist á skjánum</span><span class="en" lang="en">Playground</span></a></li></ul>
+<h2><span class="is" lang="is">Samantekt</span><span class="en" lang="en">Summary</span></h2><ul><li><a href="chapter-8.html">8. <span class="is" lang="is">Hvað lærðist við gerð vefjanna?</span><span class="en" lang="en">Lessons learned</span></a></li></ul>
 <h2><span class="is" lang="is">Verkefnið</span><span class="en" lang="en">The project</span></h2><ul><li><a href="../"><span class="is" lang="is">Yfirlit</span><span class="en" lang="en">Project overview</span></a></li><li><a href="../emir-tailwind/">The Young Emir – Tailwind</a></li><li><a href="../emir-bootstrap/">The Young Emir – Bootstrap</a></li></ul>
 </details>
 <script>
@@ -40,19 +42,33 @@ if (!matchMedia("(min-width: 64rem)").matches) document.querySelector("[data-cha
 </script>
 </nav>
 <main id="content">
-<p class="group"><span class="is" lang="is">Tæknilegar útskýringar</span><span class="en" lang="en">Technical explanations</span></p><h1>4. Bootstrap</h1>
+<p class="group"><span class="is" lang="is">Tæknilegar útskýringar</span><span class="en" lang="en">Technical explanations</span></p><h1>4. <span class="is" lang="is">Hvernig varð sami vefur til með Bootstrap?</span><span class="en" lang="en">Bootstrap</span></h1>
 <p class="intro"><span class="is" lang="is">Hvernig seinni útgáfan var gerð og hvaða hlutar koma frá Bootstrap.</span><span class="en" lang="en">How the second version was made, and which parts come from Bootstrap.</span></p>
+<div class="chapter-start is" lang="is"><h2>Um hvað fjallar kaflinn?</h2>
+<p>Í fyrri útgáfunni sáum við margar ákvarðanir í nöfnum klasa. Nú rekumst við á stutt heiti á borð við card. Hvar eru reglurnar sem fylgja því? Við skoðum hvað fæst tilbúið og hvernig höfundur lagaði útlitið að sýningunni.</p>
+<h3><span>Hvaða grunnþekkingu þarftu að hafa?</span></h3>
+<p>Þú þekkir klasa, bil og brotpunkta. Skoðaðu síðasta spjaldið í kafla 3 ef þú vilt rifja upp samanburðinn.</p>
+<h3><span>Hvað munt þú læra í þessum kafla?</span></h3>
+<ul><li>Þú lærir að lesa röð og dálka.</li><li>Þú lærir að greina stillingar verkefnisins frá tilbúnum reglum.</li><li>Þú lærir að rekja hvernig hnappur opnar efni.</li></ul>
+<h3><span>Hugtök sem þú munt kynnast</span></h3>
+<div class="table small"><table><thead><tr><th scope="col">Hugtak</th><th scope="col">Merking</th></tr></thead><tbody><tr><th scope="row">Sass</th><td>verkfæri sem breytir stílreglum í CSS</td></tr><tr><th scope="row">SCSS</th><td>ritreglur Sass í skrám sem enda á .scss</td></tr><tr><th scope="row">Breyta</th><td>nafn sem geymir gildi</td></tr><tr><th scope="row">JavaScript</th><td>forritunarmál sem stýrir meðal annars viðbrögðum við smellum</td></tr></tbody></table></div>
+<h2>Þrír staðir þar sem útlitið er ákveðið</h2>
+<ol class="steps"><li>Áður en CSS er búið til velur höfundur til dæmis liti í Sass. Nöfn Sass-breyta byrja á dollaramerki.</li><li>Þegar vafrinn les síðuna finnur hann klasa eins og <code>card</code> og beitir tilheyrandi CSS-reglum.</li><li>Þegar gestur opnar valmynd getur JavaScript breytt því hvaða reglur eiga við. Taktu sérstaklega eftir því hvað er sýnilegt áður en ýtt er á hnappinn.</li></ol></div>
 <section id="bs-installation">
-<h2><span class="is" lang="is">Uppsetning á Bootstrap</span><span class="en" lang="en">Installing Bootstrap</span></h2>
-
-<div class="shown"><h3><span class="is" lang="is">Hvað er verið að útskýra?</span><span class="en" lang="en">What is being explained?</span></h3><p><span class="is" lang="is">Hvernig Bootstrap er flutt inn og af hverju röð línanna skiptir máli.</span><span class="en" lang="en">How Bootstrap is brought in, and why the order of the lines matters.</span></p><ol class="flow"><li><span class="is" lang="is">Okkar gildi: <code>tokens</code></span><span class="en" lang="en">Our values: <code>tokens</code></span></li><li><span class="is" lang="is">Bootstrap fyllir í eyðurnar</span><span class="en" lang="en">Bootstrap fills in the rest</span></li><li><span class="is" lang="is">Okkar eigið CSS síðast</span><span class="en" lang="en">Our own CSS last</span></li></ol></div>
-<h3><span class="is" lang="is">Skilgreining</span><span class="en" lang="en">Definition</span></h3>
-<p class="lead"><span class="is" lang="is">Bootstrap er sett upp sem npm-pakki. Við setjum líka upp Sass, sem þýðir frumskrár Bootstrap yfir í CSS.</span><span class="en" lang="en">Bootstrap is installed as an npm package. We also install Sass, which translates Bootstrap's source files into CSS.</span></p>
-<dl><dt><span class="is" lang="is">Tilgangur</span><span class="en" lang="en">Purpose</span></dt><dd><span class="is" lang="is">Með því að byggja úr frumskránum getum við stillt liti og stærðir sýningarinnar áður en Bootstrap býr til klasana sína.</span><span class="en" lang="en">Building from the source lets us set the exhibition's colours and sizes before Bootstrap creates its classes.</span></dd><dt><span class="is" lang="is">Hvernig það virkar</span><span class="en" lang="en">How it works</span></dt><dd><span class="is" lang="is"><code>styles.scss</code> flytur hluti inn í fastri röð: föll, okkar gildi, breytur Bootstrap, hlutana sem við notum og svo okkar eigið CSS.</span><span class="en" lang="en"><code>styles.scss</code> imports things in a fixed order: functions, our values, Bootstrap's variables, the parts we use, and our own CSS.</span></dd><dt><span class="is" lang="is">Hvar í verkefninu</span><span class="en" lang="en">Where in this project</span></dt><dd><span class="is" lang="is">Fyrsti hluti aðal-Sass-skrárinnar.</span><span class="en" lang="en">The first part of the main Sass file.</span></dd></dl>
-<h3><span class="is" lang="is">Dæmi úr verkefninu</span><span class="en" lang="en">Practical example</span></h3>
-<p class="hint"><mark><span class="is" lang="is">Merkt</span><span class="en" lang="en">Marked</span></mark> <span class="is" lang="is">í kóðanum: það sem útskýringin fjallar um.</span><span class="en" lang="en">in the code: the part this explanation is about.</span></p>
+<h2><span class="is" lang="is">Í hvaða röð les Sass stillingar?</span><span class="en" lang="en">Installing Bootstrap</span></h2>
+<div class="is lesson" lang="is"><h3><span class="step">1</span> <span>Hvað merkir hugtakið?</span></h3>
+<p>Bootstrap er sett upp sem npm-pakki. Við setjum líka upp Sass, sem þýðir frumskrár Bootstrap yfir í CSS.</p>
+<h3><span class="step">2</span> <span>Dæmi úr daglegu lífi</span></h3>
+<p>Áður en skyrta er saumuð velurðu mál. Að öðrum kosti eru hefðbundin mál notuð.</p>
+<h3><span class="step">3</span> <span>Hver er tilgangurinn?</span></h3>
+<p>Með því að byggja úr frumskránum getum við stillt liti og stærðir sýningarinnar áður en Bootstrap býr til klasana sína.</p>
+<h3><span class="step">4</span> <span>Hvernig virkar þetta í framkvæmd?</span></h3>
+<ol class="steps"><li>Okkar gildi: <code>tokens</code></li><li>Bootstrap fyllir í eyðurnar</li><li>Okkar eigið CSS síðast</li></ol>
+<p>Leitaðu fyrst að <code>tokens</code>. Röð stillinga skiptir máli þegar Sass útbýr CSS.</p>
+<h3><span class="step">5</span> <span>Dæmi um kóða</span></h3>
+<p class="hint"><mark>Merkt</mark> í kóðanum: það sem taflan í næsta lið útskýrir.</p>
 <div class="code">
-<div class="code-bar"><span class="tag bootstrap">Bootstrap</span><span class="file">emir-bootstrap/scss/styles.scss</span><button type="button" data-copy><span class="is" lang="is">Afrita</span><span class="en" lang="en">Copy</span></button></div>
+<div class="code-bar"><span class="tag bootstrap">Bootstrap</span><span class="file">emir-bootstrap/scss/styles.scss</span><button type="button" data-copy>Afrita</button></div>
 <pre role="group" tabindex="0" aria-label="emir-bootstrap/scss/styles.scss"><code><span class="hljs-comment">// 1. Bootstrap&#x27;s functions, then our values</span>
 <span class="hljs-keyword">@import</span> <span class="hljs-string">&quot;bootstrap/scss/functions&quot;</span>;
 <span class="hljs-keyword">@import</span> <span class="hljs-string">&quot;<mark>tokens</mark>&quot;</span>;
@@ -64,63 +80,193 @@ if (!matchMedia("(min-width: 64rem)").matches) document.querySelector("[data-cha
 <span class="hljs-keyword">@import</span> <span class="hljs-string">&quot;bootstrap/scss/mixins&quot;</span>;
 <span class="hljs-keyword">@import</span> <span class="hljs-string">&quot;bootstrap/scss/utilities&quot;</span>;</code></pre>
 </div>
-<h3><span class="is" lang="is">Kóðinn útskýrður</span><span class="en" lang="en">The code explained</span></h3>
-<p><span class="is" lang="is"><code>tokens</code> er flutt inn á undan <code>variables</code>. Breytur Bootstrap eru merktar <code>!default</code>, sem þýðir að þær gilda aðeins ef ekkert hefur verið stillt áður.</span><span class="en" lang="en"><code>tokens</code> is imported before <code>variables</code>. Bootstrap's variables are marked <code>!default</code>, which means they are only used when nothing has been set already.</span></p>
-<details><summary><span class="is" lang="is">Algeng mistök, góðar venjur og tengd hugtök</span><span class="en" lang="en">Mistakes, best practices and related concepts</span></summary><div class="fold"><h4><span class="is" lang="is">Algeng mistök</span><span class="en" lang="en">Common mistake</span></h4><p><span class="is" lang="is">Að flytja eigin gildi inn á eftir Bootstrap. Þá er þegar búið að búa klasana til.</span><span class="en" lang="en">Importing your own values after Bootstrap. By then the classes have already been made.</span></p><h4><span class="is" lang="is">Góð venja</span><span class="en" lang="en">Best practice</span></h4><p><span class="is" lang="is">Fluttu aðeins inn þá hluta sem þú notar. Hér er til dæmis töflum og modals sleppt.</span><span class="en" lang="en">Import only the parts you use. This project leaves out tables, modals and others.</span></p><h4><span class="is" lang="is">Tengd hugtök</span><span class="en" lang="en">Related concepts</span></h4><ul><li><a href="chapter-2.html#install-commands">Installation commands</a></li><li><a href="chapter-4.html#bs-customisation"><span class="is" lang="is">Aðlögun og eigið CSS</span><span class="en" lang="en">Customisation and custom CSS</span></a></li></ul></div></details>
-<p class="docs"><strong><span class="is" lang="is">Opinber skjöl</span><span class="en" lang="en">Official documentation</span>:</strong></p><ul class="docs"><li><a href="https://getbootstrap.com/docs/5.3/customize/sass/">Bootstrap: Sass</a></li><li><a href="https://getbootstrap.com/docs/5.3/customize/optimize/">Bootstrap: Optimize</a></li></ul>
+<h3><span class="step">6</span> <span>Skýringar á einstökum hlutum kóðans</span></h3>
+<div class="table small" role="region" tabindex="0" aria-label="Í hvaða röð les Sass stillingar?: Skýringar á einstökum hlutum kóðans"><table><thead><tr><th scope="col">Hluti</th><th scope="col">Merking</th><th scope="col">Áhrif í dæminu</th></tr></thead><tbody><tr><th scope="row"><code>tokens</code></th><td>gildi verkefnisins</td><td>lesin snemma</td></tr><tr><th scope="row"><code>!default</code></th><td>sjálfgefið gildi</td><td>notað þegar breytan er óskilgreind eða án gildis</td></tr></tbody></table></div>
+<p><code>tokens</code> er flutt inn á undan <code>variables</code>. Breytur Bootstrap eru merktar <code>!default</code>, sem þýðir að þær gilda aðeins ef ekkert hefur verið stillt áður.</p>
+<h3><span class="step">7</span> <span>Hvaða áhrif hefur breytingin?</span></h3>
+<p>Ef eigin gildi koma of seint gætu reglur þegar hafa verið búnar til með öðrum lit.</p>
+<h3><span class="step">8</span> <span>Algeng mistök og hvernig má forðast þau</span></h3>
+<p>Að flytja eigin gildi inn á eftir Bootstrap. Þá er þegar búið að búa klasana til.</p>
+<p>Fluttu aðeins inn þá hluta sem þú notar. Hér er til dæmis töflum og modals sleppt.</p>
+<h3><span class="step">9</span> <span>Helstu atriði</span></h3>
+<p>Röð stillinga skiptir máli þegar Sass útbýr CSS.</p>
+<h3><span class="step">10</span> <span>Ítarefni</span></h3>
+<ul class="docs"><li><a href="https://getbootstrap.com/docs/5.3/customize/sass/">Bootstrap: Sass</a></li><li><a href="https://getbootstrap.com/docs/5.3/customize/optimize/">Bootstrap: Optimize</a></li></ul></div>
+<div class="en" lang="en">
+<div class="shown"><h3>What is being explained?</h3><p>How Bootstrap is brought in, and why the order of the lines matters.</p><ol class="flow"><li>Our values: <code>tokens</code></li><li>Bootstrap fills in the rest</li><li>Our own CSS last</li></ol></div>
+<h3>Definition</h3>
+<p class="lead">Bootstrap is installed as an npm package. We also install Sass, which translates Bootstrap's source files into CSS.</p>
+<dl><dt>Purpose</dt><dd>Building from the source lets us set the exhibition's colours and sizes before Bootstrap creates its classes.</dd><dt>How it works</dt><dd><code>styles.scss</code> imports things in a fixed order: functions, our values, Bootstrap's variables, the parts we use, and our own CSS.</dd><dt>Where in this project</dt><dd>The first part of the main Sass file.</dd></dl>
+<h3>Practical example</h3>
+<p class="hint"><mark>Marked</mark> in the code: the part this explanation is about.</p>
+<div class="code">
+<div class="code-bar"><span class="tag bootstrap">Bootstrap</span><span class="file">emir-bootstrap/scss/styles.scss</span><button type="button" data-copy>Copy</button></div>
+<pre role="group" tabindex="0" aria-label="emir-bootstrap/scss/styles.scss"><code><span class="hljs-comment">// 1. Bootstrap&#x27;s functions, then our values</span>
+<span class="hljs-keyword">@import</span> <span class="hljs-string">&quot;bootstrap/scss/functions&quot;</span>;
+<span class="hljs-keyword">@import</span> <span class="hljs-string">&quot;<mark>tokens</mark>&quot;</span>;
+
+<span class="hljs-comment">// 2. Bootstrap&#x27;s own variables. They skip everything set in <mark>tokens</mark>.</span>
+<span class="hljs-keyword">@import</span> <span class="hljs-string">&quot;bootstrap/scss/variables&quot;</span>;
+<span class="hljs-keyword">@import</span> <span class="hljs-string">&quot;bootstrap/scss/variables-dark&quot;</span>;
+<span class="hljs-keyword">@import</span> <span class="hljs-string">&quot;bootstrap/scss/maps&quot;</span>;
+<span class="hljs-keyword">@import</span> <span class="hljs-string">&quot;bootstrap/scss/mixins&quot;</span>;
+<span class="hljs-keyword">@import</span> <span class="hljs-string">&quot;bootstrap/scss/utilities&quot;</span>;</code></pre>
+</div>
+<h3>The code explained</h3>
+<p><code>tokens</code> is imported before <code>variables</code>. Bootstrap's variables are marked <code>!default</code>, which means they are only used when nothing has been set already.</p>
+<details><summary>Mistakes, best practices and related concepts</summary><div class="fold"><h4>Common mistake</h4><p>Importing your own values after Bootstrap. By then the classes have already been made.</p><h4>Best practice</h4><p>Import only the parts you use. This project leaves out tables, modals and others.</p><h4>Related concepts</h4><ul><li><a href="chapter-2.html#install-commands">Installation commands</a></li><li><a href="chapter-4.html#bs-customisation">Customisation and custom CSS</a></li></ul></div></details>
+<p class="docs"><strong>Official documentation:</strong></p><ul class="docs"><li><a href="https://getbootstrap.com/docs/5.3/customize/sass/">Bootstrap: Sass</a></li><li><a href="https://getbootstrap.com/docs/5.3/customize/optimize/">Bootstrap: Optimize</a></li></ul></div>
 </section>
 <section id="bs-containers">
-<h2>Containers</h2>
-
-<div class="shown"><h3><span class="is" lang="is">Hvað er verið að útskýra?</span><span class="en" lang="en">What is being explained?</span></h3><p><span class="is" lang="is">Kassinn sem heldur efninu frá brúnum skjásins. Bilið á hliðunum er litað hér.</span><span class="en" lang="en">The box that keeps the content away from the edges of the screen. Its side space is coloured here.</span></p><div class="shown-images"><figure><img class="preview" src="assets/show-container.jpg" alt="The section with the cards, with coloured areas at both sides" width="1280" height="504" loading="lazy"><figcaption><span class="is" lang="is">Bleiku svæðin eru padding á container. Efnið helst á milli þeirra</span><span class="en" lang="en">The pink areas are the container's padding. The content stays between them</span></figcaption></figure></div></div>
-<h3><span class="is" lang="is">Skilgreining</span><span class="en" lang="en">Definition</span></h3>
-<p class="lead"><span class="is" lang="is">Container er kassinn utan um efni síðunnar sem gefur því spássíur.</span><span class="en" lang="en">A container is the box that holds the page content and gives it side margins.</span></p>
-<dl><dt><span class="is" lang="is">Tilgangur</span><span class="en" lang="en">Purpose</span></dt><dd><span class="is" lang="is">Annars myndi textinn snerta brúnir skjásins og línur yrðu of langar á breiðum skjám.</span><span class="en" lang="en">Text would otherwise touch the edges of the screen, and lines would become too long on wide monitors.</span></dd><dt><span class="is" lang="is">Hvernig það virkar</span><span class="en" lang="en">How it works</span></dt><dd><span class="is" lang="is"><code>container</code> hefur fasta hámarksbreidd við hvern breakpoint. <code>container-fluid</code> fyllir alltaf breiddina.</span><span class="en" lang="en"><code>container</code> has a fixed maximum width at each breakpoint. <code>container-fluid</code> always fills the width.</span></dd><dt><span class="is" lang="is">Hvar í verkefninu</span><span class="en" lang="en">Where in this project</span></dt><dd><span class="is" lang="is">Við notum <code>container-fluid</code> og stillum hámarksbreiddina sjálf, því síðan okkar teygir sig upp í 1440 pixla.</span><span class="en" lang="en">We use <code>container-fluid</code> and set the maximum width ourselves, because our page is fluid up to 1440 pixels.</span></dd></dl>
-<h3><span class="is" lang="is">Dæmi úr verkefninu</span><span class="en" lang="en">Practical example</span></h3>
-<p class="hint"><mark><span class="is" lang="is">Merkt</span><span class="en" lang="en">Marked</span></mark> <span class="is" lang="is">í kóðanum: það sem útskýringin fjallar um.</span><span class="en" lang="en">in the code: the part this explanation is about.</span></p>
+<h2><span class="is" lang="is">Hvað heldur utan um efnið?</span><span class="en" lang="en">Containers</span></h2>
+<div class="is lesson" lang="is"><h3><span class="step">1</span> <span>Hvað merkir hugtakið?</span></h3>
+<p>Ytri eining (container) er kassinn utan um efni síðunnar sem gefur því spássíur.</p>
+<h3><span class="step">2</span> <span>Dæmi úr daglegu lífi</span></h3>
+<p>Spássíur í bók halda textanum frá brún blaðsins.</p>
+<h3><span class="step">3</span> <span>Hver er tilgangurinn?</span></h3>
+<p>Annars myndi textinn snerta brúnir skjásins og línur yrðu of langar á breiðum skjám.</p>
+<h3><span class="step">4</span> <span>Hvernig virkar þetta í framkvæmd?</span></h3>
+<div class="shown-images"><figure><img class="preview" src="assets/show-container.jpg" alt="Hlutinn með spjöldunum. Bleik svæði til beggja hliða sýna innra bilið." width="1280" height="504" loading="lazy"><figcaption>Bleiku svæðin eru padding á container. Efnið helst á milli þeirra</figcaption></figure></div>
+<p>Leitaðu fyrst að <code>container-fluid</code>. Berðu saman breidd ytri einingar og <button type="button" class="term" popovertarget="term-padding">innra bil</button> hennar.</p>
+<h3><span class="step">5</span> <span>Dæmi um kóða</span></h3>
+<p class="hint"><mark>Merkt</mark> í kóðanum: það sem taflan í næsta lið útskýrir.</p>
 <div class="code">
-<div class="code-bar"><span class="tag bootstrap">Bootstrap</span><span class="file">emir-bootstrap/index.html</span><button type="button" data-copy><span class="is" lang="is">Afrita</span><span class="en" lang="en">Copy</span></button></div>
+<div class="code-bar"><span class="tag bootstrap">Bootstrap</span><span class="file">emir-bootstrap/index.html</span><button type="button" data-copy>Afrita</button></div>
+<pre role="group" tabindex="0" aria-label="emir-bootstrap/index.html"><code><span class="hljs-tag">&lt;<span class="hljs-name">div</span> <span class="hljs-attr">class</span>=<span class="hljs-string">&quot;<mark>container-fluid</mark> <mark>mw-page</mark> px-4 px-md-40 px-lg-80&quot;</span>&gt;</span></code></pre>
+</div>
+<h3><span class="step">6</span> <span>Skýringar á einstökum hlutum kóðans</span></h3>
+<div class="table small" role="region" tabindex="0" aria-label="Hvað heldur utan um efnið?: Skýringar á einstökum hlutum kóðans"><table><thead><tr><th scope="col">Hluti</th><th scope="col">Merking</th><th scope="col">Áhrif í dæminu</th></tr></thead><tbody><tr><th scope="row"><code>container-fluid</code></th><td>sveigjanleg breidd</td><td>nýtir tiltækt pláss</td></tr><tr><th scope="row"><code>mw-page</code></th><td>hámarksbreidd verkefnis</td><td>takmarkar hversu breitt efnið verður</td></tr></tbody></table></div>
+<p><code>px-4</code> er 24 pixlar á hvorri hlið. <code>mw-page</code>, <code>px-md-40</code> og <code>px-lg-80</code> eru ekki í venjulegu Bootstrap. Við bættum þeim þrepum við sjálf.</p>
+<h3><span class="step">7</span> <span>Hvaða áhrif hefur breytingin?</span></h3>
+<p>Ef hámarksbreiddin fellur út sést munurinn helst í mjög breiðum glugga.</p>
+<h3><span class="step">8</span> <span>Algeng mistök og hvernig má forðast þau</span></h3>
+<p>Að setja <code>row</code> beint á síðuna án container. Neikvæð <button type="button" class="term" popovertarget="term-margin">margin</button> hennar geta þá valdið láréttri skrun.</p>
+<p>Hafðu bakgrunnslit á <code>section</code> og container inni í henni.</p>
+<h3><span class="step">9</span> <span>Helstu atriði</span></h3>
+<p>Berðu saman breidd ytri einingar og innra bil hennar.</p>
+<h3><span class="step">10</span> <span>Ítarefni</span></h3>
+<ul class="docs"><li><a href="https://getbootstrap.com/docs/5.3/layout/containers/">Bootstrap: Containers</a></li></ul></div>
+<div class="en" lang="en">
+<div class="shown"><h3>What is being explained?</h3><p>The box that keeps the content away from the edges of the screen. Its side space is coloured here.</p><div class="shown-images"><figure><img class="preview" src="assets/show-container.jpg" alt="The section with the cards, with coloured areas at both sides" width="1280" height="504" loading="lazy"><figcaption>The pink areas are the container's padding. The content stays between them</figcaption></figure></div></div>
+<h3>Definition</h3>
+<p class="lead">A container is the box that holds the page content and gives it side margins.</p>
+<dl><dt>Purpose</dt><dd>Text would otherwise touch the edges of the screen, and lines would become too long on wide monitors.</dd><dt>How it works</dt><dd><code>container</code> has a fixed maximum width at each breakpoint. <code>container-fluid</code> always fills the width.</dd><dt>Where in this project</dt><dd>We use <code>container-fluid</code> and set the maximum width ourselves, because our page is fluid up to 1440 pixels.</dd></dl>
+<h3>Practical example</h3>
+<p class="hint"><mark>Marked</mark> in the code: the part this explanation is about.</p>
+<div class="code">
+<div class="code-bar"><span class="tag bootstrap">Bootstrap</span><span class="file">emir-bootstrap/index.html</span><button type="button" data-copy>Copy</button></div>
 <pre role="group" tabindex="0" aria-label="emir-bootstrap/index.html"><code><span class="hljs-tag">&lt;<span class="hljs-name">div</span> <span class="hljs-attr">class</span>=<span class="hljs-string">&quot;<mark>container-fluid</mark> mw-page <mark>px-4</mark> <mark>px-md-40</mark> <mark>px-lg-80</mark>&quot;</span>&gt;</span></code></pre>
 </div>
-<h3><span class="is" lang="is">Kóðinn útskýrður</span><span class="en" lang="en">The code explained</span></h3>
-<p><span class="is" lang="is"><code>px-4</code> er 24 pixlar á hvorri hlið. <code>mw-page</code>, <code>px-md-40</code> og <code>px-lg-80</code> eru ekki í venjulegu Bootstrap. Við bættum þeim þrepum við sjálf.</span><span class="en" lang="en"><code>px-4</code> is 24 pixels on each side. <code>mw-page</code>, <code>px-md-40</code> and <code>px-lg-80</code> are not in standard Bootstrap. We added those steps ourselves.</span></p>
-<details><summary><span class="is" lang="is">Algeng mistök, góðar venjur og tengd hugtök</span><span class="en" lang="en">Mistakes, best practices and related concepts</span></summary><div class="fold"><h4><span class="is" lang="is">Algeng mistök</span><span class="en" lang="en">Common mistake</span></h4><p><span class="is" lang="is">Að setja <code>row</code> beint á síðuna án container. Neikvæð margin hennar geta þá valdið láréttri skrun.</span><span class="en" lang="en">Putting a <code>row</code> directly on the page without a container. Its negative margins can cause sideways scrolling.</span></p><h4><span class="is" lang="is">Góð venja</span><span class="en" lang="en">Best practice</span></h4><p><span class="is" lang="is">Hafðu bakgrunnslit á <code>section</code> og container inni í henni.</span><span class="en" lang="en">Let background colours sit on the <code>section</code>, and put the container inside it.</span></p><h4><span class="is" lang="is">Tengd hugtök</span><span class="en" lang="en">Related concepts</span></h4><ul><li><a href="chapter-4.html#bs-grid">Rows and columns</a></li><li><a href="chapter-3.html#tw-spacing"><span class="is" lang="is">Bil</span><span class="en" lang="en">Spacing</span></a></li></ul></div></details>
-<p class="docs"><strong><span class="is" lang="is">Opinber skjöl</span><span class="en" lang="en">Official documentation</span>:</strong></p><ul class="docs"><li><a href="https://getbootstrap.com/docs/5.3/layout/containers/">Bootstrap: Containers</a></li></ul>
+<h3>The code explained</h3>
+<p><code>px-4</code> is 24 pixels on each side. <code>mw-page</code>, <code>px-md-40</code> and <code>px-lg-80</code> are not in standard Bootstrap. We added those steps ourselves.</p>
+<details><summary>Mistakes, best practices and related concepts</summary><div class="fold"><h4>Common mistake</h4><p>Putting a <code>row</code> directly on the page without a container. Its negative margins can cause sideways scrolling.</p><h4>Best practice</h4><p>Let background colours sit on the <code>section</code>, and put the container inside it.</p><h4>Related concepts</h4><ul><li><a href="chapter-4.html#bs-grid">Rows and columns</a></li><li><a href="chapter-3.html#tw-spacing">Spacing</a></li></ul></div></details>
+<p class="docs"><strong>Official documentation:</strong></p><ul class="docs"><li><a href="https://getbootstrap.com/docs/5.3/layout/containers/">Bootstrap: Containers</a></li></ul></div>
 </section>
 <section id="bs-grid">
-<h2>Rows and columns</h2>
-<p class="translation"><strong><span class="is" lang="is">Á íslensku</span><span class="en" lang="en">In Icelandic</span>:</strong> <span lang="is">Raðir og dálkar</span></p>
-<div class="shown"><h3><span class="is" lang="is">Hvað er verið að útskýra?</span><span class="en" lang="en">What is being explained?</span></h3><p><span class="is" lang="is">Hvernig röð er skipt í dálka. Hver rammi er einn dálkur.</span><span class="en" lang="en">How a row is divided into columns. Each frame is one column.</span></p><div class="shown-images"><figure><img class="preview" src="assets/show-columns.jpg" alt="The top of the page with a frame around each of the two columns" width="1280" height="674" loading="lazy"><figcaption><span class="is" lang="is">Tveir dálkar með <code>col-lg-6</code>: 6 + 6 = 12 hlutar</span><span class="en" lang="en">Two columns with <code>col-lg-6</code>: 6 + 6 = 12 parts</span></figcaption></figure></div></div>
-<h3><span class="is" lang="is">Skilgreining</span><span class="en" lang="en">Definition</span></h3>
-<p class="lead"><span class="is" lang="is">Grid-kerfi Bootstrap skiptir hverri röð í 12 jafna hluta. Dálkar segja hve marga hluta þeir taka.</span><span class="en" lang="en">Bootstrap's grid divides each row into 12 equal parts. Columns say how many parts they take.</span></p>
-<dl><dt><span class="is" lang="is">Tilgangur</span><span class="en" lang="en">Purpose</span></dt><dd><span class="is" lang="is">12 er deilanleg með 2, 3, 4 og 6, svo flest útlit passa.</span><span class="en" lang="en">12 can be divided by 2, 3, 4 and 6, so most layouts fit.</span></dd><dt><span class="is" lang="is">Hvernig það virkar</span><span class="en" lang="en">How it works</span></dt><dd><span class="is" lang="is"><code>row</code> er Flexbox-container. <code>col-lg-6</code> tekur 6 af 12 hlutum, sem er helmingur, frá <code>lg</code> og upp úr. <code>row-cols-md-3</code> setur þrjá dálka í hverja röð.</span><span class="en" lang="en"><code>row</code> is a Flexbox container. <code>col-lg-6</code> takes 6 of 12 parts, which is half, from <code>lg</code> and up. <code>row-cols-md-3</code> sets three columns per row.</span></dd><dt><span class="is" lang="is">Hvar í verkefninu</span><span class="en" lang="en">Where in this project</span></dt><dd><span class="is" lang="is">Efsti hlutinn notar <code>col-lg-6</code>. Spjöldin nota <code>row-cols-md-3</code>.</span><span class="en" lang="en">The hero uses <code>col-lg-6</code>. The cards use <code>row-cols-md-3</code>.</span></dd></dl>
-<h3><span class="is" lang="is">Dæmi úr verkefninu</span><span class="en" lang="en">Practical example</span></h3>
-<p class="hint"><mark><span class="is" lang="is">Merkt</span><span class="en" lang="en">Marked</span></mark> <span class="is" lang="is">í kóðanum: það sem útskýringin fjallar um.</span><span class="en" lang="en">in the code: the part this explanation is about.</span></p>
+<h2><span class="is" lang="is">Raðir og dálkar í Bootstrap</span><span class="en" lang="en">Rows and columns</span></h2>
+<div class="is lesson" lang="is"><h3><span class="step">1</span> <span>Hvað merkir hugtakið?</span></h3>
+<p>Grid-kerfi Bootstrap skiptir hverri röð í 12 jafna hluta. Dálkar segja hve marga hluta þeir taka.</p>
+<h3><span class="step">2</span> <span>Dæmi úr daglegu lífi</span></h3>
+<p>Tveir hlutir sem taka sex af tólf reitum hvor fylla eina röð.</p>
+<h3><span class="step">3</span> <span>Hver er tilgangurinn?</span></h3>
+<p>12 er deilanleg með 2, 3, 4 og 6, svo flest útlit passa.</p>
+<h3><span class="step">4</span> <span>Hvernig virkar þetta í framkvæmd?</span></h3>
+<div class="shown-images"><figure><img class="preview" src="assets/show-columns.jpg" alt="Efsti hluti síðunnar með bleikum ramma utan um hvorn dálk." width="1280" height="674" loading="lazy"><figcaption>Tveir dálkar með <code>col-lg-6</code>: 6 + 6 = 12 hlutar</figcaption></figure></div>
+<p>Leitaðu fyrst að <code>row</code>. Fjöldi spjalda í röð er annað en fjöldi tólfthluta sem hver dálkur notar.</p>
+<h3><span class="step">5</span> <span>Dæmi um kóða</span></h3>
+<p class="hint"><mark>Merkt</mark> í kóðanum: það sem taflan í næsta lið útskýrir.</p>
 <div class="code">
-<div class="code-bar"><span class="tag bootstrap">Bootstrap</span><span class="file">emir-bootstrap/index.html</span><button type="button" data-copy><span class="is" lang="is">Afrita</span><span class="en" lang="en">Copy</span></button></div>
+<div class="code-bar"><span class="tag bootstrap">Bootstrap</span><span class="file">emir-bootstrap/index.html</span><button type="button" data-copy>Afrita</button></div>
+<pre role="group" tabindex="0" aria-label="emir-bootstrap/index.html"><code><span class="hljs-tag">&lt;<span class="hljs-name">div</span> <span class="hljs-attr">class</span>=<span class="hljs-string">&quot;<mark>row</mark> align-items-center gy-64 gx-lg-64&quot;</span>&gt;</span>
+  <span class="hljs-tag">&lt;<span class="hljs-name">div</span> <span class="hljs-attr">class</span>=<span class="hljs-string">&quot;col-lg-6&quot;</span>&gt;</span></code></pre>
+</div>
+<div class="code">
+<div class="code-bar"><span class="tag bootstrap">Bootstrap</span><span class="file">emir-bootstrap/index.html</span><button type="button" data-copy>Afrita</button></div>
+<pre role="group" tabindex="0" aria-label="emir-bootstrap/index.html"><code><span class="hljs-tag">&lt;<span class="hljs-name">ol</span> <span class="hljs-attr">class</span>=<span class="hljs-string">&quot;<mark>row</mark> row-cols-1 <mark>row-cols-md-3</mark> g-4 list-unstyled mb-0&quot;</span>&gt;</span></code></pre>
+</div>
+<h3><span class="step">6</span> <span>Skýringar á einstökum hlutum kóðans</span></h3>
+<div class="table small" role="region" tabindex="0" aria-label="Raðir og dálkar í Bootstrap: Skýringar á einstökum hlutum kóðans"><table><thead><tr><th scope="col">Hluti</th><th scope="col">Merking</th><th scope="col">Áhrif í dæminu</th></tr></thead><tbody><tr><th scope="row"><code>row</code></th><td>röð</td><td>heldur utan um dálka</td></tr><tr><th scope="row"><code>row-cols-md-3</code></th><td>fjöldi í röð</td><td>þrír frá md</td></tr></tbody></table></div>
+<p><code>g-4</code> er gutter, 24 pixlar á milli dálka. <code>gx-</code> er bara til hliðar og <code>gy-</code> bara upp og niður. Símar fá einn dálk vegna <code>row-cols-1</code>.</p>
+<h3><span class="step">7</span> <span>Hvaða áhrif hefur breytingin?</span></h3>
+<p>Á 767 <button type="button" class="term" popovertarget="term-pixel">pixla</button> breiðum skjá er eitt spjald í röð en við 768 rúmast þrjú samkvæmt reglunni.</p>
+<h3><span class="step">8</span> <span>Algeng mistök og hvernig má forðast þau</span></h3>
+<p>Að setja bakgrunn beint á <code>col</code>. Hann þekur þá líka gutter-inn. Settu <code>card</code> inn í dálkinn.</p>
+<p>Settu dálka alltaf beint inn í <code>row</code>.</p>
+<h3><span class="step">9</span> <span>Helstu atriði</span></h3>
+<p>Fjöldi spjalda í röð er annað en fjöldi tólfthluta sem hver dálkur notar.</p>
+<h3><span class="step">10</span> <span>Ítarefni</span></h3>
+<ul class="docs"><li><a href="https://getbootstrap.com/docs/5.3/layout/grid/">Bootstrap: Grid system</a></li><li><a href="https://getbootstrap.com/docs/5.3/layout/gutters/">Bootstrap: Gutters</a></li></ul></div>
+<div class="en" lang="en"><p class="translation"><strong>In Icelandic:</strong> <span lang="is">Raðir og dálkar</span></p>
+<div class="shown"><h3>What is being explained?</h3><p>How a row is divided into columns. Each frame is one column.</p><div class="shown-images"><figure><img class="preview" src="assets/show-columns.jpg" alt="The top of the page with a frame around each of the two columns" width="1280" height="674" loading="lazy"><figcaption>Two columns with <code>col-lg-6</code>: 6 + 6 = 12 parts</figcaption></figure></div></div>
+<h3>Definition</h3>
+<p class="lead">Bootstrap's grid divides each row into 12 equal parts. Columns say how many parts they take.</p>
+<dl><dt>Purpose</dt><dd>12 can be divided by 2, 3, 4 and 6, so most layouts fit.</dd><dt>How it works</dt><dd><code>row</code> is a Flexbox container. <code>col-lg-6</code> takes 6 of 12 parts, which is half, from <code>lg</code> and up. <code>row-cols-md-3</code> sets three columns per row.</dd><dt>Where in this project</dt><dd>The hero uses <code>col-lg-6</code>. The cards use <code>row-cols-md-3</code>.</dd></dl>
+<h3>Practical example</h3>
+<p class="hint"><mark>Marked</mark> in the code: the part this explanation is about.</p>
+<div class="code">
+<div class="code-bar"><span class="tag bootstrap">Bootstrap</span><span class="file">emir-bootstrap/index.html</span><button type="button" data-copy>Copy</button></div>
 <pre role="group" tabindex="0" aria-label="emir-bootstrap/index.html"><code><span class="hljs-tag">&lt;<span class="hljs-name">div</span> <span class="hljs-attr">class</span>=<span class="hljs-string">&quot;<mark>row</mark> align-items-center gy-64 gx-lg-64&quot;</span>&gt;</span>
   <span class="hljs-tag">&lt;<span class="hljs-name">div</span> <span class="hljs-attr">class</span>=<span class="hljs-string">&quot;<mark>col-lg-6</mark>&quot;</span>&gt;</span></code></pre>
 </div>
 <div class="code">
-<div class="code-bar"><span class="tag bootstrap">Bootstrap</span><span class="file">emir-bootstrap/index.html</span><button type="button" data-copy><span class="is" lang="is">Afrita</span><span class="en" lang="en">Copy</span></button></div>
+<div class="code-bar"><span class="tag bootstrap">Bootstrap</span><span class="file">emir-bootstrap/index.html</span><button type="button" data-copy>Copy</button></div>
 <pre role="group" tabindex="0" aria-label="emir-bootstrap/index.html"><code><span class="hljs-tag">&lt;<span class="hljs-name">ol</span> <span class="hljs-attr">class</span>=<span class="hljs-string">&quot;<mark>row</mark> row-cols-1 <mark>row-cols-md-3</mark> g-4 list-unstyled mb-0&quot;</span>&gt;</span></code></pre>
 </div>
-<h3><span class="is" lang="is">Kóðinn útskýrður</span><span class="en" lang="en">The code explained</span></h3>
-<p><span class="is" lang="is"><code>g-4</code> er gutter, 24 pixlar á milli dálka. <code>gx-</code> er bara til hliðar og <code>gy-</code> bara upp og niður. Símar fá einn dálk vegna <code>row-cols-1</code>.</span><span class="en" lang="en"><code>g-4</code> is the gutter, 24 pixels between columns. <code>gx-</code> is only sideways and <code>gy-</code> only up and down. Phones get one column because of <code>row-cols-1</code>.</span></p>
-<details><summary><span class="is" lang="is">Algeng mistök, góðar venjur og tengd hugtök</span><span class="en" lang="en">Mistakes, best practices and related concepts</span></summary><div class="fold"><h4><span class="is" lang="is">Algeng mistök</span><span class="en" lang="en">Common mistake</span></h4><p><span class="is" lang="is">Að setja bakgrunn beint á <code>col</code>. Hann þekur þá líka gutter-inn. Settu <code>card</code> inn í dálkinn.</span><span class="en" lang="en">Adding a background directly to <code>col</code>. It also covers the gutter. Put a <code>card</code> inside the column.</span></p><h4><span class="is" lang="is">Góð venja</span><span class="en" lang="en">Best practice</span></h4><p><span class="is" lang="is">Settu dálka alltaf beint inn í <code>row</code>.</span><span class="en" lang="en">Only place columns directly inside a <code>row</code>.</span></p><h4><span class="is" lang="is">Tengd hugtök</span><span class="en" lang="en">Related concepts</span></h4><ul><li><a href="chapter-4.html#bs-containers">Containers</a></li><li><a href="chapter-4.html#bs-breakpoints"><span class="is" lang="is">Breakpoints og responsive design</span><span class="en" lang="en">Breakpoints and responsive design</span></a></li><li><a href="chapter-3.html#tw-layout"><span class="is" lang="is">Layout með Flexbox og Grid</span><span class="en" lang="en">Layout with Flexbox and Grid</span></a></li></ul></div></details>
-<p class="docs"><strong><span class="is" lang="is">Opinber skjöl</span><span class="en" lang="en">Official documentation</span>:</strong></p><ul class="docs"><li><a href="https://getbootstrap.com/docs/5.3/layout/grid/">Bootstrap: Grid system</a></li><li><a href="https://getbootstrap.com/docs/5.3/layout/gutters/">Bootstrap: Gutters</a></li></ul>
+<h3>The code explained</h3>
+<p><code>g-4</code> is the gutter, 24 pixels between columns. <code>gx-</code> is only sideways and <code>gy-</code> only up and down. Phones get one column because of <code>row-cols-1</code>.</p>
+<details><summary>Mistakes, best practices and related concepts</summary><div class="fold"><h4>Common mistake</h4><p>Adding a background directly to <code>col</code>. It also covers the gutter. Put a <code>card</code> inside the column.</p><h4>Best practice</h4><p>Only place columns directly inside a <code>row</code>.</p><h4>Related concepts</h4><ul><li><a href="chapter-4.html#bs-containers">Containers</a></li><li><a href="chapter-4.html#bs-breakpoints">Breakpoints and responsive design</a></li><li><a href="chapter-3.html#tw-layout">Layout with Flexbox and Grid</a></li></ul></div></details>
+<p class="docs"><strong>Official documentation:</strong></p><ul class="docs"><li><a href="https://getbootstrap.com/docs/5.3/layout/grid/">Bootstrap: Grid system</a></li><li><a href="https://getbootstrap.com/docs/5.3/layout/gutters/">Bootstrap: Gutters</a></li></ul></div>
 </section>
 <section id="bs-components">
-<h2>Components</h2>
-
-<div class="shown"><h3><span class="is" lang="is">Hvað er verið að útskýra?</span><span class="en" lang="en">What is being explained?</span></h3><p><span class="is" lang="is">Tilbúin eining frá Bootstrap sem bæði lítur rétt út og virkar. Ramminn er eitt <code>accordion-item</code>.</span><span class="en" lang="en">A finished part from Bootstrap that both looks right and works. The frame is one <code>accordion-item</code>.</span></p><div class="shown-images"><figure><img class="preview" src="assets/show-accordion.jpg" alt="Three questions with a frame around the first one, which is open" width="1144" height="258" loading="lazy"><figcaption><span class="is" lang="is">Spurning sem opnast þegar þú ýtir á hana</span><span class="en" lang="en">A question that opens when you press it</span></figcaption></figure></div></div>
-<h3><span class="is" lang="is">Skilgreining</span><span class="en" lang="en">Definition</span></h3>
-<p class="lead"><span class="is" lang="is">Components eru tilbúnir hlutar af síðu: valmynd, spjöld, hnappar, accordion og fleira.</span><span class="en" lang="en">Components are finished parts of a page: navigation bar, cards, buttons, accordion and more.</span></p>
-<dl><dt><span class="is" lang="is">Tilgangur</span><span class="en" lang="en">Purpose</span></dt><dd><span class="is" lang="is">Þú færð bæði útlitið og hegðunina án þess að búa það til frá grunni.</span><span class="en" lang="en">You get both the look and the behaviour without making it from scratch.</span></dd><dt><span class="is" lang="is">Hvernig það virkar</span><span class="en" lang="en">How it works</span></dt><dd><span class="is" lang="is">Hver eining þarf ákveðna HTML-uppbyggingu. Afritaðu hana úr skjölunum og skiptu um innihald.</span><span class="en" lang="en">Each component needs a certain HTML structure. Copy it from the documentation and change the content.</span></dd><dt><span class="is" lang="is">Hvar í verkefninu</span><span class="en" lang="en">Where in this project</span></dt><dd><span class="is" lang="is">Verkefnið notar navbar, card, hnappa, form og accordion.</span><span class="en" lang="en">This project uses navbar, card, buttons, form controls and accordion.</span></dd></dl>
-<h3><span class="is" lang="is">Dæmi úr verkefninu</span><span class="en" lang="en">Practical example</span></h3>
-<p class="hint"><mark><span class="is" lang="is">Merkt</span><span class="en" lang="en">Marked</span></mark> <span class="is" lang="is">í kóðanum: það sem útskýringin fjallar um.</span><span class="en" lang="en">in the code: the part this explanation is about.</span></p>
+<h2><span class="is" lang="is">Hvernig opnast svar við spurningu?</span><span class="en" lang="en">Components</span></h2>
+<div class="is lesson" lang="is"><h3><span class="step">1</span> <span>Hvað merkir hugtakið?</span></h3>
+<p>Einingar (components) eru tilbúnir hlutar af síðu: valmynd, spjöld, hnappar, accordion og fleira.</p>
+<h3><span class="step">2</span> <span>Dæmi úr daglegu lífi</span></h3>
+<p>Númer á lykli vísar á ákveðinn skáp.</p>
+<h3><span class="step">3</span> <span>Hver er tilgangurinn?</span></h3>
+<p>Þú færð bæði útlitið og hegðunina án þess að búa það til frá grunni.</p>
+<h3><span class="step">4</span> <span>Hvernig virkar þetta í framkvæmd?</span></h3>
+<div class="shown-images"><figure><img class="preview" src="assets/show-accordion.jpg" alt="Þrjár spurningar. Bleikur rammi er utan um þá fyrstu, sem er opin." width="1144" height="258" loading="lazy"><figcaption>Spurning sem opnast þegar þú ýtir á hana</figcaption></figure></div>
+<p>Leitaðu fyrst að <code>data-bs-target</code>. Hnappur og svar þurfa að vísa saman með réttu auðkenni.</p>
+<h3><span class="step">5</span> <span>Dæmi um kóða</span></h3>
+<p class="hint"><mark>Merkt</mark> í kóðanum: það sem taflan í næsta lið útskýrir.</p>
 <div class="code">
-<div class="code-bar"><span class="tag bootstrap">Bootstrap</span><span class="file">emir-bootstrap/listamadurinn.html</span><button type="button" data-copy><span class="is" lang="is">Afrita</span><span class="en" lang="en">Copy</span></button></div>
+<div class="code-bar"><span class="tag bootstrap">Bootstrap</span><span class="file">emir-bootstrap/listamadurinn.html</span><button type="button" data-copy>Afrita</button></div>
+<pre role="group" tabindex="0" aria-label="emir-bootstrap/listamadurinn.html"><code><span class="hljs-tag">&lt;<span class="hljs-name">div</span> <span class="hljs-attr">class</span>=<span class="hljs-string">&quot;accordion-item&quot;</span>&gt;</span>
+  <span class="hljs-tag">&lt;<span class="hljs-name">h3</span> <span class="hljs-attr">class</span>=<span class="hljs-string">&quot;accordion-header&quot;</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">button</span> <span class="hljs-attr">class</span>=<span class="hljs-string">&quot;accordion-button collapsed&quot;</span> <span class="hljs-attr">type</span>=<span class="hljs-string">&quot;button&quot;</span> <span class="hljs-attr">data-bs-toggle</span>=<span class="hljs-string">&quot;collapse&quot;</span> <span class="hljs-attr"><mark>data-bs-target</mark></span>=<span class="hljs-string">&quot;#svar-1&quot;</span> <span class="hljs-attr"><mark>aria-expanded</mark></span>=<span class="hljs-string">&quot;false&quot;</span> <span class="hljs-attr">aria-controls</span>=<span class="hljs-string">&quot;svar-1&quot;</span>&gt;</span>Hvar er málverkið í raun og veru?<span class="hljs-tag">&lt;/<span class="hljs-name">button</span>&gt;</span>
+  <span class="hljs-tag">&lt;/<span class="hljs-name">h3</span>&gt;</span>
+  <span class="hljs-tag">&lt;<span class="hljs-name">div</span> <span class="hljs-attr">id</span>=<span class="hljs-string">&quot;svar-1&quot;</span> <span class="hljs-attr">class</span>=<span class="hljs-string">&quot;accordion-collapse collapse&quot;</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">p</span> <span class="hljs-attr">class</span>=<span class="hljs-string">&quot;accordion-body mw-42&quot;</span>&gt;</span>Í safninu Louvre Abu Dhabi. Það er olía á striga, 45,5 × 90 sentimetrar, málað árið 1878.<span class="hljs-tag">&lt;/<span class="hljs-name">p</span>&gt;</span></code></pre>
+</div>
+<h3><span class="step">6</span> <span>Skýringar á einstökum hlutum kóðans</span></h3>
+<div class="table small" role="region" tabindex="0" aria-label="Hvernig opnast svar við spurningu?: Skýringar á einstökum hlutum kóðans"><table><thead><tr><th scope="col">Hluti</th><th scope="col">Merking</th><th scope="col">Áhrif í dæminu</th></tr></thead><tbody><tr><th scope="row"><code>data-bs-target</code></th><td>vísun á svar</td><td>velur rétt svæði</td></tr><tr><th scope="row"><code>aria-expanded</code></th><td>opin eða lokuð staða</td><td>upplýsir hjálpartæki</td></tr></tbody></table></div>
+<p>Hnappurinn opnar eininguna sem er nefnt í <code>data-bs-target</code>. <code>aria-expanded</code> segir skjálesurum hvort það sé opið og Bootstrap uppfærir það.</p>
+<h3><span class="step">7</span> <span>Hvaða áhrif hefur breytingin?</span></h3>
+<p>Ef vísunin bendir á annað auðkenni getur rangt svar opnast eða ekkert gerst.</p>
+<div class="live" data-live="question" hidden>
+<p>Opnaðu svarið hér. Fylgstu með auðkennda gildinu í kóðanum um leið og svarið birtist eða hverfur.</p>
+<div class="demo-area"><button type="button" aria-expanded="false" aria-controls="sample-answer">Hvar er málverkið í raun og veru?</button>
+<p id="sample-answer" hidden>Í safninu Louvre Abu Dhabi. Það er olía á striga, 45,5 × 90 sentimetrar, málað árið 1878.</p></div>
+<div class="code"><div class="code-bar"><span class="file">Einfaldað dæmi · HTML</span></div><pre role="group" tabindex="0" aria-label="Einfaldað dæmi · HTML"><code>&lt;button data-bs-target="#svar-1" <mark>aria-expanded="<span data-expanded>false</span>"</mark>&gt;Hvar er málverkið í raun og veru?&lt;/button&gt;</code></pre></div>
+<p role="status" data-status></p>
+</div>
+<h3><span class="step">8</span> <span>Algeng mistök og hvernig má forðast þau</span></h3>
+<p>Að sleppa hluta af uppbyggingunni, til dæmis <code>accordion-collapse</code>. Þá virkar einingin ekki.</p>
+<p>Lestu það sem skjölin segja um aðgengi hverrar einingar.</p>
+<h3><span class="step">9</span> <span>Helstu atriði</span></h3>
+<p>Hnappur og svar þurfa að vísa saman með réttu auðkenni.</p>
+<h3><span class="step">10</span> <span>Ítarefni</span></h3>
+<ul class="docs"><li><a href="https://getbootstrap.com/docs/5.3/components/accordion/">Bootstrap: Accordion</a></li><li><a href="https://getbootstrap.com/docs/5.3/components/navbar/">Bootstrap: Navbar</a></li></ul></div>
+<div class="en" lang="en">
+<div class="shown"><h3>What is being explained?</h3><p>A finished part from Bootstrap that both looks right and works. The frame is one <code>accordion-item</code>.</p><div class="shown-images"><figure><img class="preview" src="assets/show-accordion.jpg" alt="Three questions with a frame around the first one, which is open" width="1144" height="258" loading="lazy"><figcaption>A question that opens when you press it</figcaption></figure></div></div>
+<h3>Definition</h3>
+<p class="lead">Components are finished parts of a page: navigation bar, cards, buttons, accordion and more.</p>
+<dl><dt>Purpose</dt><dd>You get both the look and the behaviour without making it from scratch.</dd><dt>How it works</dt><dd>Each component needs a certain HTML structure. Copy it from the documentation and change the content.</dd><dt>Where in this project</dt><dd>This project uses navbar, card, buttons, form controls and accordion.</dd></dl>
+<h3>Practical example</h3>
+<p class="hint"><mark>Marked</mark> in the code: the part this explanation is about.</p>
+<div class="code">
+<div class="code-bar"><span class="tag bootstrap">Bootstrap</span><span class="file">emir-bootstrap/listamadurinn.html</span><button type="button" data-copy>Copy</button></div>
 <pre role="group" tabindex="0" aria-label="emir-bootstrap/listamadurinn.html"><code><span class="hljs-tag">&lt;<span class="hljs-name">div</span> <span class="hljs-attr">class</span>=<span class="hljs-string">&quot;<mark>accordion-item</mark>&quot;</span>&gt;</span>
   <span class="hljs-tag">&lt;<span class="hljs-name">h3</span> <span class="hljs-attr">class</span>=<span class="hljs-string">&quot;accordion-header&quot;</span>&gt;</span>
     <span class="hljs-tag">&lt;<span class="hljs-name">button</span> <span class="hljs-attr">class</span>=<span class="hljs-string">&quot;<mark>accordion-button</mark> collapsed&quot;</span> <span class="hljs-attr">type</span>=<span class="hljs-string">&quot;button&quot;</span> <span class="hljs-attr">data-bs-toggle</span>=<span class="hljs-string">&quot;collapse&quot;</span> <span class="hljs-attr">data-bs-target</span>=<span class="hljs-string">&quot;#svar-1&quot;</span> <span class="hljs-attr">aria-expanded</span>=<span class="hljs-string">&quot;false&quot;</span> <span class="hljs-attr">aria-controls</span>=<span class="hljs-string">&quot;svar-1&quot;</span>&gt;</span>Hvar er málverkið í raun og veru?<span class="hljs-tag">&lt;/<span class="hljs-name">button</span>&gt;</span>
@@ -128,22 +274,67 @@ if (!matchMedia("(min-width: 64rem)").matches) document.querySelector("[data-cha
   <span class="hljs-tag">&lt;<span class="hljs-name">div</span> <span class="hljs-attr">id</span>=<span class="hljs-string">&quot;svar-1&quot;</span> <span class="hljs-attr">class</span>=<span class="hljs-string">&quot;accordion-collapse collapse&quot;</span>&gt;</span>
     <span class="hljs-tag">&lt;<span class="hljs-name">p</span> <span class="hljs-attr">class</span>=<span class="hljs-string">&quot;<mark>accordion-body</mark> mw-42&quot;</span>&gt;</span>Í safninu Louvre Abu Dhabi. Það er olía á striga, 45,5 × 90 sentimetrar, málað árið 1878.<span class="hljs-tag">&lt;/<span class="hljs-name">p</span>&gt;</span></code></pre>
 </div>
-<h3><span class="is" lang="is">Kóðinn útskýrður</span><span class="en" lang="en">The code explained</span></h3>
-<p><span class="is" lang="is">Hnappurinn opnar elementið sem er nefnt í <code>data-bs-target</code>. <code>aria-expanded</code> segir skjálesurum hvort það sé opið og Bootstrap uppfærir það.</span><span class="en" lang="en">The button opens the element named in <code>data-bs-target</code>. <code>aria-expanded</code> tells screen readers whether it is open, and Bootstrap updates it.</span></p>
-<details><summary><span class="is" lang="is">Algeng mistök, góðar venjur og tengd hugtök</span><span class="en" lang="en">Mistakes, best practices and related concepts</span></summary><div class="fold"><h4><span class="is" lang="is">Algeng mistök</span><span class="en" lang="en">Common mistake</span></h4><p><span class="is" lang="is">Að sleppa hluta af uppbyggingunni, til dæmis <code>accordion-collapse</code>. Þá virkar einingin ekki.</span><span class="en" lang="en">Leaving out part of the structure, for example <code>accordion-collapse</code>. Then the component does not work.</span></p><h4><span class="is" lang="is">Góð venja</span><span class="en" lang="en">Best practice</span></h4><p><span class="is" lang="is">Lestu það sem skjölin segja um aðgengi hverrar einingar.</span><span class="en" lang="en">Read the accessibility notes for each component in the documentation.</span></p><h4><span class="is" lang="is">Tengd hugtök</span><span class="en" lang="en">Related concepts</span></h4><ul><li><a href="chapter-1.html#component-based">Component-based styling</a></li><li><a href="chapter-4.html#bs-javascript">JavaScript components</a></li></ul></div></details>
-<p class="docs"><strong><span class="is" lang="is">Opinber skjöl</span><span class="en" lang="en">Official documentation</span>:</strong></p><ul class="docs"><li><a href="https://getbootstrap.com/docs/5.3/components/accordion/">Bootstrap: Accordion</a></li><li><a href="https://getbootstrap.com/docs/5.3/components/navbar/">Bootstrap: Navbar</a></li></ul>
+<h3>The code explained</h3>
+<p>The button opens the element named in <code>data-bs-target</code>. <code>aria-expanded</code> tells screen readers whether it is open, and Bootstrap updates it.</p>
+<details><summary>Mistakes, best practices and related concepts</summary><div class="fold"><h4>Common mistake</h4><p>Leaving out part of the structure, for example <code>accordion-collapse</code>. Then the component does not work.</p><h4>Best practice</h4><p>Read the accessibility notes for each component in the documentation.</p><h4>Related concepts</h4><ul><li><a href="chapter-1.html#component-based">Component-based: Bootstrap's way</a></li><li><a href="chapter-4.html#bs-javascript">JavaScript components</a></li></ul></div></details>
+<p class="docs"><strong>Official documentation:</strong></p><ul class="docs"><li><a href="https://getbootstrap.com/docs/5.3/components/accordion/">Bootstrap: Accordion</a></li><li><a href="https://getbootstrap.com/docs/5.3/components/navbar/">Bootstrap: Navbar</a></li></ul></div>
 </section>
 <section id="bs-utilities">
-<h2><span class="is" lang="is">Utility-klasar í Bootstrap</span><span class="en" lang="en">Bootstrap's utility classes</span></h2>
-
-<div class="shown"><h3><span class="is" lang="is">Hvað er verið að útskýra?</span><span class="en" lang="en">What is being explained?</span></h3><p><span class="is" lang="is">Litlu klasarnir í Bootstrap og hvernig við bættum fleirum við. <code>bg-plaster</code> á spjaldinu í rammanum er einn þeirra sem við bjuggum til.</span><span class="en" lang="en">Bootstrap's small classes, and how we added more of them. <code>bg-plaster</code> on the framed card is one that we made.</span></p><div class="shown-images"><figure><img class="preview" src="assets/show-card.jpg" alt="Three cards with a frame around the first one" width="1168" height="273" loading="lazy"><figcaption><span class="is" lang="is"><code>p-4</code> kemur frá Bootstrap. <code>bg-plaster</code> og <code>p-lg-32</code> eru okkar</span><span class="en" lang="en"><code>p-4</code> comes from Bootstrap. <code>bg-plaster</code> and <code>p-lg-32</code> are ours</span></figcaption></figure></div></div>
-<h3><span class="is" lang="is">Skilgreining</span><span class="en" lang="en">Definition</span></h3>
-<p class="lead"><span class="is" lang="is">Bootstrap á líka litla klasa sem gera einn hlut, til dæmis <code>mt-3</code> og <code>d-flex</code>.</span><span class="en" lang="en">Bootstrap also has small classes that do one thing, such as <code>mt-3</code> and <code>d-flex</code>.</span></p>
-<dl><dt><span class="is" lang="is">Tilgangur</span><span class="en" lang="en">Purpose</span></dt><dd><span class="is" lang="is">Þeir laga einingar og layout til án þess að þú skrifir eigið CSS.</span><span class="en" lang="en">They adjust components and layout without custom CSS.</span></dd><dt><span class="is" lang="is">Hvernig það virkar</span><span class="en" lang="en">How it works</span></dt><dd><span class="is" lang="is">Kvarðinn fyrir bil hefur þrep 0 til 5. Utility API býr til nýja klasa úr lista af gildum.</span><span class="en" lang="en">The spacing scale has steps 0 to 5. The utility API creates new classes from a list of values.</span></dd><dt><span class="is" lang="is">Hvar í verkefninu</span><span class="en" lang="en">Where in this project</span></dt><dd><span class="is" lang="is">Hönnunin þurfti fleiri þrep og eigin liti, svo við bættum þeim við.</span><span class="en" lang="en">The design needed more steps and its own colours, so we added them.</span></dd></dl>
-<h3><span class="is" lang="is">Dæmi úr verkefninu</span><span class="en" lang="en">Practical example</span></h3>
-<p class="hint"><mark><span class="is" lang="is">Merkt</span><span class="en" lang="en">Marked</span></mark> <span class="is" lang="is">í kóðanum: það sem útskýringin fjallar um.</span><span class="en" lang="en">in the code: the part this explanation is about.</span></p>
+<h2><span class="is" lang="is">Einstakar stillingar í Bootstrap</span><span class="en" lang="en">Bootstrap's utility classes</span></h2>
+<div class="is lesson" lang="is"><h3><span class="step">1</span> <span>Hvað merkir hugtakið?</span></h3>
+<p>Bootstrap á líka litla <button type="button" class="term" popovertarget="term-class">klasa</button> sem gera einn hlut, til dæmis <code>mt-3</code> og <code>d-flex</code>.</p>
+<h3><span class="step">2</span> <span>Dæmi úr daglegu lífi</span></h3>
+<p>Stærð merkt M fer eftir stærðartöflu framleiðandans.</p>
+<h3><span class="step">3</span> <span>Hver er tilgangurinn?</span></h3>
+<p>Þeir laga einingar og layout til án þess að þú skrifir eigið CSS.</p>
+<h3><span class="step">4</span> <span>Hvernig virkar þetta í framkvæmd?</span></h3>
+<div class="shown-images"><figure><img class="preview" src="assets/show-card.jpg" alt="Þrjú sýningarspjöld í röð. Bleikur rammi er utan um það fyrsta." width="1168" height="273" loading="lazy"><figcaption><code>p-4</code> kemur frá Bootstrap. <code>bg-plaster</code> og <code>p-lg-32</code> eru okkar</figcaption></figure></div>
+<p>Leitaðu fyrst að <code>$spacers</code>. Leitaðu í stærðartöflunni áður en þú túlkar töluna.</p>
+<h3><span class="step">5</span> <span>Dæmi um kóða</span></h3>
+<p class="hint"><mark>Merkt</mark> í kóðanum: það sem taflan í næsta lið útskýrir.</p>
 <div class="code">
-<div class="code-bar"><span class="tag bootstrap">Bootstrap</span><span class="file">emir-bootstrap/scss/_tokens.scss</span><button type="button" data-copy><span class="is" lang="is">Afrita</span><span class="en" lang="en">Copy</span></button></div>
+<div class="code-bar"><span class="tag bootstrap">Bootstrap</span><span class="file">emir-bootstrap/scss/_tokens.scss</span><button type="button" data-copy>Afrita</button></div>
+<pre role="group" tabindex="0" aria-label="emir-bootstrap/scss/_tokens.scss"><code><span class="hljs-variable"><mark>$spacers</mark></span>: (
+  <span class="hljs-number">0</span>: <span class="hljs-number">0</span>,
+  <span class="hljs-number">1</span>: <span class="hljs-number">0.25rem</span>,
+  <span class="hljs-number">2</span>: <span class="hljs-number">0.5rem</span>,
+  <span class="hljs-number">3</span>: <span class="hljs-number">1rem</span>,
+  <span class="hljs-number">4</span>: <span class="hljs-number">1.5rem</span>,
+  <span class="hljs-number">5</span>: <span class="hljs-number">3rem</span>,
+  <span class="hljs-number">12</span>: <span class="hljs-number">0.75rem</span>,
+  <span class="hljs-number">20</span>: <span class="hljs-number">1.25rem</span>,
+  <span class="hljs-number">32</span>: <span class="hljs-number">2rem</span>,
+  <span class="hljs-number">40</span>: <span class="hljs-number">2.5rem</span>,
+  <span class="hljs-number">64</span>: <span class="hljs-number">4rem</span>,
+  <span class="hljs-number">80</span>: <span class="hljs-number">5rem</span>,
+  <span class="hljs-number">96</span>: <span class="hljs-number">6rem</span>
+);</code></pre>
+</div>
+<div class="code">
+<div class="code-bar"><span class="tag bootstrap">Bootstrap</span><span class="file">emir-bootstrap/scss/styles.scss</span><button type="button" data-copy>Afrita</button></div>
+<pre role="group" tabindex="0" aria-label="emir-bootstrap/scss/styles.scss"><code>&quot;emir-<span class="hljs-attribute">background</span>&quot;: (property: background-color, class: bg, values: <span class="hljs-variable">$emir-colors</span>),</code></pre>
+</div>
+<h3><span class="step">6</span> <span>Skýringar á einstökum hlutum kóðans</span></h3>
+<div class="table small" role="region" tabindex="0" aria-label="Einstakar stillingar í Bootstrap: Skýringar á einstökum hlutum kóðans"><table><thead><tr><th scope="col">Hluti</th><th scope="col">Merking</th><th scope="col">Áhrif í dæminu</th></tr></thead><tbody><tr><th scope="row"><code>$spacers</code></th><td>listi bilstærða</td><td>tengir heiti og gildi</td></tr><tr><th scope="row"><code>mt-32</code></th><td>viðbót verkefnisins</td><td>32 px ofan við hlut við 16 px grunnletur</td></tr></tbody></table></div>
+<p>Þrep 1 til 5 eru frá Bootstrap. Hin eru okkar og heita eftir pixlum: <code>mt-32</code> er 32 pixlar. Síðasta línan býr til <code>bg-plaster</code>, <code>bg-brick</code> og hina litina.</p>
+<h3><span class="step">7</span> <span>Hvaða áhrif hefur breytingin?</span></h3>
+<p>Ef aðeins sjálfgefinn listi er notaður vantar viðbótarþrep verkefnisins.</p>
+<h3><span class="step">8</span> <span>Algeng mistök og hvernig má forðast þau</span></h3>
+<p>Að gera ráð fyrir að tölurnar séu þær sömu og í Tailwind. <code>p-4</code> er 24 pixlar í Bootstrap en 16 í Tailwind.</p>
+<p>Skráðu hvaða klasar eru þínir eigin, svo aðrir leiti ekki að þeim í skjölunum.</p>
+<h3><span class="step">9</span> <span>Helstu atriði</span></h3>
+<p>Leitaðu í stærðartöflunni áður en þú túlkar töluna.</p>
+<h3><span class="step">10</span> <span>Ítarefni</span></h3>
+<ul class="docs"><li><a href="https://getbootstrap.com/docs/5.3/utilities/spacing/">Bootstrap: Spacing</a></li><li><a href="https://getbootstrap.com/docs/5.3/utilities/api/">Bootstrap: Utility API</a></li></ul></div>
+<div class="en" lang="en">
+<div class="shown"><h3>What is being explained?</h3><p>Bootstrap's small classes, and how we added more of them. <code>bg-plaster</code> on the framed card is one that we made.</p><div class="shown-images"><figure><img class="preview" src="assets/show-card.jpg" alt="Three cards with a frame around the first one" width="1168" height="273" loading="lazy"><figcaption><code>p-4</code> comes from Bootstrap. <code>bg-plaster</code> and <code>p-lg-32</code> are ours</figcaption></figure></div></div>
+<h3>Definition</h3>
+<p class="lead">Bootstrap also has small classes that do one thing, such as <code>mt-3</code> and <code>d-flex</code>.</p>
+<dl><dt>Purpose</dt><dd>They adjust components and layout without custom CSS.</dd><dt>How it works</dt><dd>The spacing scale has steps 0 to 5. The utility API creates new classes from a list of values.</dd><dt>Where in this project</dt><dd>The design needed more steps and its own colours, so we added them.</dd></dl>
+<h3>Practical example</h3>
+<p class="hint"><mark>Marked</mark> in the code: the part this explanation is about.</p>
+<div class="code">
+<div class="code-bar"><span class="tag bootstrap">Bootstrap</span><span class="file">emir-bootstrap/scss/_tokens.scss</span><button type="button" data-copy>Copy</button></div>
 <pre role="group" tabindex="0" aria-label="emir-bootstrap/scss/_tokens.scss"><code><span class="hljs-variable">$spacers</span>: (
   <span class="hljs-number">0</span>: <span class="hljs-number">0</span>,
   <span class="hljs-number">1</span>: <span class="hljs-number">0.25rem</span>,
@@ -161,25 +352,77 @@ if (!matchMedia("(min-width: 64rem)").matches) document.querySelector("[data-cha
 );</code></pre>
 </div>
 <div class="code">
-<div class="code-bar"><span class="tag bootstrap">Bootstrap</span><span class="file">emir-bootstrap/scss/styles.scss</span><button type="button" data-copy><span class="is" lang="is">Afrita</span><span class="en" lang="en">Copy</span></button></div>
+<div class="code-bar"><span class="tag bootstrap">Bootstrap</span><span class="file">emir-bootstrap/scss/styles.scss</span><button type="button" data-copy>Copy</button></div>
 <pre role="group" tabindex="0" aria-label="emir-bootstrap/scss/styles.scss"><code>&quot;emir-<span class="hljs-attribute">background</span>&quot;: (property: background-color, class: <mark>bg</mark>, values: <span class="hljs-variable">$emir-colors</span>),</code></pre>
 </div>
-<h3><span class="is" lang="is">Kóðinn útskýrður</span><span class="en" lang="en">The code explained</span></h3>
-<p><span class="is" lang="is">Þrep 1 til 5 eru frá Bootstrap. Hin eru okkar og heita eftir pixlum: <code>mt-32</code> er 32 pixlar. Síðasta línan býr til <code>bg-plaster</code>, <code>bg-brick</code> og hina litina.</span><span class="en" lang="en">Steps 1 to 5 are Bootstrap's own. The rest are ours, named after pixels: <code>mt-32</code> is 32 pixels. The last line creates <code>bg-plaster</code>, <code>bg-brick</code> and the other colours.</span></p>
-<details><summary><span class="is" lang="is">Algeng mistök, góðar venjur og tengd hugtök</span><span class="en" lang="en">Mistakes, best practices and related concepts</span></summary><div class="fold"><h4><span class="is" lang="is">Algeng mistök</span><span class="en" lang="en">Common mistake</span></h4><p><span class="is" lang="is">Að gera ráð fyrir að tölurnar séu þær sömu og í Tailwind. <code>p-4</code> er 24 pixlar í Bootstrap en 16 í Tailwind.</span><span class="en" lang="en">Assuming the numbers match Tailwind. <code>p-4</code> is 24 pixels in Bootstrap but 16 in Tailwind.</span></p><h4><span class="is" lang="is">Góð venja</span><span class="en" lang="en">Best practice</span></h4><p><span class="is" lang="is">Skráðu hvaða klasar eru þínir eigin, svo aðrir leiti ekki að þeim í skjölunum.</span><span class="en" lang="en">Write down which classes are your own, so others do not search for them in the documentation.</span></p><h4><span class="is" lang="is">Tengd hugtök</span><span class="en" lang="en">Related concepts</span></h4><ul><li><a href="chapter-3.html#utility-class">Utility classes</a></li><li><a href="chapter-3.html#tw-spacing"><span class="is" lang="is">Bil</span><span class="en" lang="en">Spacing</span></a></li><li><a href="chapter-4.html#bs-customisation"><span class="is" lang="is">Aðlögun og eigið CSS</span><span class="en" lang="en">Customisation and custom CSS</span></a></li></ul></div></details>
-<p class="docs"><strong><span class="is" lang="is">Opinber skjöl</span><span class="en" lang="en">Official documentation</span>:</strong></p><ul class="docs"><li><a href="https://getbootstrap.com/docs/5.3/utilities/spacing/">Bootstrap: Spacing</a></li><li><a href="https://getbootstrap.com/docs/5.3/utilities/api/">Bootstrap: Utility API</a></li></ul>
+<h3>The code explained</h3>
+<p>Steps 1 to 5 are Bootstrap's own. The rest are ours, named after pixels: <code>mt-32</code> is 32 pixels. The last line creates <code>bg-plaster</code>, <code>bg-brick</code> and the other colours.</p>
+<details><summary>Mistakes, best practices and related concepts</summary><div class="fold"><h4>Common mistake</h4><p>Assuming the numbers match Tailwind. <code>p-4</code> is 24 pixels in Bootstrap but 16 in Tailwind.</p><h4>Best practice</h4><p>Write down which classes are your own, so others do not search for them in the documentation.</p><h4>Related concepts</h4><ul><li><a href="chapter-3.html#utility-class">Utility classes</a></li><li><a href="chapter-3.html#tw-spacing">Spacing</a></li><li><a href="chapter-4.html#bs-customisation">Customisation and custom CSS</a></li></ul></div></details>
+<p class="docs"><strong>Official documentation:</strong></p><ul class="docs"><li><a href="https://getbootstrap.com/docs/5.3/utilities/spacing/">Bootstrap: Spacing</a></li><li><a href="https://getbootstrap.com/docs/5.3/utilities/api/">Bootstrap: Utility API</a></li></ul></div>
 </section>
 <section id="bs-breakpoints">
-<h2><span class="is" lang="is">Breakpoints og responsive design</span><span class="en" lang="en">Breakpoints and responsive design</span></h2>
-
-<div class="shown"><h3><span class="is" lang="is">Hvað er verið að útskýra?</span><span class="en" lang="en">What is being explained?</span></h3><p><span class="is" lang="is">Skjábreiddin þar sem einn dálkur verður að tveimur.</span><span class="en" lang="en">The screen width where one column becomes two.</span></p><div class="shown-images"><figure class="narrow"><img class="preview" src="assets/show-phone.jpg" alt="On a phone the text and the painting are below each other" width="375" height="822" loading="lazy"><figcaption><span class="is" lang="is">Sími, 375 pixlar: einn dálkur</span><span class="en" lang="en">Phone, 375 pixels: one column</span></figcaption></figure><figure><img class="preview" src="assets/show-wide.jpg" alt="On a wide screen the text and the painting are side by side" width="1280" height="674" loading="lazy"><figcaption><span class="is" lang="is">Breiður skjár, 1280 pixlar: tveir dálkar</span><span class="en" lang="en">Wide screen, 1280 pixels: two columns</span></figcaption></figure></div></div>
-<h3><span class="is" lang="is">Skilgreining</span><span class="en" lang="en">Definition</span></h3>
-<p class="lead"><span class="is" lang="is">Breakpoint er skjábreidd þar sem útlitið getur breyst.</span><span class="en" lang="en">A breakpoint is a screen width where the layout may change.</span></p>
-<dl><dt><span class="is" lang="is">Tilgangur</span><span class="en" lang="en">Purpose</span></dt><dd><span class="is" lang="is">Þú ákveður við hvaða breidd er pláss fyrir fleiri dálka.</span><span class="en" lang="en">You decide at which widths there is room for more columns.</span></dd><dt><span class="is" lang="is">Hvernig það virkar</span><span class="en" lang="en">How it works</span></dt><dd><span class="is" lang="is">Breakpoint fer inn í klasanafnið: <code>py-lg-96</code> gildir frá <code>lg</code> og upp úr. Bootstrap er mobile first eins og Tailwind.</span><span class="en" lang="en">The breakpoint goes inside the class name: <code>py-lg-96</code> applies from <code>lg</code> and up. Like Tailwind, Bootstrap is mobile first.</span></dd><dt><span class="is" lang="is">Hvar í verkefninu</span><span class="en" lang="en">Where in this project</span></dt><dd><span class="is" lang="is"><code>lg</code> í Bootstrap er venjulega 992 pixlar en 1024 í Tailwind. Við breyttum Bootstrap svo báðar útgáfur breytist við sömu breidd.</span><span class="en" lang="en">Bootstrap's <code>lg</code> is normally 992 pixels and Tailwind's is 1024. We changed Bootstrap's so both versions change at the same width.</span></dd></dl>
-<h3><span class="is" lang="is">Dæmi úr verkefninu</span><span class="en" lang="en">Practical example</span></h3>
-<p class="hint"><mark><span class="is" lang="is">Merkt</span><span class="en" lang="en">Marked</span></mark> <span class="is" lang="is">í kóðanum: það sem útskýringin fjallar um.</span><span class="en" lang="en">in the code: the part this explanation is about.</span></p>
+<h2><span class="is" lang="is">Hvar breytist uppsetningin?</span><span class="en" lang="en">Breakpoints and responsive design</span></h2>
+<div class="is lesson" lang="is"><h3><span class="step">1</span> <span>Hvað merkir hugtakið?</span></h3>
+<p>Brotpunktur er breidd vafragluggans þar sem útlitið getur breyst.</p>
+<h3><span class="step">2</span> <span>Dæmi úr daglegu lífi</span></h3>
+<p>Aldurstakmark segir frá hvaða aldri regla gildir.</p>
+<h3><span class="step">3</span> <span>Hver er tilgangurinn?</span></h3>
+<p>Þú ákveður við hvaða breidd er pláss fyrir fleiri dálka.</p>
+<h3><span class="step">4</span> <span>Hvernig virkar þetta í framkvæmd?</span></h3>
+<div class="shown-images"><figure class="narrow"><img class="preview" src="assets/show-phone.jpg" alt="Efsti hluti síðunnar í síma. Textinn er fyrir ofan málverkið." width="375" height="822" loading="lazy"><figcaption>Sími, 375 pixlar: einn dálkur</figcaption></figure><figure><img class="preview" src="assets/show-wide.jpg" alt="Efsti hluti síðunnar á breiðum skjá. Textinn og málverkið eru hlið við hlið." width="1280" height="674" loading="lazy"><figcaption>Breiður skjár, 1280 pixlar: tveir dálkar</figcaption></figure></div>
+<p>Leitaðu fyrst að <code>$grid-breakpoints</code>. Sama heiti getur táknað ólíka breidd milli verkefna.</p>
+<h3><span class="step">5</span> <span>Dæmi um kóða</span></h3>
+<p class="hint"><mark>Merkt</mark> í kóðanum: það sem taflan í næsta lið útskýrir.</p>
 <div class="code">
-<div class="code-bar"><span class="tag bootstrap">Bootstrap</span><span class="file">emir-bootstrap/scss/_tokens.scss</span><button type="button" data-copy><span class="is" lang="is">Afrita</span><span class="en" lang="en">Copy</span></button></div>
+<div class="code-bar"><span class="tag bootstrap">Bootstrap</span><span class="file">emir-bootstrap/scss/_tokens.scss</span><button type="button" data-copy>Afrita</button></div>
+<pre role="group" tabindex="0" aria-label="emir-bootstrap/scss/_tokens.scss"><code><span class="hljs-variable"><mark>$grid-breakpoints</mark></span>: (
+  xs: <span class="hljs-number">0</span>,
+  sm: <span class="hljs-number">640px</span>,
+  md: <span class="hljs-number">768px</span>,
+  <mark>lg</mark>: <span class="hljs-number">1024px</span>,
+  xl: <span class="hljs-number">1280px</span>,
+  xxl: <span class="hljs-number">1536px</span>
+);</code></pre>
+</div>
+<div class="code">
+<div class="code-bar"><span class="tag bootstrap">Bootstrap</span><span class="file">emir-bootstrap/scss/_custom.scss</span><button type="button" data-copy>Afrita</button></div>
+<pre role="group" tabindex="0" aria-label="emir-bootstrap/scss/_custom.scss"><code><span class="hljs-keyword">@include</span> media-breakpoint-up(<mark>lg</mark>) {
+  <span class="hljs-selector-class">.section-title</span> {
+    <span class="hljs-attribute">font-size</span>: <span class="hljs-number">3rem</span>;
+    <span class="hljs-selector-tag">line</span>-<span class="hljs-attribute">height</span>: <span class="hljs-number">1.15</span>;
+  }
+}</code></pre>
+</div>
+<h3><span class="step">6</span> <span>Skýringar á einstökum hlutum kóðans</span></h3>
+<div class="table small" role="region" tabindex="0" aria-label="Hvar breytist uppsetningin?: Skýringar á einstökum hlutum kóðans"><table><thead><tr><th scope="col">Hluti</th><th scope="col">Merking</th><th scope="col">Áhrif í dæminu</th></tr></thead><tbody><tr><th scope="row"><code>$grid-breakpoints</code></th><td>listi lágmarksbreidda</td><td>geymir mörkin</td></tr><tr><th scope="row"><code>lg</code></th><td>heiti þreps</td><td>1024 px hér</td></tr></tbody></table></div>
+<p>Listinn geymir minnstu breidd fyrir hvert nafn. Í okkar eigin CSS skrifar <code>media-breakpoint-up(lg)</code> media query fyrir okkur.</p>
+<h3><span class="step">7</span> <span>Hvaða áhrif hefur breytingin?</span></h3>
+<p>Við 1000 pixla hefur sjálfgefið Bootstrap náð lg en þessi útgáfa bíður til 1024.</p>
+<div class="live" data-live="marks" hidden>
+<p>Hvenær tekur <code>lg</code> gildi? Myndin sýnir tvo dálka þegar <code>lg</code> er virkt, annars einn. Veldu hvor mörkin myndin á að nota.</p>
+<fieldset class="choices"><legend>Mörk sem myndin fylgir</legend><label><input type="radio" name="marks-list" value="992" checked> Sjálfgefin mörk Bootstrap</label><label><input type="radio" name="marks-list" value="1024"> Mörk sýningarinnar</label></fieldset>
+<div class="slider"><label for="marks-width">Breidd glugga</label><span class="exact"><input type="number" min="900" max="1100" step="1" value="1000" aria-label="Breidd glugga í pixlum" data-number> px</span><input id="marks-width" type="range" min="900" max="1100" step="1" value="1000" data-width></div>
+<div class="choices" role="group" aria-label="Veldu nákvæma breidd"><button type="button" data-try="991">991 px</button><button type="button" data-try="992">992 px</button><button type="button" data-try="1000">1000 px</button><button type="button" data-try="1023">1023 px</button><button type="button" data-try="1024">1024 px</button></div>
+<div class="window" role="img" aria-label="Dálkarnir í glugganum"><div class="window-page" data-page><div class="window-cards" data-cards><span>Texti</span><span>Málverk</span></div></div></div>
+<div class="table small"><table><caption>Er lg virkt við þessa breidd?</caption><thead><tr><th scope="col">Mörk</th><th scope="col">lg byrjar</th><th scope="col">Staða núna</th></tr></thead><tbody><tr><th scope="row">Sjálfgefin mörk Bootstrap</th><td>992 px</td><td data-state="992"></td></tr><tr><th scope="row">Mörk sýningarinnar</th><td>1024 px</td><td data-state="1024"></td></tr></tbody></table></div>
+<p role="status" data-status></p>
+</div>
+<h3><span class="step">8</span> <span>Algeng mistök og hvernig má forðast þau</span></h3>
+<p>Að rugla röðinni: Tailwind skrifar <code>lg:py-24</code> en Bootstrap <code>py-lg-96</code>.</p>
+<p>Dragðu gluggann hægt úr mjóu í breitt. Leitaðu að stöðum þar sem útlitið brotnar á milli breakpoints.</p>
+<h3><span class="step">9</span> <span>Helstu atriði</span></h3>
+<p>Sama heiti getur táknað ólíka breidd milli verkefna.</p>
+<h3><span class="step">10</span> <span>Ítarefni</span></h3>
+<ul class="docs"><li><a href="https://getbootstrap.com/docs/5.3/layout/breakpoints/">Bootstrap: Breakpoints</a></li></ul></div>
+<div class="en" lang="en">
+<div class="shown"><h3>What is being explained?</h3><p>The screen width where one column becomes two.</p><div class="shown-images"><figure class="narrow"><img class="preview" src="assets/show-phone.jpg" alt="On a phone the text and the painting are below each other" width="375" height="822" loading="lazy"><figcaption>Phone, 375 pixels: one column</figcaption></figure><figure><img class="preview" src="assets/show-wide.jpg" alt="On a wide screen the text and the painting are side by side" width="1280" height="674" loading="lazy"><figcaption>Wide screen, 1280 pixels: two columns</figcaption></figure></div></div>
+<h3>Definition</h3>
+<p class="lead">A breakpoint is a screen width where the layout may change.</p>
+<dl><dt>Purpose</dt><dd>You decide at which widths there is room for more columns.</dd><dt>How it works</dt><dd>The breakpoint goes inside the class name: <code>py-lg-96</code> applies from <code>lg</code> and up. Like Tailwind, Bootstrap is mobile first.</dd><dt>Where in this project</dt><dd>Bootstrap's <code>lg</code> is normally 992 pixels and Tailwind's is 1024. We changed Bootstrap's so both versions change at the same width.</dd></dl>
+<h3>Practical example</h3>
+<p class="hint"><mark>Marked</mark> in the code: the part this explanation is about.</p>
+<div class="code">
+<div class="code-bar"><span class="tag bootstrap">Bootstrap</span><span class="file">emir-bootstrap/scss/_tokens.scss</span><button type="button" data-copy>Copy</button></div>
 <pre role="group" tabindex="0" aria-label="emir-bootstrap/scss/_tokens.scss"><code><span class="hljs-variable">$grid-breakpoints</span>: (
   xs: <span class="hljs-number">0</span>,
   sm: <span class="hljs-number">640px</span>,
@@ -190,7 +433,7 @@ if (!matchMedia("(min-width: 64rem)").matches) document.querySelector("[data-cha
 );</code></pre>
 </div>
 <div class="code">
-<div class="code-bar"><span class="tag bootstrap">Bootstrap</span><span class="file">emir-bootstrap/scss/_custom.scss</span><button type="button" data-copy><span class="is" lang="is">Afrita</span><span class="en" lang="en">Copy</span></button></div>
+<div class="code-bar"><span class="tag bootstrap">Bootstrap</span><span class="file">emir-bootstrap/scss/_custom.scss</span><button type="button" data-copy>Copy</button></div>
 <pre role="group" tabindex="0" aria-label="emir-bootstrap/scss/_custom.scss"><code><span class="hljs-keyword">@include</span> media-breakpoint-up(<mark>lg</mark>) {
   <span class="hljs-selector-class">.section-title</span> {
     <span class="hljs-attribute">font-size</span>: <span class="hljs-number">3rem</span>;
@@ -198,30 +441,34 @@ if (!matchMedia("(min-width: 64rem)").matches) document.querySelector("[data-cha
   }
 }</code></pre>
 </div>
-<h3><span class="is" lang="is">Kóðinn útskýrður</span><span class="en" lang="en">The code explained</span></h3>
-<p><span class="is" lang="is">Listinn geymir minnstu breidd fyrir hvert nafn. Í okkar eigin CSS skrifar <code>media-breakpoint-up(lg)</code> media query fyrir okkur.</span><span class="en" lang="en">The list holds the smallest width for each name. In our own CSS, <code>media-breakpoint-up(lg)</code> writes the media query for us.</span></p>
-<details><summary><span class="is" lang="is">Algeng mistök, góðar venjur og tengd hugtök</span><span class="en" lang="en">Mistakes, best practices and related concepts</span></summary><div class="fold"><h4><span class="is" lang="is">Algeng mistök</span><span class="en" lang="en">Common mistake</span></h4><p><span class="is" lang="is">Að rugla röðinni: Tailwind skrifar <code>lg:py-24</code> en Bootstrap <code>py-lg-96</code>.</span><span class="en" lang="en">Mixing up the order: Tailwind writes <code>lg:py-24</code>, Bootstrap writes <code>py-lg-96</code>.</span></p><h4><span class="is" lang="is">Góð venja</span><span class="en" lang="en">Best practice</span></h4><p><span class="is" lang="is">Dragðu gluggann hægt úr mjóu í breitt. Leitaðu að stöðum þar sem útlitið brotnar á milli breakpoints.</span><span class="en" lang="en">Drag the window slowly from narrow to wide. Look for places where the design breaks between breakpoints.</span></p><h4><span class="is" lang="is">Tengd hugtök</span><span class="en" lang="en">Related concepts</span></h4><ul><li><a href="chapter-3.html#tw-responsive">Responsive design</a></li><li><a href="chapter-4.html#bs-grid">Rows and columns</a></li></ul></div></details>
-<p class="docs"><strong><span class="is" lang="is">Opinber skjöl</span><span class="en" lang="en">Official documentation</span>:</strong></p><ul class="docs"><li><a href="https://getbootstrap.com/docs/5.3/layout/breakpoints/">Bootstrap: Breakpoints</a></li></ul>
+<h3>The code explained</h3>
+<p>The list holds the smallest width for each name. In our own CSS, <code>media-breakpoint-up(lg)</code> writes the media query for us.</p>
+<details><summary>Mistakes, best practices and related concepts</summary><div class="fold"><h4>Common mistake</h4><p>Mixing up the order: Tailwind writes <code>lg:py-24</code>, Bootstrap writes <code>py-lg-96</code>.</p><h4>Best practice</h4><p>Drag the window slowly from narrow to wide. Look for places where the design breaks between breakpoints.</p><h4>Related concepts</h4><ul><li><a href="chapter-3.html#tw-responsive">Responsive design</a></li><li><a href="chapter-4.html#bs-grid">Rows and columns</a></li></ul></div></details>
+<p class="docs"><strong>Official documentation:</strong></p><ul class="docs"><li><a href="https://getbootstrap.com/docs/5.3/layout/breakpoints/">Bootstrap: Breakpoints</a></li></ul></div>
 </section>
 <section id="bs-customisation">
-<h2><span class="is" lang="is">Aðlögun og eigið CSS</span><span class="en" lang="en">Customisation and custom CSS</span></h2>
-
-<div class="shown"><h3><span class="is" lang="is">Hvað er verið að útskýra?</span><span class="en" lang="en">What is being explained?</span></h3><p><span class="is" lang="is">Hvernig hnöppum Bootstrap var breytt svo þeir passi við veggspjaldið.</span><span class="en" lang="en">How Bootstrap's buttons were changed to look like the poster.</span></p><div class="shown-images"><figure><img class="preview" src="assets/show-buttons.jpg" alt="A red button and a text button with frames around them" width="548" height="72" loading="lazy"><figcaption><span class="is" lang="is">Breyturnar gefa stærð og hvöss horn, mixin gefur rauða litinn</span><span class="en" lang="en">The variables give the size and square corners, the mixin gives the red colour</span></figcaption></figure></div></div>
-<h3><span class="is" lang="is">Skilgreining</span><span class="en" lang="en">Definition</span></h3>
-<p class="lead"><span class="is" lang="is">Bootstrap er lagað til í tveimur skrefum: fyrst Sass-breyturnar, svo eigið CSS fyrir afganginn.</span><span class="en" lang="en">Bootstrap is adapted in two steps: first its Sass variables, then your own CSS for the rest.</span></p>
-<dl><dt><span class="is" lang="is">Tilgangur</span><span class="en" lang="en">Purpose</span></dt><dd><span class="is" lang="is">Vefurinn á að líta út eins og veggspjald sýningarinnar, ekki eins og venjuleg Bootstrap-síða.</span><span class="en" lang="en">The site should look like the exhibition poster, not like a standard Bootstrap page.</span></dd><dt><span class="is" lang="is">Hvernig það virkar</span><span class="en" lang="en">How it works</span></dt><dd><span class="is" lang="is">Sass-breyta byrjar á <code>$</code> og er notuð á meðan byggt er. Ein breyta getur haft áhrif á margar einingar.</span><span class="en" lang="en">A Sass variable starts with <code>$</code> and is used while building. One variable can affect many components.</span></dd><dt><span class="is" lang="is">Hvar í verkefninu</span><span class="en" lang="en">Where in this project</span></dt><dd><span class="is" lang="is">Hnapparnir þurfa hvort tveggja: breytur fyrir stærðina og mixin fyrir litina.</span><span class="en" lang="en">The buttons need both: variables for the size and a mixin for the colours.</span></dd></dl>
-<h3><span class="is" lang="is">Dæmi úr verkefninu</span><span class="en" lang="en">Practical example</span></h3>
-<p class="hint"><mark><span class="is" lang="is">Merkt</span><span class="en" lang="en">Marked</span></mark> <span class="is" lang="is">í kóðanum: það sem útskýringin fjallar um.</span><span class="en" lang="en">in the code: the part this explanation is about.</span></p>
+<h2><span class="is" lang="is">Hönnun hnappa með Sass</span><span class="en" lang="en">Customisation and custom CSS</span></h2>
+<div class="is lesson" lang="is"><h3><span class="step">1</span> <span>Hvað merkir hugtakið?</span></h3>
+<p>Bootstrap er lagað til í tveimur skrefum: fyrst Sass-breyturnar, svo eigið CSS fyrir afganginn.</p>
+<h3><span class="step">2</span> <span>Dæmi úr daglegu lífi</span></h3>
+<p>Þú velur grunnsnið flíkur og síðan lit fyrir hverja gerð.</p>
+<h3><span class="step">3</span> <span>Hver er tilgangurinn?</span></h3>
+<p>Vefurinn á að líta út eins og veggspjald sýningarinnar, ekki eins og venjuleg Bootstrap-síða.</p>
+<h3><span class="step">4</span> <span>Hvernig virkar þetta í framkvæmd?</span></h3>
+<div class="shown-images"><figure><img class="preview" src="assets/show-buttons.jpg" alt="Rauður hnappur og textahnappur, hvor með bleikum ramma." width="548" height="72" loading="lazy"><figcaption>Breyturnar gefa stærð og hvöss horn, mixin gefur rauða litinn</figcaption></figure></div>
+<p>Leitaðu fyrst að <code>$btn-padding-y</code>. Stilltu fyrst það sem allir hnappar eiga að eiga sameiginlegt.</p>
+<h3><span class="step">5</span> <span>Dæmi um kóða</span></h3>
+<p class="hint"><mark>Merkt</mark> í kóðanum: það sem taflan í næsta lið útskýrir.</p>
 <div class="code">
-<div class="code-bar"><span class="tag bootstrap">Bootstrap</span><span class="file">emir-bootstrap/scss/_tokens.scss</span><button type="button" data-copy><span class="is" lang="is">Afrita</span><span class="en" lang="en">Copy</span></button></div>
-<pre role="group" tabindex="0" aria-label="emir-bootstrap/scss/_tokens.scss"><code><span class="hljs-variable">$btn-padding-y</span>: <span class="hljs-number">0.75rem</span>;
+<div class="code-bar"><span class="tag bootstrap">Bootstrap</span><span class="file">emir-bootstrap/scss/_tokens.scss</span><button type="button" data-copy>Afrita</button></div>
+<pre role="group" tabindex="0" aria-label="emir-bootstrap/scss/_tokens.scss"><code><span class="hljs-variable"><mark>$btn-padding-y</mark></span>: <span class="hljs-number">0.75rem</span>;
 <span class="hljs-variable">$btn-padding-x</span>: <span class="hljs-number">2rem</span>;
 <span class="hljs-variable">$btn-font-weight</span>: <span class="hljs-number">600</span>;
 <span class="hljs-variable">$btn-border-width</span>: <span class="hljs-number">0</span>;
-<span class="hljs-variable"><mark>$btn-border-radius</mark></span>: <span class="hljs-number">0</span>;</code></pre>
+<span class="hljs-variable">$btn-border-radius</span>: <span class="hljs-number">0</span>;</code></pre>
 </div>
 <div class="code">
-<div class="code-bar"><span class="tag bootstrap">Bootstrap</span><span class="file">emir-bootstrap/scss/_custom.scss</span><button type="button" data-copy><span class="is" lang="is">Afrita</span><span class="en" lang="en">Copy</span></button></div>
+<div class="code-bar"><span class="tag bootstrap">Bootstrap</span><span class="file">emir-bootstrap/scss/_custom.scss</span><button type="button" data-copy>Afrita</button></div>
 <pre role="group" tabindex="0" aria-label="emir-bootstrap/scss/_custom.scss"><code><span class="hljs-comment">// <mark>button-variant</mark>() is Bootstrap&#x27;s own mixin for making button colours.</span>
 <span class="hljs-selector-class">.btn-primary</span> {
   <span class="hljs-keyword">@include</span> <mark>button-variant</mark>(
@@ -231,22 +478,94 @@ if (!matchMedia("(min-width: 64rem)").matches) document.querySelector("[data-cha
   );
 }</code></pre>
 </div>
-<h3><span class="is" lang="is">Kóðinn útskýrður</span><span class="en" lang="en">The code explained</span></h3>
-<p><span class="is" lang="is">Breyturnar stilla stærð og hvöss horn allra hnappa. <code>button-variant</code> er verkfæri frá Bootstrap: við gefum því litina og það skrifar allar stöðurnar.</span><span class="en" lang="en">The variables set the size and square corners of every button. <code>button-variant</code> is Bootstrap's own tool: we give it the colours and it writes all the states.</span></p>
-<details><summary><span class="is" lang="is">Algeng mistök, góðar venjur og tengd hugtök</span><span class="en" lang="en">Mistakes, best practices and related concepts</span></summary><div class="fold"><h4><span class="is" lang="is">Algeng mistök</span><span class="en" lang="en">Common mistake</span></h4><p><span class="is" lang="is">Að grípa til <code>!important</code> þegar stíll virkar ekki. Oftast er til breyta fyrir hann.</span><span class="en" lang="en">Reaching for <code>!important</code> when a style does not apply. Usually there is a variable for it.</span></p><h4><span class="is" lang="is">Góð venja</span><span class="en" lang="en">Best practice</span></h4><p><span class="is" lang="is">Leitaðu fyrst að „Sass variables“ á síðu einingarinnar í skjölunum.</span><span class="en" lang="en">Search the documentation for &quot;Sass variables&quot; on the component's page first.</span></p><h4><span class="is" lang="is">Tengd hugtök</span><span class="en" lang="en">Related concepts</span></h4><ul><li><a href="chapter-3.html#tw-custom"><span class="is" lang="is">Aðlögun og endurnotkun</span><span class="en" lang="en">Customisation and reuse</span></a></li><li><a href="chapter-3.html#tw-theme"><span class="is" lang="is">Stillingar með @theme</span><span class="en" lang="en">Configuration with @theme</span></a></li><li><a href="chapter-4.html#bs-css-variables">CSS variables</a></li></ul></div></details>
-<p class="docs"><strong><span class="is" lang="is">Opinber skjöl</span><span class="en" lang="en">Official documentation</span>:</strong></p><ul class="docs"><li><a href="https://getbootstrap.com/docs/5.3/customize/sass/">Bootstrap: Sass</a></li><li><a href="https://getbootstrap.com/docs/5.3/components/buttons/">Bootstrap: Buttons</a></li></ul>
+<h3><span class="step">6</span> <span>Skýringar á einstökum hlutum kóðans</span></h3>
+<div class="table small" role="region" tabindex="0" aria-label="Hönnun hnappa með Sass: Skýringar á einstökum hlutum kóðans"><table><thead><tr><th scope="col">Hluti</th><th scope="col">Merking</th><th scope="col">Áhrif í dæminu</th></tr></thead><tbody><tr><th scope="row"><code>$btn-padding-y</code></th><td>lóðrétt bil</td><td>breytir plássi ofan og neðan texta</td></tr><tr><th scope="row"><code>button-variant</code></th><td>endurtekin aðgerð í Sass</td><td>býr til reglur fyrir stöður hnapps</td></tr></tbody></table></div>
+<p>Breyturnar stilla stærð og hvöss horn allra hnappa. <code>button-variant</code> er verkfæri frá Bootstrap: við gefum því litina og það skrifar allar stöðurnar.</p>
+<h3><span class="step">7</span> <span>Hvaða áhrif hefur breytingin?</span></h3>
+<p>Aukið lóðrétt bil getur hækkað hnapp án þess að stækka letrið.</p>
+<h3><span class="step">8</span> <span>Algeng mistök og hvernig má forðast þau</span></h3>
+<p>Að grípa til <code>!important</code> þegar stíll virkar ekki. Oftast er til breyta fyrir hann.</p>
+<p>Leitaðu fyrst að „Sass variables“ á síðu einingarinnar í skjölunum.</p>
+<h3><span class="step">9</span> <span>Helstu atriði</span></h3>
+<p>Stilltu fyrst það sem allir hnappar eiga að eiga sameiginlegt.</p>
+<h3><span class="step">10</span> <span>Ítarefni</span></h3>
+<ul class="docs"><li><a href="https://getbootstrap.com/docs/5.3/customize/sass/">Bootstrap: Sass</a></li><li><a href="https://getbootstrap.com/docs/5.3/components/buttons/">Bootstrap: Buttons</a></li></ul></div>
+<div class="en" lang="en">
+<div class="shown"><h3>What is being explained?</h3><p>How Bootstrap's buttons were changed to look like the poster.</p><div class="shown-images"><figure><img class="preview" src="assets/show-buttons.jpg" alt="A red button and a text button with frames around them" width="548" height="72" loading="lazy"><figcaption>The variables give the size and square corners, the mixin gives the red colour</figcaption></figure></div></div>
+<h3>Definition</h3>
+<p class="lead">Bootstrap is adapted in two steps: first its Sass variables, then your own CSS for the rest.</p>
+<dl><dt>Purpose</dt><dd>The site should look like the exhibition poster, not like a standard Bootstrap page.</dd><dt>How it works</dt><dd>A Sass variable starts with <code>$</code> and is used while building. One variable can affect many components.</dd><dt>Where in this project</dt><dd>The buttons need both: variables for the size and a mixin for the colours.</dd></dl>
+<h3>Practical example</h3>
+<p class="hint"><mark>Marked</mark> in the code: the part this explanation is about.</p>
+<div class="code">
+<div class="code-bar"><span class="tag bootstrap">Bootstrap</span><span class="file">emir-bootstrap/scss/_tokens.scss</span><button type="button" data-copy>Copy</button></div>
+<pre role="group" tabindex="0" aria-label="emir-bootstrap/scss/_tokens.scss"><code><span class="hljs-variable">$btn-padding-y</span>: <span class="hljs-number">0.75rem</span>;
+<span class="hljs-variable">$btn-padding-x</span>: <span class="hljs-number">2rem</span>;
+<span class="hljs-variable">$btn-font-weight</span>: <span class="hljs-number">600</span>;
+<span class="hljs-variable">$btn-border-width</span>: <span class="hljs-number">0</span>;
+<span class="hljs-variable"><mark>$btn-border-radius</mark></span>: <span class="hljs-number">0</span>;</code></pre>
+</div>
+<div class="code">
+<div class="code-bar"><span class="tag bootstrap">Bootstrap</span><span class="file">emir-bootstrap/scss/_custom.scss</span><button type="button" data-copy>Copy</button></div>
+<pre role="group" tabindex="0" aria-label="emir-bootstrap/scss/_custom.scss"><code><span class="hljs-comment">// <mark>button-variant</mark>() is Bootstrap&#x27;s own mixin for making button colours.</span>
+<span class="hljs-selector-class">.btn-primary</span> {
+  <span class="hljs-keyword">@include</span> <mark>button-variant</mark>(
+    <span class="hljs-variable">$background</span>: <span class="hljs-variable">$brick</span>, <span class="hljs-variable">$border</span>: <span class="hljs-variable">$brick</span>, <span class="hljs-variable">$color</span>: <span class="hljs-variable">$sand</span>,
+    <span class="hljs-variable">$hover-background</span>: <span class="hljs-variable">$ink</span>, <span class="hljs-variable">$hover-border</span>: <span class="hljs-variable">$ink</span>, <span class="hljs-variable">$hover-color</span>: <span class="hljs-variable">$sand</span>,
+    <span class="hljs-variable">$active-background</span>: <span class="hljs-variable">$ink</span>, <span class="hljs-variable">$active-border</span>: <span class="hljs-variable">$ink</span>, <span class="hljs-variable">$active-color</span>: <span class="hljs-variable">$sand</span>
+  );
+}</code></pre>
+</div>
+<h3>The code explained</h3>
+<p>The variables set the size and square corners of every button. <code>button-variant</code> is Bootstrap's own tool: we give it the colours and it writes all the states.</p>
+<details><summary>Mistakes, best practices and related concepts</summary><div class="fold"><h4>Common mistake</h4><p>Reaching for <code>!important</code> when a style does not apply. Usually there is a variable for it.</p><h4>Best practice</h4><p>Search the documentation for &quot;Sass variables&quot; on the component's page first.</p><h4>Related concepts</h4><ul><li><a href="chapter-3.html#tw-custom">Customisation and reuse</a></li><li><a href="chapter-3.html#tw-theme">Configuration with @theme</a></li><li><a href="chapter-4.html#bs-css-variables">CSS variables</a></li></ul></div></details>
+<p class="docs"><strong>Official documentation:</strong></p><ul class="docs"><li><a href="https://getbootstrap.com/docs/5.3/customize/sass/">Bootstrap: Sass</a></li><li><a href="https://getbootstrap.com/docs/5.3/components/buttons/">Bootstrap: Buttons</a></li></ul></div>
 </section>
 <section id="bs-css-variables">
-<h2>CSS variables</h2>
-<p class="translation"><strong><span class="is" lang="is">Á íslensku</span><span class="en" lang="en">In Icelandic</span>:</strong> <span lang="is">CSS-breytur</span></p>
-<div class="shown"><h3><span class="is" lang="is">Hvað er verið að útskýra?</span><span class="en" lang="en">What is being explained?</span></h3><p><span class="is" lang="is">Hvernig einn hnappur fær eigin liti með því að breyta bara nokkrum gildum.</span><span class="en" lang="en">How one button gets its own colours by changing only a few values.</span></p><div class="shown-images"><figure><img class="preview" src="assets/show-text-button.jpg" alt="The text button with a beige background while the pointer is over it" width="548" height="72" loading="lazy"><figcaption><span class="is" lang="is">Bendillinn er yfir hnappinum. Drapplitaði liturinn kemur úr <code>--bs-btn-hover-bg</code></span><span class="en" lang="en">The pointer is over the button. The beige colour comes from <code>--bs-btn-hover-bg</code></span></figcaption></figure></div></div>
-<h3><span class="is" lang="is">Skilgreining</span><span class="en" lang="en">Definition</span></h3>
-<p class="lead"><span class="is" lang="is">CSS-breyta er nafngreint gildi sem vafrinn getur lesið á meðan síðan er opin. Nafnið byrjar á <code>--</code>.</span><span class="en" lang="en">A CSS variable is a named value that the browser can read while the page is open. The name starts with <code>--</code>.</span></p>
-<dl><dt><span class="is" lang="is">Tilgangur</span><span class="en" lang="en">Purpose</span></dt><dd><span class="is" lang="is">Þú getur breytt einni einingu á einum stað án þess að skrifa öll eigindin aftur.</span><span class="en" lang="en">You can change one component in one place without rebuilding or writing every property again.</span></dd><dt><span class="is" lang="is">Hvernig það virkar</span><span class="en" lang="en">How it works</span></dt><dd><span class="is" lang="is">Nöfn Bootstrap byrja á <code>--bs-</code>. Klasinn <code>.btn</code> les <code>--bs-btn-bg</code>, svo nýtt gildi þar gefur nýjan bakgrunn.</span><span class="en" lang="en">Bootstrap's names start with <code>--bs-</code>. The <code>.btn</code> class reads <code>--bs-btn-bg</code>, so a new value there gives a new background.</span></dd><dt><span class="is" lang="is">Hvar í verkefninu</span><span class="en" lang="en">Where in this project</span></dt><dd><span class="is" lang="is">Textahnappurinn er eingöngu gerður úr breytum.</span><span class="en" lang="en">The text button is made only from variables.</span></dd></dl>
-<h3><span class="is" lang="is">Dæmi úr verkefninu</span><span class="en" lang="en">Practical example</span></h3>
-<p class="hint"><mark><span class="is" lang="is">Merkt</span><span class="en" lang="en">Marked</span></mark> <span class="is" lang="is">í kóðanum: það sem útskýringin fjallar um.</span><span class="en" lang="en">in the code: the part this explanation is about.</span></p>
+<h2><span class="is" lang="is">CSS-breytur í vafranum</span><span class="en" lang="en">CSS variables</span></h2>
+<div class="is lesson" lang="is"><h3><span class="step">1</span> <span>Hvað merkir hugtakið?</span></h3>
+<p>CSS-breyta er nafngreint gildi sem vafrinn getur lesið á meðan síðan er opin. Nafnið byrjar á <code>--</code>.</p>
+<h3><span class="step">2</span> <span>Dæmi úr daglegu lífi</span></h3>
+<p>Verð á matseðli getur vísað í sameiginlega verðskrá.</p>
+<h3><span class="step">3</span> <span>Hver er tilgangurinn?</span></h3>
+<p>Þú getur breytt einni einingu á einum stað án þess að skrifa öll eigindin aftur.</p>
+<h3><span class="step">4</span> <span>Hvernig virkar þetta í framkvæmd?</span></h3>
+<div class="shown-images"><figure><img class="preview" src="assets/show-text-button.jpg" alt="Textahnappur með drapplituðum bakgrunni á meðan bendillinn er yfir honum." width="548" height="72" loading="lazy"><figcaption>Bendillinn er yfir hnappinum. Drapplitaði liturinn kemur úr <code>--bs-btn-hover-bg</code></figcaption></figure></div>
+<p>Leitaðu fyrst að <code>--bs-</code>. Sass vinnur fyrr en vafrinn les CSS-breyturnar.</p>
+<h3><span class="step">5</span> <span>Dæmi um kóða</span></h3>
+<p class="hint"><mark>Merkt</mark> í kóðanum: það sem taflan í næsta lið útskýrir.</p>
 <div class="code">
-<div class="code-bar"><span class="tag bootstrap">Bootstrap</span><span class="file">emir-bootstrap/scss/_custom.scss</span><button type="button" data-copy><span class="is" lang="is">Afrita</span><span class="en" lang="en">Copy</span></button></div>
+<div class="code-bar"><span class="tag bootstrap">Bootstrap</span><span class="file">emir-bootstrap/scss/_custom.scss</span><button type="button" data-copy>Afrita</button></div>
+<pre role="group" tabindex="0" aria-label="emir-bootstrap/scss/_custom.scss"><code><span class="hljs-selector-class">.btn-text</span> {
+  <span class="hljs-attr">--bs-btn-color</span>: #{<span class="hljs-variable"><mark>$brick</mark></span>};
+  <span class="hljs-attr">--bs-btn-hover-color</span>: #{<span class="hljs-variable"><mark>$brick</mark></span>};
+  <span class="hljs-attr">--bs-btn-hover-bg</span>: #{<span class="hljs-variable">$plaster</span>};
+  <span class="hljs-attr">--bs-btn-active-color</span>: #{<span class="hljs-variable"><mark>$brick</mark></span>};
+  <span class="hljs-attr">--bs-btn-active-bg</span>: #{<span class="hljs-variable">$plaster</span>};
+  <span class="hljs-attr">--bs-btn-padding-x</span>: <span class="hljs-number">1rem</span>;
+}</code></pre>
+</div>
+<h3><span class="step">6</span> <span>Skýringar á einstökum hlutum kóðans</span></h3>
+<div class="table small" role="region" tabindex="0" aria-label="CSS-breytur í vafranum: Skýringar á einstökum hlutum kóðans"><table><thead><tr><th scope="col">Hluti</th><th scope="col">Merking</th><th scope="col">Áhrif í dæminu</th></tr></thead><tbody><tr><th scope="row"><code>--bs-</code></th><td>upphaf breytuheitis Bootstrap</td><td>hjálpar að finna stillinguna</td></tr><tr><th scope="row"><code>$brick</code></th><td>litagildi í Sass</td><td>sett í regluna við vinnslu</td></tr></tbody></table></div>
+<p>Ekkert eigindi eins og <code>color</code> er stillt beint. <code>#{$brick}</code> setur gildi Sass-breytu inn í CSS-breytu.</p>
+<h3><span class="step">7</span> <span>Hvaða áhrif hefur breytingin?</span></h3>
+<p>CSS-breyta sem er lesin á hnappinum getur breytt lit hans meðan síðan er opin. Breyting á Sass-frumskrá krefst nýrrar vinnslu.</p>
+<h3><span class="step">8</span> <span>Algeng mistök og hvernig má forðast þau</span></h3>
+<p>Að rugla saman <code>$nafn</code> og <code>--nafn</code>. Sú fyrri hverfur í build, sú seinni lifir í vafranum.</p>
+<p>Opnaðu Inspect í vafranum og breyttu <code>--bs-</code> gildi til að sjá áhrifin strax.</p>
+<h3><span class="step">9</span> <span>Helstu atriði</span></h3>
+<p>Sass vinnur fyrr en vafrinn les CSS-breyturnar.</p>
+<h3><span class="step">10</span> <span>Ítarefni</span></h3>
+<ul class="docs"><li><a href="https://getbootstrap.com/docs/5.3/customize/css-variables/">Bootstrap: CSS variables</a></li><li><a href="https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_cascading_variables/Using_CSS_custom_properties">MDN: CSS custom properties</a></li></ul></div>
+<div class="en" lang="en"><p class="translation"><strong>In Icelandic:</strong> <span lang="is">CSS-breytur</span></p>
+<div class="shown"><h3>What is being explained?</h3><p>How one button gets its own colours by changing only a few values.</p><div class="shown-images"><figure><img class="preview" src="assets/show-text-button.jpg" alt="The text button with a beige background while the pointer is over it" width="548" height="72" loading="lazy"><figcaption>The pointer is over the button. The beige colour comes from <code>--bs-btn-hover-bg</code></figcaption></figure></div></div>
+<h3>Definition</h3>
+<p class="lead">A CSS variable is a named value that the browser can read while the page is open. The name starts with <code>--</code>.</p>
+<dl><dt>Purpose</dt><dd>You can change one component in one place without rebuilding or writing every property again.</dd><dt>How it works</dt><dd>Bootstrap's names start with <code>--bs-</code>. The <code>.btn</code> class reads <code>--bs-btn-bg</code>, so a new value there gives a new background.</dd><dt>Where in this project</dt><dd>The text button is made only from variables.</dd></dl>
+<h3>Practical example</h3>
+<p class="hint"><mark>Marked</mark> in the code: the part this explanation is about.</p>
+<div class="code">
+<div class="code-bar"><span class="tag bootstrap">Bootstrap</span><span class="file">emir-bootstrap/scss/_custom.scss</span><button type="button" data-copy>Copy</button></div>
 <pre role="group" tabindex="0" aria-label="emir-bootstrap/scss/_custom.scss"><code><span class="hljs-selector-class">.btn-text</span> {
   <span class="hljs-attr">--bs-btn-color</span>: #{<span class="hljs-variable">$brick</span>};
   <span class="hljs-attr">--bs-btn-hover-color</span>: #{<span class="hljs-variable">$brick</span>};
@@ -256,22 +575,63 @@ if (!matchMedia("(min-width: 64rem)").matches) document.querySelector("[data-cha
   <span class="hljs-attr">--bs-btn-padding-x</span>: <span class="hljs-number">1rem</span>;
 }</code></pre>
 </div>
-<h3><span class="is" lang="is">Kóðinn útskýrður</span><span class="en" lang="en">The code explained</span></h3>
-<p><span class="is" lang="is">Ekkert eigindi eins og <code>color</code> er stillt beint. <code>#{$brick}</code> setur gildi Sass-breytu inn í CSS-breytu.</span><span class="en" lang="en">No property such as <code>color</code> is set directly. <code>#{$brick}</code> places the value of a Sass variable inside a CSS variable.</span></p>
-<details><summary><span class="is" lang="is">Algeng mistök, góðar venjur og tengd hugtök</span><span class="en" lang="en">Mistakes, best practices and related concepts</span></summary><div class="fold"><h4><span class="is" lang="is">Algeng mistök</span><span class="en" lang="en">Common mistake</span></h4><p><span class="is" lang="is">Að rugla saman <code>$nafn</code> og <code>--nafn</code>. Sú fyrri hverfur í build, sú seinni lifir í vafranum.</span><span class="en" lang="en">Mixing up <code>$name</code> and <code>--name</code>. The first disappears during the build, the second lives in the browser.</span></p><h4><span class="is" lang="is">Góð venja</span><span class="en" lang="en">Best practice</span></h4><p><span class="is" lang="is">Opnaðu Inspect í vafranum og breyttu <code>--bs-</code> gildi til að sjá áhrifin strax.</span><span class="en" lang="en">Open Inspect in the browser and change a <code>--bs-</code> value to see its effect at once.</span></p><h4><span class="is" lang="is">Tengd hugtök</span><span class="en" lang="en">Related concepts</span></h4><ul><li><a href="chapter-4.html#bs-customisation"><span class="is" lang="is">Aðlögun og eigið CSS</span><span class="en" lang="en">Customisation and custom CSS</span></a></li><li><a href="chapter-3.html#tw-theme"><span class="is" lang="is">Stillingar með @theme</span><span class="en" lang="en">Configuration with @theme</span></a></li></ul></div></details>
-<p class="docs"><strong><span class="is" lang="is">Opinber skjöl</span><span class="en" lang="en">Official documentation</span>:</strong></p><ul class="docs"><li><a href="https://getbootstrap.com/docs/5.3/customize/css-variables/">Bootstrap: CSS variables</a></li><li><a href="https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_cascading_variables/Using_CSS_custom_properties">MDN: CSS custom properties</a></li></ul>
+<h3>The code explained</h3>
+<p>No property such as <code>color</code> is set directly. <code>#{$brick}</code> places the value of a Sass variable inside a CSS variable.</p>
+<details><summary>Mistakes, best practices and related concepts</summary><div class="fold"><h4>Common mistake</h4><p>Mixing up <code>$name</code> and <code>--name</code>. The first disappears during the build, the second lives in the browser.</p><h4>Best practice</h4><p>Open Inspect in the browser and change a <code>--bs-</code> value to see its effect at once.</p><h4>Related concepts</h4><ul><li><a href="chapter-4.html#bs-customisation">Customisation and custom CSS</a></li><li><a href="chapter-3.html#tw-theme">Configuration with @theme</a></li></ul></div></details>
+<p class="docs"><strong>Official documentation:</strong></p><ul class="docs"><li><a href="https://getbootstrap.com/docs/5.3/customize/css-variables/">Bootstrap: CSS variables</a></li><li><a href="https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_cascading_variables/Using_CSS_custom_properties">MDN: CSS custom properties</a></li></ul></div>
 </section>
 <section id="bs-javascript">
-<h2>JavaScript components</h2>
-
-<div class="shown"><h3><span class="is" lang="is">Hvað er verið að útskýra?</span><span class="en" lang="en">What is being explained?</span></h3><p><span class="is" lang="is">Hvað gerist þegar þú ýtir á valmyndarhnappinn í síma.</span><span class="en" lang="en">What happens when you press the menu button on a phone.</span></p><div class="shown-images"><figure class="narrow"><img class="preview" src="assets/show-menu.jpg" alt="The open menu on a phone with a frame around the button" width="375" height="298" loading="lazy"><figcaption><span class="is" lang="is">Bootstrap opnar valmyndina. Kóðinn okkar breytir tákninu í kross</span><span class="en" lang="en">Bootstrap opens the menu. Our code changes the icon to a cross</span></figcaption></figure></div></div>
-<h3><span class="is" lang="is">Skilgreining</span><span class="en" lang="en">Definition</span></h3>
-<p class="lead"><span class="is" lang="is">Sumar einingar í Bootstrap þurfa JavaScript til að opnast, lokast eða hreyfast.</span><span class="en" lang="en">Some Bootstrap components need JavaScript to open, close or move.</span></p>
-<dl><dt><span class="is" lang="is">Tilgangur</span><span class="en" lang="en">Purpose</span></dt><dd><span class="is" lang="is">Bootstrap hefur þegar leyst hegðunina, líka þá hluta sem skjálesarar þurfa.</span><span class="en" lang="en">Bootstrap has already solved the behaviour, including the parts that screen readers need.</span></dd><dt><span class="is" lang="is">Hvernig það virkar</span><span class="en" lang="en">How it works</span></dt><dd><span class="is" lang="is"><code>data-bs-toggle</code> í HTML ræsir eininguna. Þú getur líka stjórnað henni úr eigin kóða, eins og við gerum til að loka valmyndinni.</span><span class="en" lang="en"><code>data-bs-toggle</code> in the HTML starts the component. You can also control it from your own code, as we do to close the menu.</span></dd><dt><span class="is" lang="is">Hvar í verkefninu</span><span class="en" lang="en">Where in this project</span></dt><dd><span class="is" lang="is">Valmyndin í síma og spurningarnar nota Collapse frá Bootstrap.</span><span class="en" lang="en">The mobile menu and the questions use Bootstrap's Collapse.</span></dd></dl>
-<h3><span class="is" lang="is">Dæmi úr verkefninu</span><span class="en" lang="en">Practical example</span></h3>
-<p class="hint"><mark><span class="is" lang="is">Merkt</span><span class="en" lang="en">Marked</span></mark> <span class="is" lang="is">í kóðanum: það sem útskýringin fjallar um.</span><span class="en" lang="en">in the code: the part this explanation is about.</span></p>
+<h2><span class="is" lang="is">JavaScript og valmyndin</span><span class="en" lang="en">JavaScript components</span></h2>
+<div class="is lesson" lang="is"><h3><span class="step">1</span> <span>Hvað merkir hugtakið?</span></h3>
+<p>Sumar einingar í Bootstrap þurfa JavaScript til að opnast, lokast eða hreyfast.</p>
+<h3><span class="step">2</span> <span>Dæmi úr daglegu lífi</span></h3>
+<p>Ljós við lyftu kviknar þegar hún leggur af stað.</p>
+<h3><span class="step">3</span> <span>Hver er tilgangurinn?</span></h3>
+<p>Bootstrap hefur þegar leyst hegðunina, líka þá hluta sem skjálesarar þurfa.</p>
+<h3><span class="step">4</span> <span>Hvernig virkar þetta í framkvæmd?</span></h3>
+<div class="shown-images"><figure class="narrow"><img class="preview" src="assets/show-menu.jpg" alt="Opin valmynd í síma með bleikum ramma utan um hnappinn, sem sýnir kross." width="375" height="298" loading="lazy"><figcaption>Bootstrap opnar valmyndina. Kóðinn okkar breytir tákninu í kross</figcaption></figure></div>
+<p>Leitaðu fyrst að <code>bootstrap.Collapse</code>. Ein aðgerð getur bæði birt efni og breytt tákni.</p>
+<h3><span class="step">5</span> <span>Dæmi um kóða</span></h3>
+<p class="hint"><mark>Merkt</mark> í kóðanum: það sem taflan í næsta lið útskýrir.</p>
 <div class="code">
-<div class="code-bar"><span class="tag bootstrap">Bootstrap</span><span class="file">emir-bootstrap/js/main.js</span><button type="button" data-copy><span class="is" lang="is">Afrita</span><span class="en" lang="en">Copy</span></button></div>
+<div class="code-bar"><span class="tag bootstrap">Bootstrap</span><span class="file">emir-bootstrap/js/main.js</span><button type="button" data-copy>Afrita</button></div>
+<pre role="group" tabindex="0" aria-label="emir-bootstrap/js/main.js"><code><span class="hljs-keyword">const</span> menuButton = <span class="hljs-variable language_">document</span>.<span class="hljs-title function_">querySelector</span>(<span class="hljs-string">&quot;.navbar-toggler&quot;</span>);
+<span class="hljs-keyword">const</span> menu = <span class="hljs-variable language_">document</span>.<span class="hljs-title function_">querySelector</span>(<span class="hljs-string">&quot;#valmynd&quot;</span>);
+<span class="hljs-keyword">const</span> collapse = <span class="hljs-keyword">new</span> bootstrap.<span class="hljs-title class_">Collapse</span>(menu, { <span class="hljs-attr">toggle</span>: <span class="hljs-literal">false</span> });
+
+<span class="hljs-keyword">function</span> <span class="hljs-title function_">setIcon</span>(<span class="hljs-params">name</span>) {
+  menuButton.<span class="hljs-title function_">querySelector</span>(<span class="hljs-string">&quot;use&quot;</span>).<span class="hljs-title function_">setAttribute</span>(<span class="hljs-string">&quot;href&quot;</span>, <span class="hljs-string">`../assets/icons/ui.svg#<span class="hljs-subst">${name}</span>`</span>);
+}
+
+<span class="hljs-comment">// Bootstrap sends these events when the menu opens and closes.</span>
+menu.<span class="hljs-title function_">addEventListener</span>(<span class="hljs-string">&quot;<mark>show.bs.collapse</mark>&quot;</span>, <span class="hljs-function">() =&gt;</span> <span class="hljs-title function_">setIcon</span>(<span class="hljs-string">&quot;close&quot;</span>));
+menu.<span class="hljs-title function_">addEventListener</span>(<span class="hljs-string">&quot;hide.bs.collapse&quot;</span>, <span class="hljs-function">() =&gt;</span> <span class="hljs-title function_">setIcon</span>(<span class="hljs-string">&quot;menu&quot;</span>));
+
+<span class="hljs-comment">// Close the menu after choosing a link.</span>
+menu.<span class="hljs-title function_">addEventListener</span>(<span class="hljs-string">&quot;click&quot;</span>, <span class="hljs-function">(<span class="hljs-params">event</span>) =&gt;</span> {
+  <span class="hljs-keyword">if</span> (event.<span class="hljs-property">target</span>.<span class="hljs-title function_">closest</span>(<span class="hljs-string">&quot;a&quot;</span>)) collapse.<span class="hljs-title function_">hide</span>();</code></pre>
+</div>
+<h3><span class="step">6</span> <span>Skýringar á einstökum hlutum kóðans</span></h3>
+<div class="table small" role="region" tabindex="0" aria-label="JavaScript og valmyndin: Skýringar á einstökum hlutum kóðans"><table><thead><tr><th scope="col">Hluti</th><th scope="col">Merking</th><th scope="col">Áhrif í dæminu</th></tr></thead><tbody><tr><th scope="row"><code>bootstrap.Collapse</code></th><td>stýring á sýnileika</td><td>opnar eða lokar</td></tr><tr><th scope="row"><code>show.bs.collapse</code></th><td>tilkynning</td><td>berst þegar opnun hefst</td></tr></tbody></table></div>
+<p><code>new bootstrap.Collapse</code> gefur okkur aðgang að valmyndinni. Bootstrap sendir atburðinn <code>show.bs.collapse</code> þegar hún opnast og við notum hann til að skipta um tákn.</p>
+<h3><span class="step">7</span> <span>Hvaða áhrif hefur breytingin?</span></h3>
+<p>Ef táknið uppfærist ekki getur valmyndin samt opnast. Prófaðu hvorn hlut fyrir sig.</p>
+<h3><span class="step">8</span> <span>Algeng mistök og hvernig má forðast þau</span></h3>
+<p>Að hlaða eigin skriftu á undan Bootstrap. Þá er <code>bootstrap</code> ekki til enn þá.</p>
+<p>Athugaðu hvort síðan sé enn skiljanleg ef JavaScript bregst.</p>
+<h3><span class="step">9</span> <span>Helstu atriði</span></h3>
+<p>Ein aðgerð getur bæði birt efni og breytt tákni.</p>
+<h3><span class="step">10</span> <span>Ítarefni</span></h3>
+<ul class="docs"><li><a href="https://getbootstrap.com/docs/5.3/getting-started/javascript/">Bootstrap: JavaScript</a></li><li><a href="https://getbootstrap.com/docs/5.3/components/collapse/">Bootstrap: Collapse</a></li></ul></div>
+<div class="en" lang="en">
+<div class="shown"><h3>What is being explained?</h3><p>What happens when you press the menu button on a phone.</p><div class="shown-images"><figure class="narrow"><img class="preview" src="assets/show-menu.jpg" alt="The open menu on a phone with a frame around the button" width="375" height="298" loading="lazy"><figcaption>Bootstrap opens the menu. Our code changes the icon to a cross</figcaption></figure></div></div>
+<h3>Definition</h3>
+<p class="lead">Some Bootstrap components need JavaScript to open, close or move.</p>
+<dl><dt>Purpose</dt><dd>Bootstrap has already solved the behaviour, including the parts that screen readers need.</dd><dt>How it works</dt><dd><code>data-bs-toggle</code> in the HTML starts the component. You can also control it from your own code, as we do to close the menu.</dd><dt>Where in this project</dt><dd>The mobile menu and the questions use Bootstrap's Collapse.</dd></dl>
+<h3>Practical example</h3>
+<p class="hint"><mark>Marked</mark> in the code: the part this explanation is about.</p>
+<div class="code">
+<div class="code-bar"><span class="tag bootstrap">Bootstrap</span><span class="file">emir-bootstrap/js/main.js</span><button type="button" data-copy>Copy</button></div>
 <pre role="group" tabindex="0" aria-label="emir-bootstrap/js/main.js"><code><span class="hljs-keyword">const</span> menuButton = <span class="hljs-variable language_">document</span>.<span class="hljs-title function_">querySelector</span>(<span class="hljs-string">&quot;.navbar-toggler&quot;</span>);
 <span class="hljs-keyword">const</span> menu = <span class="hljs-variable language_">document</span>.<span class="hljs-title function_">querySelector</span>(<span class="hljs-string">&quot;#valmynd&quot;</span>);
 <span class="hljs-keyword">const</span> collapse = <span class="hljs-keyword">new</span> bootstrap.<span class="hljs-title class_"><mark>Collapse</mark></span>(menu, { <span class="hljs-attr">toggle</span>: <span class="hljs-literal">false</span> });
@@ -288,14 +648,29 @@ menu.<span class="hljs-title function_">addEventListener</span>(<span class="hlj
 menu.<span class="hljs-title function_">addEventListener</span>(<span class="hljs-string">&quot;click&quot;</span>, <span class="hljs-function">(<span class="hljs-params">event</span>) =&gt;</span> {
   <span class="hljs-keyword">if</span> (event.<span class="hljs-property">target</span>.<span class="hljs-title function_">closest</span>(<span class="hljs-string">&quot;a&quot;</span>)) collapse.<span class="hljs-title function_">hide</span>();</code></pre>
 </div>
-<h3><span class="is" lang="is">Kóðinn útskýrður</span><span class="en" lang="en">The code explained</span></h3>
-<p><span class="is" lang="is"><code>new bootstrap.Collapse</code> gefur okkur aðgang að valmyndinni. Bootstrap sendir atburðinn <code>show.bs.collapse</code> þegar hún opnast og við notum hann til að skipta um tákn.</span><span class="en" lang="en"><code>new bootstrap.Collapse</code> gives us access to the menu. Bootstrap sends the event <code>show.bs.collapse</code> when it opens, and we use it to change the icon.</span></p>
-<details><summary><span class="is" lang="is">Algeng mistök, góðar venjur og tengd hugtök</span><span class="en" lang="en">Mistakes, best practices and related concepts</span></summary><div class="fold"><h4><span class="is" lang="is">Algeng mistök</span><span class="en" lang="en">Common mistake</span></h4><p><span class="is" lang="is">Að hlaða eigin skriftu á undan Bootstrap. Þá er <code>bootstrap</code> ekki til enn þá.</span><span class="en" lang="en">Loading your own script before Bootstrap's. Then <code>bootstrap</code> does not exist yet.</span></p><h4><span class="is" lang="is">Góð venja</span><span class="en" lang="en">Best practice</span></h4><p><span class="is" lang="is">Athugaðu hvort síðan sé enn skiljanleg ef JavaScript bregst.</span><span class="en" lang="en">Check that the page still makes sense if JavaScript fails.</span></p><h4><span class="is" lang="is">Tengd hugtök</span><span class="en" lang="en">Related concepts</span></h4><ul><li><a href="chapter-4.html#bs-components">Components</a></li><li><a href="chapter-2.html#dependencies">Dependencies and development dependencies</a></li></ul></div></details>
-<p class="docs"><strong><span class="is" lang="is">Opinber skjöl</span><span class="en" lang="en">Official documentation</span>:</strong></p><ul class="docs"><li><a href="https://getbootstrap.com/docs/5.3/getting-started/javascript/">Bootstrap: JavaScript</a></li><li><a href="https://getbootstrap.com/docs/5.3/components/collapse/">Bootstrap: Collapse</a></li></ul>
+<h3>The code explained</h3>
+<p><code>new bootstrap.Collapse</code> gives us access to the menu. Bootstrap sends the event <code>show.bs.collapse</code> when it opens, and we use it to change the icon.</p>
+<details><summary>Mistakes, best practices and related concepts</summary><div class="fold"><h4>Common mistake</h4><p>Loading your own script before Bootstrap's. Then <code>bootstrap</code> does not exist yet.</p><h4>Best practice</h4><p>Check that the page still makes sense if JavaScript fails.</p><h4>Related concepts</h4><ul><li><a href="chapter-4.html#bs-components">Components</a></li><li><a href="chapter-2.html#dependencies">Dependencies and development dependencies</a></li></ul></div></details>
+<p class="docs"><strong>Official documentation:</strong></p><ul class="docs"><li><a href="https://getbootstrap.com/docs/5.3/getting-started/javascript/">Bootstrap: JavaScript</a></li><li><a href="https://getbootstrap.com/docs/5.3/components/collapse/">Bootstrap: Collapse</a></li></ul></div>
 </section>
-<nav class="around" aria-label="Previous and next / Fyrri og næsti"><a href="chapter-3.html"><small><span class="is" lang="is">Fyrri kafli</span><span class="en" lang="en">Previous</span></small> 3. Tailwind CSS</a><a href="chapter-5.html"><small><span class="is" lang="is">Næsti kafli</span><span class="en" lang="en">Next</span></small> 5. <span class="is" lang="is">Eining fyrir einingu</span><span class="en" lang="en">Component by component</span></a></nav>
+<section id="recap-4" class="is">
+<h2><span class="is" lang="is">Samantekt og spurningar</span><span class="en" lang="en">Samantekt og spurningar</span></h2>
+<div class="is lesson" lang="is"><p>Í Bootstrap geta reglur komið frá tilbúinni einingu, stillingum verkefnisins og eigin CSS. Næst skoðum við þetta í tíu hlutum síðunnar.</p>
+<h3><span class="step">1</span> <span>Hvað gerir row-cols-md-3?</span></h3>
+<details class="answer"><summary><span class="when-closed">Sýna svar</span><span class="when-open">Fela svar</span></summary><div class="fold"><p>Frá md raðast þrjú atriði í hverja röð.</p></div></details>
+<h3><span class="step">2</span> <span>Hvenær breytist lg hér?</span></h3>
+<details class="answer"><summary><span class="when-closed">Sýna svar</span><span class="when-open">Fela svar</span></summary><div class="fold"><p>Við 1024 pixla samkvæmt stillingu verkefnisins.</p></div></details>
+<h3><span class="step">3</span> <span>Hvernig veit Bootstrap hvaða svar á að opna?</span></h3>
+<details class="answer"><summary><span class="when-closed">Sýna svar</span><span class="when-open">Fela svar</span></summary><div class="fold"><p>Hnappurinn vísar með data-bs-target á auðkenni svarsins.</p></div></details></div>
+
+</section>
+<nav class="around" aria-label="Previous and next / Fyrri og næsti"><a href="chapter-3.html"><small><span class="is" lang="is">Fyrri kafli</span><span class="en" lang="en">Previous</span></small> 3. <span class="is" lang="is">Hvernig varð sýningarvefurinn til með Tailwind CSS?</span><span class="en" lang="en">Tailwind CSS</span></a><a href="chapter-5.html"><small><span class="is" lang="is">Næsti kafli</span><span class="en" lang="en">Next</span></small> 5. <span class="is" lang="is">Tíu hlutar sýningarvefsins bornir saman</span><span class="en" lang="en">Component by component</span></a></nav>
+<div class="term-box" id="term-padding" popover><p><strong><span class="is" lang="is">Padding</span><span class="en" lang="en">Padding</span></strong></p><p><span class="is" lang="is">Auða bilið inni í kassa, á milli brúnar og innihalds.</span><span class="en" lang="en">The empty space inside a box, between its edge and its content.</span></p><p><a href="chapter-6.html#p-padding"><span class="is" lang="is">Lesa meira</span><span class="en" lang="en">Read more</span></a></p><button type="button" popovertarget="term-padding" popovertargetaction="hide"><span class="is" lang="is">Loka</span><span class="en" lang="en">Close</span></button></div>
+<div class="term-box" id="term-margin" popover><p><strong><span class="is" lang="is">Margin</span><span class="en" lang="en">Margin</span></strong></p><p><span class="is" lang="is">Auða bilið fyrir utan kassa, á milli hans og þess sem er við hliðina.</span><span class="en" lang="en">The empty space outside a box, between it and its neighbours.</span></p><p><a href="chapter-6.html#p-margin"><span class="is" lang="is">Lesa meira</span><span class="en" lang="en">Read more</span></a></p><button type="button" popovertarget="term-margin" popovertargetaction="hide"><span class="is" lang="is">Loka</span><span class="en" lang="en">Close</span></button></div>
+<div class="term-box" id="term-pixel" popover><p><strong><span class="is" lang="is">Pixill (px)</span><span class="en" lang="en">Pixel (px)</span></strong></p><p><span class="is" lang="is">Litla einingin sem er notuð til að mæla stærðir á skjá.</span><span class="en" lang="en">The small unit used to measure sizes on a screen.</span></p><p><a href="chapter-0.html#s-pixel"><span class="is" lang="is">Lesa meira</span><span class="en" lang="en">Read more</span></a></p><button type="button" popovertarget="term-pixel" popovertargetaction="hide"><span class="is" lang="is">Loka</span><span class="en" lang="en">Close</span></button></div>
+<div class="term-box" id="term-class" popover><p><strong><span class="is" lang="is">Klasi</span><span class="en" lang="en">Class</span></strong></p><p><span class="is" lang="is">Nafn sem þú gefur HTML-einingu svo CSS finni hana.</span><span class="en" lang="en">A name you give an element, so that CSS can find it.</span></p><p><a href="chapter-0.html#s-class"><span class="is" lang="is">Lesa meira</span><span class="en" lang="en">Read more</span></a></p><button type="button" popovertarget="term-class" popovertargetaction="hide"><span class="is" lang="is">Loka</span><span class="en" lang="en">Close</span></button></div>
 </main>
-<nav class="toc" aria-label="On this page / Á þessari síðu"><h2><span class="is" lang="is">Á þessari síðu</span><span class="en" lang="en">On this page</span></h2><ul><li><a href="#bs-installation"><span class="is" lang="is">Uppsetning á Bootstrap</span><span class="en" lang="en">Installing Bootstrap</span></a></li><li><a href="#bs-containers">Containers</a></li><li><a href="#bs-grid">Rows and columns</a></li><li><a href="#bs-components">Components</a></li><li><a href="#bs-utilities"><span class="is" lang="is">Utility-klasar í Bootstrap</span><span class="en" lang="en">Bootstrap's utility classes</span></a></li><li><a href="#bs-breakpoints"><span class="is" lang="is">Breakpoints og responsive design</span><span class="en" lang="en">Breakpoints and responsive design</span></a></li><li><a href="#bs-customisation"><span class="is" lang="is">Aðlögun og eigið CSS</span><span class="en" lang="en">Customisation and custom CSS</span></a></li><li><a href="#bs-css-variables">CSS variables</a></li><li><a href="#bs-javascript">JavaScript components</a></li></ul></nav>
+<nav class="toc" aria-label="On this page / Á þessari síðu"><h2><span class="is" lang="is">Á þessari síðu</span><span class="en" lang="en">On this page</span></h2><ul><li><a href="#bs-installation"><span class="is" lang="is">Í hvaða röð les Sass stillingar?</span><span class="en" lang="en">Installing Bootstrap</span></a></li><li><a href="#bs-containers"><span class="is" lang="is">Hvað heldur utan um efnið?</span><span class="en" lang="en">Containers</span></a></li><li><a href="#bs-grid"><span class="is" lang="is">Raðir og dálkar í Bootstrap</span><span class="en" lang="en">Rows and columns</span></a></li><li><a href="#bs-components"><span class="is" lang="is">Hvernig opnast svar við spurningu?</span><span class="en" lang="en">Components</span></a></li><li><a href="#bs-utilities"><span class="is" lang="is">Einstakar stillingar í Bootstrap</span><span class="en" lang="en">Bootstrap's utility classes</span></a></li><li><a href="#bs-breakpoints"><span class="is" lang="is">Hvar breytist uppsetningin?</span><span class="en" lang="en">Breakpoints and responsive design</span></a></li><li><a href="#bs-customisation"><span class="is" lang="is">Hönnun hnappa með Sass</span><span class="en" lang="en">Customisation and custom CSS</span></a></li><li><a href="#bs-css-variables"><span class="is" lang="is">CSS-breytur í vafranum</span><span class="en" lang="en">CSS variables</span></a></li><li><a href="#bs-javascript"><span class="is" lang="is">JavaScript og valmyndin</span><span class="en" lang="en">JavaScript components</span></a></li><li class="is"><a href="#recap-4"><span class="is" lang="is">Samantekt og spurningar</span><span class="en" lang="en">Samantekt og spurningar</span></a></li></ul></nav>
 </div>
 </body>
 </html>

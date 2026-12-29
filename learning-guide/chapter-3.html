@@ -11,6 +11,7 @@
 <script src="js/language.js"></script>
 <script src="js/search-index.js" defer></script>
 <script src="js/guide.js" defer></script>
+<script src="js/examples.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#content"><span class="is" lang="is">Beint í efni</span><span class="en" lang="en">Skip to content</span></a>
@@ -27,10 +28,11 @@
 <div class="layout">
 <nav class="chapters" aria-label="Chapters / Kaflar">
 <details open data-chapters><summary><span class="is" lang="is">Kaflar</span><span class="en" lang="en">Chapters</span></summary>
-<h2><span class="is" lang="is">Tæknilegar útskýringar</span><span class="en" lang="en">Technical explanations</span></h2><ul><li><a href="chapter-1.html">1. CSS frameworks</a></li><li><a href="chapter-2.html">2. <span class="is" lang="is">Þróunarumhverfi</span><span class="en" lang="en">Development environment</span></a></li><li><a href="chapter-3.html" aria-current="page">3. Tailwind CSS</a></li><li><a href="chapter-4.html">4. Bootstrap</a></li></ul>
-<h2><span class="is" lang="is">Samanburður á útfærslum</span><span class="en" lang="en">Comparison</span></h2><ul><li><a href="chapter-5.html">5. <span class="is" lang="is">Eining fyrir einingu</span><span class="en" lang="en">Component by component</span></a></li><li><a href="chapter-7.html">7. <span class="is" lang="is">Tailwind og Bootstrap borin saman</span><span class="en" lang="en">Framework comparison</span></a></li></ul>
-<h2><span class="is" lang="is">Gagnvirkar æfingar</span><span class="en" lang="en">Interactive exercises</span></h2><ul><li><a href="chapter-6.html">6. <span class="is" lang="is">Æfingar</span><span class="en" lang="en">Playground</span></a></li></ul>
-<h2><span class="is" lang="is">Samantekt</span><span class="en" lang="en">Summary</span></h2><ul><li><a href="chapter-8.html">8. <span class="is" lang="is">Lærdómur</span><span class="en" lang="en">Lessons learned</span></a></li></ul>
+<h2><span class="is" lang="is">Byrjaðu hér</span><span class="en" lang="en">Start here</span></h2><ul><li><a href="chapter-0.html">0. <span class="is" lang="is">Úr hverju er vefsíða gerð?</span><span class="en" lang="en">What is a web page made of?</span></a></li></ul>
+<h2><span class="is" lang="is">Tæknilegar útskýringar</span><span class="en" lang="en">Technical explanations</span></h2><ul><li><a href="chapter-1.html">1. <span class="is" lang="is">Tvær leiðir til að gefa spjaldi útlit</span><span class="en" lang="en">CSS frameworks</span></a></li><li><a href="chapter-2.html">2. <span class="is" lang="is">Frá verkefnamöppu að vefsíðu</span><span class="en" lang="en">Development environment</span></a></li><li><a href="chapter-3.html" aria-current="page">3. <span class="is" lang="is">Hvernig varð sýningarvefurinn til með Tailwind CSS?</span><span class="en" lang="en">Tailwind CSS</span></a></li><li><a href="chapter-4.html">4. <span class="is" lang="is">Hvernig varð sami vefur til með Bootstrap?</span><span class="en" lang="en">Bootstrap</span></a></li></ul>
+<h2><span class="is" lang="is">Samanburður á útfærslum</span><span class="en" lang="en">Comparison</span></h2><ul><li><a href="chapter-5.html">5. <span class="is" lang="is">Tíu hlutar sýningarvefsins bornir saman</span><span class="en" lang="en">Component by component</span></a></li><li><a href="chapter-7.html">7. <span class="is" lang="is">Hvað segja mælingarnar okkur?</span><span class="en" lang="en">Framework comparison</span></a></li></ul>
+<h2><span class="is" lang="is">Gagnvirkar æfingar</span><span class="en" lang="en">Interactive exercises</span></h2><ul><li><a href="chapter-6.html">6. <span class="is" lang="is">Prófaðu hvað breytist á skjánum</span><span class="en" lang="en">Playground</span></a></li></ul>
+<h2><span class="is" lang="is">Samantekt</span><span class="en" lang="en">Summary</span></h2><ul><li><a href="chapter-8.html">8. <span class="is" lang="is">Hvað lærðist við gerð vefjanna?</span><span class="en" lang="en">Lessons learned</span></a></li></ul>
 <h2><span class="is" lang="is">Verkefnið</span><span class="en" lang="en">The project</span></h2><ul><li><a href="../"><span class="is" lang="is">Yfirlit</span><span class="en" lang="en">Project overview</span></a></li><li><a href="../emir-tailwind/">The Young Emir – Tailwind</a></li><li><a href="../emir-bootstrap/">The Young Emir – Bootstrap</a></li></ul>
 </details>
 <script>
@@ -40,39 +42,114 @@ if (!matchMedia("(min-width: 64rem)").matches) document.querySelector("[data-cha
 </script>
 </nav>
 <main id="content">
-<p class="group"><span class="is" lang="is">Tæknilegar útskýringar</span><span class="en" lang="en">Technical explanations</span></p><h1>3. Tailwind CSS</h1>
-<p class="intro"><span class="is" lang="is">Hvernig fyrri útgáfan af sýningarvefnum var gerð, frá uppsetningu að tilbúinni CSS-skrá.</span><span class="en" lang="en">How the first version of the exhibition site was made, from installation to the finished CSS file.</span></p>
+<p class="group"><span class="is" lang="is">Tæknilegar útskýringar</span><span class="en" lang="en">Technical explanations</span></p><h1>3. <span class="is" lang="is">Hvernig varð sýningarvefurinn til með Tailwind CSS?</span><span class="en" lang="en">Tailwind CSS</span></h1>
+<p class="intro"><span class="is" lang="is">Hvernig fyrri útgáfan af sýningarvefnum varð til, frá uppsetningu að tilbúinni CSS-skrá.</span><span class="en" lang="en">How the first version of the exhibition site was made, from installation to the finished CSS file.</span></p>
+<div class="chapter-start is" lang="is"><h2>Um hvað fjallar kaflinn?</h2>
+<p>Finndu spjaldið „Stattu langt frá“. Á mjóum skjá þarf það að komast fyrir undir öðrum spjöldum. Þegar meira pláss gefst geta þau staðið hlið við hlið. Við lesum klasanöfnin í litlum hópum til að sjá hvar þessar ákvarðanir voru teknar.</p>
+<h3><span>Hvaða grunnþekkingu þarftu að hafa?</span></h3>
+<p>Rifjaðu upp hvernig frumskrá verður að CSS-skrá í kafla 2.</p>
+<h3><span>Hvað munt þú læra í þessum kafla?</span></h3>
+<ul><li>Þú lærir að lesa klasa frá vinstri til hægri.</li><li>Þú lærir að rekja lit að skilgreiningu.</li><li>Þú lærir að spá fyrir um útlit við tvær breiddir.</li></ul>
+<h3><span>Hugtök sem þú munt kynnast</span></h3>
+<div class="table small"><table><thead><tr><th scope="col">Hugtak</th><th scope="col">Merking</th></tr></thead><tbody><tr><th scope="row">Þema</th><td>samræmt safn lita, stærða og annarra gilda</td></tr><tr><th scope="row">Forskeyti</th><td>hluti fremst í klasaheiti sem setur skilyrði</td></tr><tr><th scope="row">Brotpunktur</th><td>breidd þar sem ný regla tekur gildi</td></tr><tr><th scope="row">Fókus</th><td>sá staður á síðu sem tekur við næstu lyklaborðsaðgerð</td></tr></tbody></table></div>
+<h2>Hvernig lesum við klasanöfnin?</h2>
+<p>Í <code>md:px-10</code> skaltu byrja á tvípunktinum. Vinstra megin stendur skilyrðið, hér að glugginn sé að minnsta kosti 768 pixlar á breidd við venjulegt viðmið. Hægra megin stendur stillingin. Hér er það innra bil hægra og vinstra megin. Við miðum við 16 pixla grunnletur í útreikningum.</p></div>
 <section id="tw-installation">
-<h2><span class="is" lang="is">Uppsetning á Tailwind</span><span class="en" lang="en">Installing Tailwind</span></h2>
-
-<div class="shown"><h3><span class="is" lang="is">Hvað er verið að útskýra?</span><span class="en" lang="en">What is being explained?</span></h3><p><span class="is" lang="is">Hvernig Tailwind er tengt við verkefnið og fær að vita hvar það á að leita að klasanöfnum.</span><span class="en" lang="en">How Tailwind is connected to the project and told where to look for class names.</span></p><ol class="flow"><li><span class="is" lang="is"><code>@import</code>: ná í Tailwind</span><span class="en" lang="en"><code>@import</code>: bring in Tailwind</span></li><li><span class="is" lang="is"><code>@source</code>: leita í þessum skrám</span><span class="en" lang="en"><code>@source</code>: search these files</span></li><li><span class="is" lang="is">CSS fyrir klasana sem finnast</span><span class="en" lang="en">CSS for the classes it finds</span></li></ol></div>
-<h3><span class="is" lang="is">Skilgreining</span><span class="en" lang="en">Definition</span></h3>
-<p class="lead"><span class="is" lang="is">Tailwind er sett upp sem tveir npm-pakkar: <code>tailwindcss</code> sjálft og <code>@tailwindcss/cli</code>, forritið sem býr til CSS-ið.</span><span class="en" lang="en">Tailwind is installed as two npm packages: <code>tailwindcss</code> itself and <code>@tailwindcss/cli</code>, the program that builds the CSS.</span></p>
-<dl><dt><span class="is" lang="is">Tilgangur</span><span class="en" lang="en">Purpose</span></dt><dd><span class="is" lang="is">Skipanalínutólið er einfaldasta uppsetningin þegar verkefnið er venjulegt HTML.</span><span class="en" lang="en">The command-line tool is the simplest setup when a project is plain HTML.</span></dd><dt><span class="is" lang="is">Hvernig það virkar</span><span class="en" lang="en">How it works</span></dt><dd><span class="is" lang="is">Þú flytur Tailwind inn í eina CSS-skrá. <code>@source</code> segir því í hvaða skrám á að leita að klasanöfnum.</span><span class="en" lang="en">You import Tailwind in one CSS file. <code>@source</code> tells it which files to search for class names.</span></dd><dt><span class="is" lang="is">Hvar í verkefninu</span><span class="en" lang="en">Where in this project</span></dt><dd><span class="is" lang="is">Efst í frumskránni.</span><span class="en" lang="en">At the top of the source file.</span></dd></dl>
-<h3><span class="is" lang="is">Dæmi úr verkefninu</span><span class="en" lang="en">Practical example</span></h3>
-<p class="hint"><mark><span class="is" lang="is">Merkt</span><span class="en" lang="en">Marked</span></mark> <span class="is" lang="is">í kóðanum: það sem útskýringin fjallar um.</span><span class="en" lang="en">in the code: the part this explanation is about.</span></p>
+<h2><span class="is" lang="is">Hvar leitar Tailwind að klösum?</span><span class="en" lang="en">Installing Tailwind</span></h2>
+<div class="is lesson" lang="is"><h3><span class="step">1</span> <span>Hvað merkir hugtakið?</span></h3>
+<p>Tailwind er sett upp sem tveir npm-pakkar: <code>tailwindcss</code> sjálft og <code>@tailwindcss/cli</code>, forritið sem býr til CSS-ið.</p>
+<h3><span class="step">2</span> <span>Dæmi úr daglegu lífi</span></h3>
+<p>Þegar leitað er í tveimur tilteknum möppum sleppa skjöl utan þeirra við leitina.</p>
+<h3><span class="step">3</span> <span>Hver er tilgangurinn?</span></h3>
+<p>Skipanalínutólið er einfaldasta uppsetningin þegar verkefnið er venjulegt HTML.</p>
+<h3><span class="step">4</span> <span>Hvernig virkar þetta í framkvæmd?</span></h3>
+<ol class="steps"><li><code>@import</code>: ná í Tailwind</li><li><code>@source</code>: leita í þessum skrám</li><li>CSS fyrir klasana sem finnast</li></ol>
+<p>Leitaðu fyrst að <code>@import</code>. Tailwind þarf að finna heiti <button type="button" class="term" popovertarget="term-class">klasa</button> til að útbúa reglurnar.</p>
+<h3><span class="step">5</span> <span>Dæmi um kóða</span></h3>
+<p class="hint"><mark>Merkt</mark> í kóðanum: það sem taflan í næsta lið útskýrir.</p>
 <div class="code">
-<div class="code-bar"><span class="tag tailwind">Tailwind</span><span class="file">emir-tailwind/src/input.css</span><button type="button" data-copy><span class="is" lang="is">Afrita</span><span class="en" lang="en">Copy</span></button></div>
+<div class="code-bar"><span class="tag tailwind">Tailwind</span><span class="file">emir-tailwind/src/input.css</span><button type="button" data-copy>Afrita</button></div>
 <pre role="group" tabindex="0" aria-label="emir-tailwind/src/input.css"><code><span class="hljs-keyword"><mark>@import</mark></span> <span class="hljs-string">&quot;tailwindcss&quot;</span> source(none);
 <span class="hljs-keyword"><mark>@source</mark></span> <span class="hljs-string">&quot;../*.html&quot;</span>;
 <span class="hljs-keyword"><mark>@source</mark></span> <span class="hljs-string">&quot;../js/*.js&quot;</span>;</code></pre>
 </div>
-<h3><span class="is" lang="is">Kóðinn útskýrður</span><span class="en" lang="en">The code explained</span></h3>
-<p><span class="is" lang="is"><code>source(none)</code> slekkur á sjálfvirkri leit. Næstu tvær línur nefna HTML- og JavaScript-skrárnar. Þannig vitum við nákvæmlega hvað Tailwind les.</span><span class="en" lang="en"><code>source(none)</code> turns off automatic searching. The next two lines name the HTML and JavaScript files. This way we know exactly what Tailwind reads.</span></p>
-<details><summary><span class="is" lang="is">Algeng mistök, góðar venjur og tengd hugtök</span><span class="en" lang="en">Mistakes, best practices and related concepts</span></summary><div class="fold"><h4><span class="is" lang="is">Algeng mistök</span><span class="en" lang="en">Common mistake</span></h4><p><span class="is" lang="is">Að fylgja leiðbeiningum fyrir útgáfu 3. Þær nota <code>@tailwind base</code> og <code>tailwind.config.js</code>, sem virka öðruvísi í útgáfu 4.</span><span class="en" lang="en">Following a guide for version 3. It uses <code>@tailwind base</code> and <code>tailwind.config.js</code>, which work differently in version 4.</span></p><h4><span class="is" lang="is">Góð venja</span><span class="en" lang="en">Best practice</span></h4><p><span class="is" lang="is">Athugaðu útgáfunúmerið efst í skjölunum.</span><span class="en" lang="en">Check the version number at the top of the documentation.</span></p><h4><span class="is" lang="is">Tengd hugtök</span><span class="en" lang="en">Related concepts</span></h4><ul><li><a href="chapter-2.html#install-commands">Installation commands</a></li><li><a href="chapter-3.html#tw-production">Production build</a></li></ul></div></details>
-<p class="docs"><strong><span class="is" lang="is">Opinber skjöl</span><span class="en" lang="en">Official documentation</span>:</strong></p><ul class="docs"><li><a href="https://tailwindcss.com/docs/installation/tailwind-cli">Tailwind: Tailwind CLI</a></li><li><a href="https://tailwindcss.com/docs/detecting-classes-in-source-files">Tailwind: Detecting classes in source files</a></li></ul>
+<h3><span class="step">6</span> <span>Skýringar á einstökum hlutum kóðans</span></h3>
+<div class="table small" role="region" tabindex="0" aria-label="Hvar leitar Tailwind að klösum?: Skýringar á einstökum hlutum kóðans"><table><thead><tr><th scope="col">Hluti</th><th scope="col">Merking</th><th scope="col">Áhrif í dæminu</th></tr></thead><tbody><tr><th scope="row"><code>@import</code></th><td>sækja reglur</td><td>tengir Tailwind við frumskrána</td></tr><tr><th scope="row"><code>@source</code></th><td>nefna leitarsvæði</td><td>tilgreinir hvaða skrár á að lesa</td></tr></tbody></table></div>
+<p><code>source(none)</code> slekkur á sjálfvirkri leit. Næstu tvær línur nefna HTML- og JavaScript-skrárnar. Þannig vitum við nákvæmlega hvað Tailwind les.</p>
+<h3><span class="step">7</span> <span>Hvaða áhrif hefur breytingin?</span></h3>
+<p>Ef ný síða er utan leitarsvæðisins geta nýir klasar hennar vantað í lokaútgáfuna.</p>
+<h3><span class="step">8</span> <span>Algeng mistök og hvernig má forðast þau</span></h3>
+<p>Að fylgja leiðbeiningum fyrir útgáfu 3. Þær nota <code>@tailwind base</code> og <code>tailwind.config.js</code>, sem virka öðruvísi í útgáfu 4.</p>
+<p>Athugaðu útgáfunúmerið efst í skjölunum.</p>
+<h3><span class="step">9</span> <span>Helstu atriði</span></h3>
+<p>Tailwind þarf að finna heiti klasa til að útbúa reglurnar.</p>
+<h3><span class="step">10</span> <span>Ítarefni</span></h3>
+<ul class="docs"><li><a href="https://tailwindcss.com/docs/installation/tailwind-cli">Tailwind: Tailwind CLI</a></li><li><a href="https://tailwindcss.com/docs/detecting-classes-in-source-files">Tailwind: Detecting classes in source files</a></li></ul></div>
+<div class="en" lang="en">
+<div class="shown"><h3>What is being explained?</h3><p>How Tailwind is connected to the project and told where to look for class names.</p><ol class="flow"><li><code>@import</code>: bring in Tailwind</li><li><code>@source</code>: search these files</li><li>CSS for the classes it finds</li></ol></div>
+<h3>Definition</h3>
+<p class="lead">Tailwind is installed as two npm packages: <code>tailwindcss</code> itself and <code>@tailwindcss/cli</code>, the program that builds the CSS.</p>
+<dl><dt>Purpose</dt><dd>The command-line tool is the simplest setup when a project is plain HTML.</dd><dt>How it works</dt><dd>You import Tailwind in one CSS file. <code>@source</code> tells it which files to search for class names.</dd><dt>Where in this project</dt><dd>At the top of the source file.</dd></dl>
+<h3>Practical example</h3>
+<p class="hint"><mark>Marked</mark> in the code: the part this explanation is about.</p>
+<div class="code">
+<div class="code-bar"><span class="tag tailwind">Tailwind</span><span class="file">emir-tailwind/src/input.css</span><button type="button" data-copy>Copy</button></div>
+<pre role="group" tabindex="0" aria-label="emir-tailwind/src/input.css"><code><span class="hljs-keyword"><mark>@import</mark></span> <span class="hljs-string">&quot;tailwindcss&quot;</span> source(none);
+<span class="hljs-keyword"><mark>@source</mark></span> <span class="hljs-string">&quot;../*.html&quot;</span>;
+<span class="hljs-keyword"><mark>@source</mark></span> <span class="hljs-string">&quot;../js/*.js&quot;</span>;</code></pre>
+</div>
+<h3>The code explained</h3>
+<p><code>source(none)</code> turns off automatic searching. The next two lines name the HTML and JavaScript files. This way we know exactly what Tailwind reads.</p>
+<details><summary>Mistakes, best practices and related concepts</summary><div class="fold"><h4>Common mistake</h4><p>Following a guide for version 3. It uses <code>@tailwind base</code> and <code>tailwind.config.js</code>, which work differently in version 4.</p><h4>Best practice</h4><p>Check the version number at the top of the documentation.</p><h4>Related concepts</h4><ul><li><a href="chapter-2.html#install-commands">Installation commands</a></li><li><a href="chapter-3.html#tw-production">Production build</a></li></ul></div></details>
+<p class="docs"><strong>Official documentation:</strong></p><ul class="docs"><li><a href="https://tailwindcss.com/docs/installation/tailwind-cli">Tailwind: Tailwind CLI</a></li><li><a href="https://tailwindcss.com/docs/detecting-classes-in-source-files">Tailwind: Detecting classes in source files</a></li></ul></div>
 </section>
 <section id="tw-theme">
-<h2><span class="is" lang="is">Stillingar með @theme</span><span class="en" lang="en">Configuration with @theme</span></h2>
-
-<div class="shown"><h3><span class="is" lang="is">Hvað er verið að útskýra?</span><span class="en" lang="en">What is being explained?</span></h3><p><span class="is" lang="is">Hvar litir sýningarinnar eru skilgreindir. Þessir níu litir eru þeir einu sem síðan getur notað.</span><span class="en" lang="en">Where the exhibition's colours are defined. These nine colours are the only ones the page can use.</span></p><ul class="swatches"><li><span style="background:#1e1a16"></span>ink<br><code>#1e1a16</code></li><li><span style="background:#efe6d4"></span>sand<br><code>#efe6d4</code></li><li><span style="background:#9f3420"></span>brick<br><code>#9f3420</code></li><li><span style="background:#e8cf7a"></span>candle<br><code>#e8cf7a</code></li><li><span style="background:#b5dd7f"></span>robe<br><code>#b5dd7f</code></li><li><span style="background:#8a1538"></span>wine<br><code>#8a1538</code></li><li><span style="background:#2f6b52"></span>sash<br><code>#2f6b52</code></li><li><span style="background:#e4d6b5"></span>plaster<br><code>#e4d6b5</code></li><li><span style="background:#0d4c63"></span>tile<br><code>#0d4c63</code></li></ul></div>
-<h3><span class="is" lang="is">Skilgreining</span><span class="en" lang="en">Definition</span></h3>
-<p class="lead"><span class="is" lang="is"><code>@theme</code> er þar sem þú geymir design tokens: nafngreinda liti, stærðir og letur hönnunarinnar.</span><span class="en" lang="en"><code>@theme</code> is where you store design tokens: the named colours, sizes and fonts of your design.</span></p>
-<dl><dt><span class="is" lang="is">Tilgangur</span><span class="en" lang="en">Purpose</span></dt><dd><span class="is" lang="is">Hvert gildi er skrifað á einum stað. Breyttu því þar og það breytist alls staðar.</span><span class="en" lang="en">Each value is written in one place. Change it there and it changes everywhere.</span></dd><dt><span class="is" lang="is">Hvernig það virkar</span><span class="en" lang="en">How it works</span></dt><dd><span class="is" lang="is">Byrjun nafnsins ræður hvaða klasar verða til. <code>--color-plaster</code> býr til <code>bg-plaster</code>, <code>text-plaster</code>, <code>border-plaster</code> og fleiri.</span><span class="en" lang="en">The start of the name decides which classes appear. <code>--color-plaster</code> creates <code>bg-plaster</code>, <code>text-plaster</code>, <code>border-plaster</code> and more.</span></dd><dt><span class="is" lang="is">Hvar í verkefninu</span><span class="en" lang="en">Where in this project</span></dt><dd><span class="is" lang="is">Litir sýningarinnar. Sumir koma af veggspjaldinu og hinir úr málverkinu.</span><span class="en" lang="en">The exhibition's colours. Some come from the poster and the others from the painting.</span></dd></dl>
-<h3><span class="is" lang="is">Dæmi úr verkefninu</span><span class="en" lang="en">Practical example</span></h3>
-<p class="hint"><mark><span class="is" lang="is">Merkt</span><span class="en" lang="en">Marked</span></mark> <span class="is" lang="is">í kóðanum: það sem útskýringin fjallar um.</span><span class="en" lang="en">in the code: the part this explanation is about.</span></p>
+<h2><span class="is" lang="is">Litir og stærðir í þema</span><span class="en" lang="en">Configuration with @theme</span></h2>
+<div class="is lesson" lang="is"><h3><span class="step">1</span> <span>Hvað merkir hugtakið?</span></h3>
+<p><code>@theme</code> er þar sem þú geymir sameiginleg hönnunargildi, til dæmis liti, stærðir og letur hönnunarinnar.</p>
+<h3><span class="step">2</span> <span>Dæmi úr daglegu lífi</span></h3>
+<p>Nafn á litaprufu gerir þér kleift að velja sama lit aftur.</p>
+<h3><span class="step">3</span> <span>Hver er tilgangurinn?</span></h3>
+<p>Hvert gildi er skrifað á einum stað. Breyttu því þar og það breytist alls staðar.</p>
+<h3><span class="step">4</span> <span>Hvernig virkar þetta í framkvæmd?</span></h3>
+<ul><li>ink <code>#1e1a16</code></li><li>sand <code>#efe6d4</code></li><li>brick <code>#9f3420</code></li><li>candle <code>#e8cf7a</code></li><li>robe <code>#b5dd7f</code></li><li>wine <code>#8a1538</code></li><li>sash <code>#2f6b52</code></li><li>plaster <code>#e4d6b5</code></li><li>tile <code>#0d4c63</code></li></ul>
+<p>Leitaðu fyrst að <code>@theme</code>. Eitt litaheiti getur tengt marga hluta síðunnar við sama gildi.</p>
+<h3><span class="step">5</span> <span>Dæmi um kóða</span></h3>
 <div class="code">
-<div class="code-bar"><span class="tag tailwind">Tailwind</span><span class="file">emir-tailwind/src/input.css</span><button type="button" data-copy><span class="is" lang="is">Afrita</span><span class="en" lang="en">Copy</span></button></div>
+<div class="code-bar"><span class="tag tailwind">Tailwind</span><span class="file">emir-tailwind/src/input.css</span><button type="button" data-copy>Afrita</button></div>
+<pre role="group" tabindex="0" aria-label="emir-tailwind/src/input.css"><code><span class="hljs-comment">/* Remove Tailwind&#x27;s default palette so only these colours can be used. */</span>
+<span class="hljs-attr">--color-</span>*: initial;
+<span class="hljs-attr">--color-ink</span>: <span class="hljs-number">#1e1a16</span>;
+<span class="hljs-attr">--color-sand</span>: <span class="hljs-number">#efe6d4</span>;
+<span class="hljs-attr">--color-brick</span>: <span class="hljs-number">#9f3420</span>;
+<span class="hljs-attr">--color-candle</span>: <span class="hljs-number">#e8cf7a</span>;
+<span class="hljs-attr">--color-robe</span>: <span class="hljs-number">#b5dd7f</span>;
+<span class="hljs-attr">--color-wine</span>: <span class="hljs-number">#8a1538</span>;
+<span class="hljs-attr">--color-sash</span>: <span class="hljs-number">#2f6b52</span>;
+<span class="hljs-attr">--color-plaster</span>: <span class="hljs-number">#e4d6b5</span>;
+<span class="hljs-attr">--color-tile</span>: <span class="hljs-number">#0d4c63</span>;</code></pre>
+</div>
+<h3><span class="step">6</span> <span>Skýringar á einstökum hlutum kóðans</span></h3>
+<div class="table small" role="region" tabindex="0" aria-label="Litir og stærðir í þema: Skýringar á einstökum hlutum kóðans"><table><thead><tr><th scope="col">Hluti</th><th scope="col">Merking</th><th scope="col">Áhrif í dæminu</th></tr></thead><tbody><tr><th scope="row"><code>@theme</code></th><td>safn gilda</td><td>gefur stillingum heiti</td></tr><tr><th scope="row"><code>--color-*</code></th><td>hópur lita</td><td>initial hreinsar sjálfgefin litagildi í hópnum</td></tr></tbody></table></div>
+<p><code>--color-*: initial</code> fjarlægir liti Tailwind. Höfundur skilgreinir síðan níu liti sýningarinnar.</p>
+<h3><span class="step">7</span> <span>Hvaða áhrif hefur breytingin?</span></h3>
+<p>Ef þú breytir gildinu fyrir brick og vinnur skrána aftur geta allir sem nota þann lit breyst saman.</p>
+<h3><span class="step">8</span> <span>Algeng mistök og hvernig má forðast þau</span></h3>
+<p>Að skrifa <code>--plaster</code> án <code>color-</code>. Þá verða engir klasar til.</p>
+<p>Nefndu tokens eftir hönnuninni, ekki eftir einum stað þar sem þau eru notuð.</p>
+<h3><span class="step">9</span> <span>Helstu atriði</span></h3>
+<p>Eitt litaheiti getur tengt marga hluta síðunnar við sama gildi.</p>
+<h3><span class="step">10</span> <span>Ítarefni</span></h3>
+<ul class="docs"><li><a href="https://tailwindcss.com/docs/theme">Tailwind: Theme variables</a></li></ul></div>
+<div class="en" lang="en">
+<div class="shown"><h3>What is being explained?</h3><p>Where the exhibition's colours are defined. These nine colours are the only ones the page can use.</p><ul class="swatches"><li><span style="background:#1e1a16"></span>ink<br><code>#1e1a16</code></li><li><span style="background:#efe6d4"></span>sand<br><code>#efe6d4</code></li><li><span style="background:#9f3420"></span>brick<br><code>#9f3420</code></li><li><span style="background:#e8cf7a"></span>candle<br><code>#e8cf7a</code></li><li><span style="background:#b5dd7f"></span>robe<br><code>#b5dd7f</code></li><li><span style="background:#8a1538"></span>wine<br><code>#8a1538</code></li><li><span style="background:#2f6b52"></span>sash<br><code>#2f6b52</code></li><li><span style="background:#e4d6b5"></span>plaster<br><code>#e4d6b5</code></li><li><span style="background:#0d4c63"></span>tile<br><code>#0d4c63</code></li></ul></div>
+<h3>Definition</h3>
+<p class="lead"><code>@theme</code> is where you store design tokens: the named colours, sizes and fonts of your design.</p>
+<dl><dt>Purpose</dt><dd>Each value is written in one place. Change it there and it changes everywhere.</dd><dt>How it works</dt><dd>The start of the name decides which classes appear. <code>--color-plaster</code> creates <code>bg-plaster</code>, <code>text-plaster</code>, <code>border-plaster</code> and more.</dd><dt>Where in this project</dt><dd>The exhibition's colours. Some come from the poster and the others from the painting.</dd></dl>
+<h3>Practical example</h3>
+<p class="hint"><mark>Marked</mark> in the code: the part this explanation is about.</p>
+<div class="code">
+<div class="code-bar"><span class="tag tailwind">Tailwind</span><span class="file">emir-tailwind/src/input.css</span><button type="button" data-copy>Copy</button></div>
 <pre role="group" tabindex="0" aria-label="emir-tailwind/src/input.css"><code><span class="hljs-comment">/* Remove Tailwind&#x27;s default palette so only these colours can be used. */</span>
 <span class="hljs-attr">--color-</span>*: initial;
 <span class="hljs-attr">--color-ink</span>: <span class="hljs-number">#1e1a16</span>;
@@ -85,162 +162,410 @@ if (!matchMedia("(min-width: 64rem)").matches) document.querySelector("[data-cha
 <span class="hljs-attr"><mark>--color-plaster</mark></span>: <span class="hljs-number">#e4d6b5</span>;
 <span class="hljs-attr">--color-tile</span>: <span class="hljs-number">#0d4c63</span>;</code></pre>
 </div>
-<h3><span class="is" lang="is">Kóðinn útskýrður</span><span class="en" lang="en">The code explained</span></h3>
-<p><span class="is" lang="is"><code>--color-*: initial</code> fjarlægir liti Tailwind. Eftir það eru bara níu litir sýningarinnar til, svo rangur litur getur ekki læðst inn.</span><span class="en" lang="en"><code>--color-*: initial</code> removes Tailwind's own colours. After that, only the exhibition's nine colours exist, so a wrong colour cannot slip in.</span></p>
-<details><summary><span class="is" lang="is">Algeng mistök, góðar venjur og tengd hugtök</span><span class="en" lang="en">Mistakes, best practices and related concepts</span></summary><div class="fold"><h4><span class="is" lang="is">Algeng mistök</span><span class="en" lang="en">Common mistake</span></h4><p><span class="is" lang="is">Að skrifa <code>--plaster</code> án <code>color-</code>. Þá verða engir klasar til.</span><span class="en" lang="en">Writing <code>--plaster</code> without <code>color-</code>. Then no classes are created.</span></p><h4><span class="is" lang="is">Góð venja</span><span class="en" lang="en">Best practice</span></h4><p><span class="is" lang="is">Nefndu tokens eftir hönnuninni, ekki eftir einum stað þar sem þau eru notuð.</span><span class="en" lang="en">Name tokens after the design, not after one place that uses them.</span></p><h4><span class="is" lang="is">Tengd hugtök</span><span class="en" lang="en">Related concepts</span></h4><ul><li><a href="chapter-3.html#tw-colours"><span class="is" lang="is">Litir</span><span class="en" lang="en">Colours</span></a></li><li><a href="chapter-4.html#bs-customisation"><span class="is" lang="is">Aðlögun og eigið CSS</span><span class="en" lang="en">Customisation and custom CSS</span></a></li></ul></div></details>
-<p class="docs"><strong><span class="is" lang="is">Opinber skjöl</span><span class="en" lang="en">Official documentation</span>:</strong></p><ul class="docs"><li><a href="https://tailwindcss.com/docs/theme">Tailwind: Theme variables</a></li></ul>
+<h3>The code explained</h3>
+<p><code>--color-*: initial</code> removes Tailwind's own colours. After that, only the exhibition's nine colours exist, so a wrong colour cannot slip in.</p>
+<details><summary>Mistakes, best practices and related concepts</summary><div class="fold"><h4>Common mistake</h4><p>Writing <code>--plaster</code> without <code>color-</code>. Then no classes are created.</p><h4>Best practice</h4><p>Name tokens after the design, not after one place that uses them.</p><h4>Related concepts</h4><ul><li><a href="chapter-3.html#tw-colours">Colours</a></li><li><a href="chapter-4.html#bs-customisation">Customisation and custom CSS</a></li></ul></div></details>
+<p class="docs"><strong>Official documentation:</strong></p><ul class="docs"><li><a href="https://tailwindcss.com/docs/theme">Tailwind: Theme variables</a></li></ul></div>
 </section>
 <section id="utility-class">
-<h2>Utility classes</h2>
-
-<div class="shown"><h3><span class="is" lang="is">Hvað er verið að útskýra?</span><span class="en" lang="en">What is being explained?</span></h3><p><span class="is" lang="is">Hvað eitt klasanafn þýðir og hvernig þú lest það. Merktu klasarnir móta hlutann í rammanum.</span><span class="en" lang="en">What a single class name means and how to read it. The marked classes shape the framed section.</span></p><div class="shown-images"><figure><img class="preview" src="assets/show-section.jpg" alt="The blue section with a frame around it" width="1280" height="1056" loading="lazy"><figcaption><span class="is" lang="is"><code>bg-tile</code> gefur bláa litinn og <code>py-16</code> bilið fyrir ofan og neðan</span><span class="en" lang="en"><code>bg-tile</code> gives the blue colour and <code>py-16</code> the space above and below</span></figcaption></figure></div></div>
-<h3><span class="is" lang="is">Skilgreining</span><span class="en" lang="en">Definition</span></h3>
-<p class="lead"><span class="is" lang="is">Utility class er lítill klasi sem gerir einn skýran hlut.</span><span class="en" lang="en">A utility class is a small class that does one clear thing.</span></p>
-<dl><dt><span class="is" lang="is">Tilgangur</span><span class="en" lang="en">Purpose</span></dt><dd><span class="is" lang="is">Þú raðar þeim saman í hvaða útlit sem er, án þess að skrifa nýtt CSS.</span><span class="en" lang="en">You combine them to make any design, without writing new CSS.</span></dd><dt><span class="is" lang="is">Hvernig það virkar</span><span class="en" lang="en">How it works</span></dt><dd><span class="is" lang="is">Nafnið segir hvert eigindið og gildið er: <code>py-16</code> er padding á y-ás (uppi og niðri), þrep 16.</span><span class="en" lang="en">The name tells you the property and the value: <code>py-16</code> is padding on the y axis (top and bottom), step 16.</span></dd><dt><span class="is" lang="is">Hvar í verkefninu</span><span class="en" lang="en">Where in this project</span></dt><dd><span class="is" lang="is">Alls staðar í HTML-inu, til dæmis á bláa hlutanum.</span><span class="en" lang="en">Everywhere in the HTML, for example on the blue section.</span></dd></dl>
-<h3><span class="is" lang="is">Dæmi úr verkefninu</span><span class="en" lang="en">Practical example</span></h3>
-<p class="hint"><mark><span class="is" lang="is">Merkt</span><span class="en" lang="en">Marked</span></mark> <span class="is" lang="is">í kóðanum: það sem útskýringin fjallar um.</span><span class="en" lang="en">in the code: the part this explanation is about.</span></p>
+<h2><span class="is" lang="is">Hvað gerir hver klasi?</span><span class="en" lang="en">Utility classes</span></h2>
+<div class="is lesson" lang="is"><h3><span class="step">1</span> <span>Hvað merkir hugtakið?</span></h3>
+<p>Klasi fyrir eina stillingu (utility class) getur til dæmis valið bakgrunnslit.</p>
+<h3><span class="step">2</span> <span>Dæmi úr daglegu lífi</span></h3>
+<p>Á ljósastýringu eru sérstakir takkar fyrir lit og birtu.</p>
+<h3><span class="step">3</span> <span>Hver er tilgangurinn?</span></h3>
+<p>Þú raðar þeim saman í hvaða útlit sem er, án þess að skrifa nýtt CSS.</p>
+<h3><span class="step">4</span> <span>Hvernig virkar þetta í framkvæmd?</span></h3>
+<div class="shown-images"><figure><img class="preview" src="assets/show-section.jpg" alt="Blái hlutinn með nærmyndinni af málverkinu og bleikur rammi utan um hann." width="1280" height="1056" loading="lazy"><figcaption><code>bg-tile</code> gefur bláa litinn og <code>py-16</code> bilið fyrir ofan og neðan</figcaption></figure></div>
+<p>Leitaðu fyrst að <code>bg-tile</code>. Lestu hvert heiti sem eina stillingu.</p>
+<h3><span class="step">5</span> <span>Dæmi um kóða</span></h3>
+<p class="hint"><mark>Merkt</mark> í kóðanum: það sem taflan í næsta lið útskýrir.</p>
 <div class="code">
-<div class="code-bar"><span class="tag tailwind">Tailwind</span><span class="file">emir-tailwind/index.html</span><button type="button" data-copy><span class="is" lang="is">Afrita</span><span class="en" lang="en">Copy</span></button></div>
+<div class="code-bar"><span class="tag tailwind">Tailwind</span><span class="file">emir-tailwind/index.html</span><button type="button" data-copy>Afrita</button></div>
+<pre role="group" tabindex="0" aria-label="emir-tailwind/index.html"><code><span class="hljs-tag">&lt;<span class="hljs-name">section</span> <span class="hljs-attr">id</span>=<span class="hljs-string">&quot;naermynd&quot;</span> <span class="hljs-attr">class</span>=<span class="hljs-string">&quot;overflow-hidden <mark>bg-tile</mark> py-16 <mark>text-sand</mark> lg:py-24&quot;</span> <span class="hljs-attr">aria-labelledby</span>=<span class="hljs-string">&quot;naermynd-titill&quot;</span>&gt;</span></code></pre>
+</div>
+<h3><span class="step">6</span> <span>Skýringar á einstökum hlutum kóðans</span></h3>
+<div class="table small" role="region" tabindex="0" aria-label="Hvað gerir hver klasi?: Skýringar á einstökum hlutum kóðans"><table><thead><tr><th scope="col">Hluti</th><th scope="col">Merking</th><th scope="col">Áhrif í dæminu</th></tr></thead><tbody><tr><th scope="row"><code>bg-tile</code></th><td>bakgrunnur</td><td>velur litinn tile</td></tr><tr><th scope="row"><code>text-sand</code></th><td>texti</td><td>velur litinn sand</td></tr></tbody></table></div>
+<p><code>overflow-hidden</code> felur það sem stendur út fyrir, <code>bg-tile</code> er bakgrunnurinn, <code>text-sand</code> er textaliturinn og <code>py-16</code> er 64 pixlar fyrir ofan og neðan.</p>
+<h3><span class="step">7</span> <span>Hvaða áhrif hefur breytingin?</span></h3>
+<p>Með því að breyta aðeins bg-tile geturðu skipt um bakgrunn án þess að velja nýjan textalit. Athugaðu læsileika parsins.</p>
+<h3><span class="step">8</span> <span>Algeng mistök og hvernig má forðast þau</span></h3>
+<p>Að setja klasanöfn saman úr bútum í JavaScript, til dæmis <code>&quot;bg-&quot; + litur</code>. Tailwind finnur bara heil nöfn.</p>
+<p>Settu upp Tailwind-viðbótina í VS Code. Hún stingur upp á nöfnum og sýnir CSS-ið.</p>
+<h3><span class="step">9</span> <span>Helstu atriði</span></h3>
+<p>Lestu hvert heiti sem eina stillingu.</p>
+<h3><span class="step">10</span> <span>Ítarefni</span></h3>
+<ul class="docs"><li><a href="https://tailwindcss.com/docs/styling-with-utility-classes">Tailwind: Styling with utility classes</a></li><li><a href="https://tailwindcss.com/docs/editor-setup">Tailwind: Editor setup</a></li></ul></div>
+<div class="en" lang="en">
+<div class="shown"><h3>What is being explained?</h3><p>What a single class name means and how to read it. The marked classes shape the framed section.</p><div class="shown-images"><figure><img class="preview" src="assets/show-section.jpg" alt="The blue section with a frame around it" width="1280" height="1056" loading="lazy"><figcaption><code>bg-tile</code> gives the blue colour and <code>py-16</code> the space above and below</figcaption></figure></div></div>
+<h3>Definition</h3>
+<p class="lead">A utility class is a small class that does one clear thing.</p>
+<dl><dt>Purpose</dt><dd>You combine them to make any design, without writing new CSS.</dd><dt>How it works</dt><dd>The name tells you the property and the value: <code>py-16</code> is padding on the y axis (top and bottom), step 16.</dd><dt>Where in this project</dt><dd>Everywhere in the HTML, for example on the blue section.</dd></dl>
+<h3>Practical example</h3>
+<p class="hint"><mark>Marked</mark> in the code: the part this explanation is about.</p>
+<div class="code">
+<div class="code-bar"><span class="tag tailwind">Tailwind</span><span class="file">emir-tailwind/index.html</span><button type="button" data-copy>Copy</button></div>
 <pre role="group" tabindex="0" aria-label="emir-tailwind/index.html"><code><span class="hljs-tag">&lt;<span class="hljs-name">section</span> <span class="hljs-attr">id</span>=<span class="hljs-string">&quot;naermynd&quot;</span> <span class="hljs-attr">class</span>=<span class="hljs-string">&quot;<mark>overflow-hidden</mark> <mark>bg-tile</mark> <mark>py-16</mark> <mark>text-sand</mark> lg:py-24&quot;</span> <span class="hljs-attr">aria-labelledby</span>=<span class="hljs-string">&quot;naermynd-titill&quot;</span>&gt;</span></code></pre>
 </div>
-<h3><span class="is" lang="is">Kóðinn útskýrður</span><span class="en" lang="en">The code explained</span></h3>
-<p><span class="is" lang="is"><code>overflow-hidden</code> felur það sem stendur út fyrir, <code>bg-tile</code> er bakgrunnurinn, <code>text-sand</code> er textaliturinn og <code>py-16</code> er 64 pixlar fyrir ofan og neðan.</span><span class="en" lang="en"><code>overflow-hidden</code> hides what sticks out, <code>bg-tile</code> is the background, <code>text-sand</code> is the text colour and <code>py-16</code> is 64 pixels above and below.</span></p>
-<details><summary><span class="is" lang="is">Algeng mistök, góðar venjur og tengd hugtök</span><span class="en" lang="en">Mistakes, best practices and related concepts</span></summary><div class="fold"><h4><span class="is" lang="is">Algeng mistök</span><span class="en" lang="en">Common mistake</span></h4><p><span class="is" lang="is">Að setja klasanöfn saman úr bútum í JavaScript, til dæmis <code>&quot;bg-&quot; + litur</code>. Tailwind finnur bara heil nöfn.</span><span class="en" lang="en">Building class names from pieces in JavaScript, such as <code>&quot;bg-&quot; + colour</code>. Tailwind only finds whole names.</span></p><h4><span class="is" lang="is">Góð venja</span><span class="en" lang="en">Best practice</span></h4><p><span class="is" lang="is">Settu upp Tailwind-viðbótina í VS Code. Hún stingur upp á nöfnum og sýnir CSS-ið.</span><span class="en" lang="en">Install the Tailwind extension in VS Code. It suggests names and shows the CSS.</span></p><h4><span class="is" lang="is">Tengd hugtök</span><span class="en" lang="en">Related concepts</span></h4><ul><li><a href="chapter-1.html#utility-first">Utility-first CSS</a></li><li><a href="chapter-3.html#tw-spacing"><span class="is" lang="is">Bil</span><span class="en" lang="en">Spacing</span></a></li><li><a href="chapter-4.html#bs-utilities"><span class="is" lang="is">Utility-klasar í Bootstrap</span><span class="en" lang="en">Bootstrap's utility classes</span></a></li></ul></div></details>
-<p class="docs"><strong><span class="is" lang="is">Opinber skjöl</span><span class="en" lang="en">Official documentation</span>:</strong></p><ul class="docs"><li><a href="https://tailwindcss.com/docs/styling-with-utility-classes">Tailwind: Styling with utility classes</a></li><li><a href="https://tailwindcss.com/docs/editor-setup">Tailwind: Editor setup</a></li></ul>
+<h3>The code explained</h3>
+<p><code>overflow-hidden</code> hides what sticks out, <code>bg-tile</code> is the background, <code>text-sand</code> is the text colour and <code>py-16</code> is 64 pixels above and below.</p>
+<details><summary>Mistakes, best practices and related concepts</summary><div class="fold"><h4>Common mistake</h4><p>Building class names from pieces in JavaScript, such as <code>&quot;bg-&quot; + colour</code>. Tailwind only finds whole names.</p><h4>Best practice</h4><p>Install the Tailwind extension in VS Code. It suggests names and shows the CSS.</p><h4>Related concepts</h4><ul><li><a href="chapter-1.html#utility-first">Utility-first: Tailwind's way</a></li><li><a href="chapter-3.html#tw-spacing">Spacing</a></li><li><a href="chapter-4.html#bs-utilities">Bootstrap's utility classes</a></li></ul></div></details>
+<p class="docs"><strong>Official documentation:</strong></p><ul class="docs"><li><a href="https://tailwindcss.com/docs/styling-with-utility-classes">Tailwind: Styling with utility classes</a></li><li><a href="https://tailwindcss.com/docs/editor-setup">Tailwind: Editor setup</a></li></ul></div>
 </section>
 <section id="tw-layout">
-<h2><span class="is" lang="is">Layout með Flexbox og Grid</span><span class="en" lang="en">Layout with Flexbox and Grid</span></h2>
-
-<div class="shown"><h3><span class="is" lang="is">Hvað er verið að útskýra?</span><span class="en" lang="en">What is being explained?</span></h3><p><span class="is" lang="is">Hvernig þrjú spjöld raðast hlið við hlið með jöfnu bili á milli.</span><span class="en" lang="en">How three cards end up side by side with equal space between them.</span></p><div class="shown-images"><figure><img class="preview" src="assets/show-cards.jpg" alt="Three cards, each with its own frame" width="1168" height="273" loading="lazy"><figcaption><span class="is" lang="is">Þrír dálkar gerðir með <code>grid</code>. Bilið á milli spjaldanna er <code>gap-6</code></span><span class="en" lang="en">Three columns made with <code>grid</code>. The space between the cards is <code>gap-6</code></span></figcaption></figure></div></div>
-<h3><span class="is" lang="is">Skilgreining</span><span class="en" lang="en">Definition</span></h3>
-<p class="lead"><span class="is" lang="is">Layout-klasar ráða hvernig elementum er raðað saman.</span><span class="en" lang="en">Layout classes decide how elements are placed next to each other.</span></p>
-<dl><dt><span class="is" lang="is">Tilgangur</span><span class="en" lang="en">Purpose</span></dt><dd><span class="is" lang="is">Flexbox hentar best fyrir eina röð eða einn dálk. Grid hentar best fyrir raðir og dálka saman.</span><span class="en" lang="en">Flexbox is best for one row or column. Grid is best for rows and columns together.</span></dd><dt><span class="is" lang="is">Hvernig það virkar</span><span class="en" lang="en">How it works</span></dt><dd><span class="is" lang="is"><code>grid</code> eða <code>flex</code> fer á foreldrið. Börnin beint undir því fylgja þá reglunum.</span><span class="en" lang="en"><code>grid</code> or <code>flex</code> goes on the parent. Its direct children then follow the rules.</span></dd><dt><span class="is" lang="is">Hvar í verkefninu</span><span class="en" lang="en">Where in this project</span></dt><dd><span class="is" lang="is">Spjöldin þrjú með skrefunum eru í grid.</span><span class="en" lang="en">The three step cards sit in a grid.</span></dd></dl>
-<h3><span class="is" lang="is">Dæmi úr verkefninu</span><span class="en" lang="en">Practical example</span></h3>
-<p class="hint"><mark><span class="is" lang="is">Merkt</span><span class="en" lang="en">Marked</span></mark> <span class="is" lang="is">í kóðanum: það sem útskýringin fjallar um.</span><span class="en" lang="en">in the code: the part this explanation is about.</span></p>
+<h2><span class="is" lang="is">Röðun með Flexbox og Grid</span><span class="en" lang="en">Layout with Flexbox and Grid</span></h2>
+<div class="is lesson" lang="is"><h3><span class="step">1</span> <span>Hvað merkir hugtakið?</span></h3>
+<p>Flexbox og Grid eru tvær leiðir til að raða efni á síðu.</p>
+<h3><span class="step">2</span> <span>Dæmi úr daglegu lífi</span></h3>
+<p>Biðröð hefur eina meginstefnu. Dagatal skiptist bæði í raðir og dálka.</p>
+<h3><span class="step">3</span> <span>Hver er tilgangurinn?</span></h3>
+<p>Flexbox hentar best fyrir eina röð eða einn dálk. Grid hentar best fyrir raðir og dálka saman.</p>
+<h3><span class="step">4</span> <span>Hvernig virkar þetta í framkvæmd?</span></h3>
+<div class="shown-images"><figure><img class="preview" src="assets/show-cards.jpg" alt="Þrjú sýningarspjöld í röð, hvert með sínum bleika ramma." width="1168" height="273" loading="lazy"><figcaption>Þrír dálkar gerðir með <code>grid</code>. Bilið á milli spjaldanna er <code>gap-6</code></figcaption></figure></div>
+<p>Leitaðu fyrst að <code>grid</code>. Flexbox hentar röðun eftir einum ás og Grid gefur stjórn á dálkum og röðum.</p>
+<h3><span class="step">5</span> <span>Dæmi um kóða</span></h3>
+<p class="hint"><mark>Merkt</mark> í kóðanum: það sem taflan í næsta lið útskýrir.</p>
 <div class="code">
-<div class="code-bar"><span class="tag tailwind">Tailwind</span><span class="file">emir-tailwind/index.html</span><button type="button" data-copy><span class="is" lang="is">Afrita</span><span class="en" lang="en">Copy</span></button></div>
+<div class="code-bar"><span class="tag tailwind">Tailwind</span><span class="file">emir-tailwind/index.html</span><button type="button" data-copy>Afrita</button></div>
+<pre role="group" tabindex="0" aria-label="emir-tailwind/index.html"><code><span class="hljs-tag">&lt;<span class="hljs-name">ol</span> <span class="hljs-attr">class</span>=<span class="hljs-string">&quot;mt-8 <mark>grid</mark> gap-6 <mark>md:grid-cols-3</mark>&quot;</span>&gt;</span></code></pre>
+</div>
+<h3><span class="step">6</span> <span>Skýringar á einstökum hlutum kóðans</span></h3>
+<div class="table small" role="region" tabindex="0" aria-label="Röðun með Flexbox og Grid: Skýringar á einstökum hlutum kóðans"><table><thead><tr><th scope="col">Hluti</th><th scope="col">Merking</th><th scope="col">Áhrif í dæminu</th></tr></thead><tbody><tr><th scope="row"><code>grid</code></th><td>virkja reitaskiptingu</td><td>gerir dálka mögulega</td></tr><tr><th scope="row"><code>md:grid-cols-3</code></th><td>þrír dálkar frá md</td><td>breytir röðun við 768 px</td></tr></tbody></table></div>
+<p><code>grid</code> kveikir á CSS Grid og <code>gap-6</code> setur 24 pixla á milli spjaldanna. <code>md:grid-cols-3</code> býr til þrjá jafna dálka frá 768 pixlum. Undir því raðast þau í einn dálk.</p>
+<h3><span class="step">7</span> <span>Hvaða áhrif hefur breytingin?</span></h3>
+<p>Berðu saman 767 og 768 <button type="button" class="term" popovertarget="term-pixel">pixla</button>. Talning spjaldanna helst sú sama en röðunin breytist.</p>
+<div class="live" data-live="cards" hidden>
+<p>Hér er smækkuð mynd af glugga með spjöldunum þremur. Veldu klasa til að skoða og breyttu svo breiddinni. Bleiki liturinn sýnir hvar klasinn sem þú valdir hefur áhrif.</p>
+<fieldset class="choices"><legend>Klasi til að skoða</legend><label><input type="radio" name="cards-class" value="columns" checked> <code>md:grid-cols-3</code></label><label><input type="radio" name="cards-class" value="sides"> <code>px-6 md:px-10 lg:px-20</code></label></fieldset>
+<div class="slider"><label for="cards-width">Breidd glugga</label><span class="exact"><input type="number" min="320" max="1280" step="1" value="767" aria-label="Breidd glugga í pixlum" data-number> px</span><input id="cards-width" type="range" min="320" max="1280" step="1" value="767" data-width></div>
+<div class="choices" role="group" aria-label="Veldu nákvæma breidd"><button type="button" data-try="767">767 px</button><button type="button" data-try="768">768 px</button><button type="button" data-try="1023">1023 px</button><button type="button" data-try="1024">1024 px</button></div>
+<div class="window" data-window role="img" aria-label="Spjöldin þrjú í glugganum"><div class="window-page" data-page><div class="window-cards" data-cards><span>1</span><span>2</span><span>3</span></div></div></div>
+<div class="table small"><table><caption>Hvað gildir við þessa breidd?</caption><thead><tr><th scope="col">Klasi</th><th scope="col">Gildir frá</th><th scope="col">Staða núna</th></tr></thead><tbody><tr><th scope="row"><code>grid</code></th><td>Öllum breiddum</td><td>Gildir: einn dálkur ef ekkert annað er valið</td></tr><tr><th scope="row"><code>md:grid-cols-3</code></th><td>768 px</td><td data-columns></td></tr><tr><th scope="row"><code>px-6</code></th><td>Öllum breiddum</td><td data-px6></td></tr><tr><th scope="row"><code>md:px-10</code></th><td>768 px</td><td data-px10></td></tr><tr><th scope="row"><code>lg:px-20</code></th><td>1024 px</td><td data-px20></td></tr></tbody></table></div>
+<p role="status" data-status></p>
+</div>
+<h3><span class="step">8</span> <span>Algeng mistök og hvernig má forðast þau</span></h3>
+<p>Að setja <code>grid-cols-3</code> á spjöldin í stað einingarinnar sem heldur utan um þau.</p>
+<p>Notaðu <code>gap</code> fyrir bil á milli hluta í stað <button type="button" class="term" popovertarget="term-margin">margin</button> á hvern og einn.</p>
+<h3><span class="step">9</span> <span>Helstu atriði</span></h3>
+<p>Flexbox hentar röðun eftir einum ás og Grid gefur stjórn á dálkum og röðum.</p>
+<h3><span class="step">10</span> <span>Ítarefni</span></h3>
+<ul class="docs"><li><a href="https://tailwindcss.com/docs/grid-template-columns">Tailwind: grid-template-columns</a></li><li><a href="https://tailwindcss.com/docs/flex">Tailwind: flex</a></li></ul></div>
+<div class="en" lang="en">
+<div class="shown"><h3>What is being explained?</h3><p>How three cards end up side by side with equal space between them.</p><div class="shown-images"><figure><img class="preview" src="assets/show-cards.jpg" alt="Three cards, each with its own frame" width="1168" height="273" loading="lazy"><figcaption>Three columns made with <code>grid</code>. The space between the cards is <code>gap-6</code></figcaption></figure></div></div>
+<h3>Definition</h3>
+<p class="lead">Layout classes decide how elements are placed next to each other.</p>
+<dl><dt>Purpose</dt><dd>Flexbox is best for one row or column. Grid is best for rows and columns together.</dd><dt>How it works</dt><dd><code>grid</code> or <code>flex</code> goes on the parent. Its direct children then follow the rules.</dd><dt>Where in this project</dt><dd>The three step cards sit in a grid.</dd></dl>
+<h3>Practical example</h3>
+<p class="hint"><mark>Marked</mark> in the code: the part this explanation is about.</p>
+<div class="code">
+<div class="code-bar"><span class="tag tailwind">Tailwind</span><span class="file">emir-tailwind/index.html</span><button type="button" data-copy>Copy</button></div>
 <pre role="group" tabindex="0" aria-label="emir-tailwind/index.html"><code><span class="hljs-tag">&lt;<span class="hljs-name">ol</span> <span class="hljs-attr">class</span>=<span class="hljs-string">&quot;mt-8 <mark>grid</mark> <mark>gap-6</mark> <mark>md:grid-cols-3</mark>&quot;</span>&gt;</span></code></pre>
 </div>
-<h3><span class="is" lang="is">Kóðinn útskýrður</span><span class="en" lang="en">The code explained</span></h3>
-<p><span class="is" lang="is"><code>grid</code> kveikir á CSS Grid og <code>gap-6</code> setur 24 pixla á milli spjaldanna. <code>md:grid-cols-3</code> býr til þrjá jafna dálka frá 768 pixlum. Undir því raðast þau í einn dálk.</span><span class="en" lang="en"><code>grid</code> turns on CSS Grid and <code>gap-6</code> puts 24 pixels between the cards. <code>md:grid-cols-3</code> makes three equal columns from 768 pixels. Below that they stack.</span></p>
-<details><summary><span class="is" lang="is">Algeng mistök, góðar venjur og tengd hugtök</span><span class="en" lang="en">Mistakes, best practices and related concepts</span></summary><div class="fold"><h4><span class="is" lang="is">Algeng mistök</span><span class="en" lang="en">Common mistake</span></h4><p><span class="is" lang="is">Að setja <code>grid-cols-3</code> á spjöldin í stað elementsins utan um þau.</span><span class="en" lang="en">Putting <code>grid-cols-3</code> on the cards instead of on the element around them.</span></p><h4><span class="is" lang="is">Góð venja</span><span class="en" lang="en">Best practice</span></h4><p><span class="is" lang="is">Notaðu <code>gap</code> fyrir bil á milli hluta í stað margin á hvern og einn.</span><span class="en" lang="en">Use <code>gap</code> for space between items instead of margins on each one.</span></p><h4><span class="is" lang="is">Tengd hugtök</span><span class="en" lang="en">Related concepts</span></h4><ul><li><a href="chapter-3.html#tw-responsive">Responsive design</a></li><li><a href="chapter-3.html#tw-spacing"><span class="is" lang="is">Bil</span><span class="en" lang="en">Spacing</span></a></li><li><a href="chapter-4.html#bs-grid">Rows and columns</a></li></ul></div></details>
-<p class="docs"><strong><span class="is" lang="is">Opinber skjöl</span><span class="en" lang="en">Official documentation</span>:</strong></p><ul class="docs"><li><a href="https://tailwindcss.com/docs/grid-template-columns">Tailwind: grid-template-columns</a></li><li><a href="https://tailwindcss.com/docs/flex">Tailwind: flex</a></li></ul>
+<h3>The code explained</h3>
+<p><code>grid</code> turns on CSS Grid and <code>gap-6</code> puts 24 pixels between the cards. <code>md:grid-cols-3</code> makes three equal columns from 768 pixels. Below that they stack.</p>
+<details><summary>Mistakes, best practices and related concepts</summary><div class="fold"><h4>Common mistake</h4><p>Putting <code>grid-cols-3</code> on the cards instead of on the element around them.</p><h4>Best practice</h4><p>Use <code>gap</code> for space between items instead of margins on each one.</p><h4>Related concepts</h4><ul><li><a href="chapter-3.html#tw-responsive">Responsive design</a></li><li><a href="chapter-3.html#tw-spacing">Spacing</a></li><li><a href="chapter-4.html#bs-grid">Rows and columns</a></li></ul></div></details>
+<p class="docs"><strong>Official documentation:</strong></p><ul class="docs"><li><a href="https://tailwindcss.com/docs/grid-template-columns">Tailwind: grid-template-columns</a></li><li><a href="https://tailwindcss.com/docs/flex">Tailwind: flex</a></li></ul></div>
 </section>
 <section id="tw-typography">
-<h2>Typography</h2>
-<p class="translation"><strong><span class="is" lang="is">Á íslensku</span><span class="en" lang="en">In Icelandic</span>:</strong> <span lang="is">Leturfræði</span></p>
-<div class="shown"><h3><span class="is" lang="is">Hvað er verið að útskýra?</span><span class="en" lang="en">What is being explained?</span></h3><p><span class="is" lang="is">Hvernig fyrirsögn fær leturgerð, stærð og þykkt.</span><span class="en" lang="en">How a heading gets its font, size and weight.</span></p><div class="shown-images"><figure><img class="preview" src="assets/show-heading.jpg" alt="The heading Svona skoðar þú málverkið with a frame around it" width="1280" height="504" loading="lazy"><figcaption><span class="is" lang="is">Fyrirsögnin sem kóðadæmið hér fyrir neðan býr til</span><span class="en" lang="en">The heading that the code example below creates</span></figcaption></figure></div></div>
-<h3><span class="is" lang="is">Skilgreining</span><span class="en" lang="en">Definition</span></h3>
-<p class="lead"><span class="is" lang="is">Leturklasar stjórna leturgerð, stærð, þykkt og línuhæð texta.</span><span class="en" lang="en">Typography classes control the font, size, weight and line height of text.</span></p>
-<dl><dt><span class="is" lang="is">Tilgangur</span><span class="en" lang="en">Purpose</span></dt><dd><span class="is" lang="is">Fáar stærðir skapa skýra röð: hvað er lesið fyrst, næst og þar á eftir.</span><span class="en" lang="en">A small number of sizes creates a clear order: what to read first, second and third.</span></dd><dt><span class="is" lang="is">Hvernig það virkar</span><span class="en" lang="en">How it works</span></dt><dd><span class="is" lang="is"><code>--text-title</code> í theme býr til <code>text-title</code>. Fylgigildi stillir línuhæðina um leið.</span><span class="en" lang="en"><code>--text-title</code> in the theme creates <code>text-title</code>. A partner value sets the line height at the same time.</span></dd><dt><span class="is" lang="is">Hvar í verkefninu</span><span class="en" lang="en">Where in this project</span></dt><dd><span class="is" lang="is">Stærðirnar eru stilltar í theme og allar kaflafyrirsagnir nota þær.</span><span class="en" lang="en">The sizes are set in the theme, and every section heading uses them.</span></dd></dl>
-<h3><span class="is" lang="is">Dæmi úr verkefninu</span><span class="en" lang="en">Practical example</span></h3>
-<p class="hint"><mark><span class="is" lang="is">Merkt</span><span class="en" lang="en">Marked</span></mark> <span class="is" lang="is">í kóðanum: það sem útskýringin fjallar um.</span><span class="en" lang="en">in the code: the part this explanation is about.</span></p>
+<h2><span class="is" lang="is">Leturgerð, stærð og þykkt</span><span class="en" lang="en">Typography</span></h2>
+<div class="is lesson" lang="is"><h3><span class="step">1</span> <span>Hvað merkir hugtakið?</span></h3>
+<p>Leturklasar stjórna leturgerð, stærð, þykkt og línuhæð texta.</p>
+<h3><span class="step">2</span> <span>Dæmi úr daglegu lífi</span></h3>
+<p>Sami bókartitill getur verið smár á kili og stór á kápu.</p>
+<h3><span class="step">3</span> <span>Hver er tilgangurinn?</span></h3>
+<p>Fáar stærðir skapa skýra röð: hvað er lesið fyrst, næst og þar á eftir.</p>
+<h3><span class="step">4</span> <span>Hvernig virkar þetta í framkvæmd?</span></h3>
+<div class="shown-images"><figure><img class="preview" src="assets/show-heading.jpg" alt="Fyrirsögnin Svona skoðar þú málverkið með bleikum ramma utan um." width="1280" height="504" loading="lazy"><figcaption>Fyrirsögnin sem kóðadæmið hér fyrir neðan býr til</figcaption></figure></div>
+<p>Leitaðu fyrst að <code>font-display</code>. Leturstærð getur breyst óháð hlutverki fyrirsagnar.</p>
+<h3><span class="step">5</span> <span>Dæmi um kóða</span></h3>
 <div class="code">
-<div class="code-bar"><span class="tag tailwind">Tailwind</span><span class="file">emir-tailwind/src/input.css</span><button type="button" data-copy><span class="is" lang="is">Afrita</span><span class="en" lang="en">Copy</span></button></div>
+<div class="code-bar"><span class="tag tailwind">Tailwind</span><span class="file">emir-tailwind/src/input.css</span><button type="button" data-copy>Afrita</button></div>
+<pre role="group" tabindex="0" aria-label="emir-tailwind/src/input.css"><code><span class="hljs-attr">--text-title</span>: <span class="hljs-number">2.125rem</span>;
+<span class="hljs-attr">--text-title--line-height</span>: <span class="hljs-number">1.2</span>;
+<span class="hljs-attr">--text-title-lg</span>: <span class="hljs-number">3rem</span>;
+<span class="hljs-attr">--text-title-lg--line-height</span>: <span class="hljs-number">1.15</span>;</code></pre>
+</div>
+<p class="hint"><mark>Merkt</mark> í kóðanum: það sem taflan í næsta lið útskýrir.</p>
+<div class="code">
+<div class="code-bar"><span class="tag tailwind">Tailwind</span><span class="file">emir-tailwind/index.html</span><button type="button" data-copy>Afrita</button></div>
+<pre role="group" tabindex="0" aria-label="emir-tailwind/index.html"><code><span class="hljs-tag">&lt;<span class="hljs-name">h2</span> <span class="hljs-attr">id</span>=<span class="hljs-string">&quot;skodun-titill&quot;</span> <span class="hljs-attr">class</span>=<span class="hljs-string">&quot;<mark>font-display</mark> <mark>text-title</mark> font-black text-balance lg:text-title-lg&quot;</span>&gt;</span>Svona skoðar þú málverkið<span class="hljs-tag">&lt;/<span class="hljs-name">h2</span>&gt;</span></code></pre>
+</div>
+<h3><span class="step">6</span> <span>Skýringar á einstökum hlutum kóðans</span></h3>
+<div class="table small" role="region" tabindex="0" aria-label="Leturgerð, stærð og þykkt: Skýringar á einstökum hlutum kóðans"><table><thead><tr><th scope="col">Hluti</th><th scope="col">Merking</th><th scope="col">Áhrif í dæminu</th></tr></thead><tbody><tr><th scope="row"><code>font-display</code></th><td>leturgerð</td><td>velur fyrirsagnaletrið</td></tr><tr><th scope="row"><code>text-title</code></th><td>leturstærð</td><td>sækir stærðina fyrir titil</td></tr></tbody></table></div>
+<p>Fyrirsögnin notar display-letrið, 34 pixla og þykkustu gerðina. Frá 1024 pixlum hækkar <code>lg:text-title-lg</code> hana í 48. <code>text-balance</code> reynir að jafna lengd línanna.</p>
+<h3><span class="step">7</span> <span>Hvaða áhrif hefur breytingin?</span></h3>
+<p>Berðu saman 1023 og 1024 pixla. Fyrirsögnin stækkar en er áfram sama <button type="button" class="term" popovertarget="term-element">HTML-eining</button>.</p>
+<h3><span class="step">8</span> <span>Algeng mistök og hvernig má forðast þau</span></h3>
+<p>Að velja <code>h3</code> af því að hún er nógu lítil. Fyrirsagnarstigið snýst um uppbyggingu, klasinn um stærð.</p>
+<p>Notaðu <code>rem</code> fyrir leturstærðir. Þær fylgja þá stillingum lesandans í vafranum.</p>
+<h3><span class="step">9</span> <span>Helstu atriði</span></h3>
+<p>Leturstærð getur breyst óháð hlutverki fyrirsagnar.</p>
+<h3><span class="step">10</span> <span>Ítarefni</span></h3>
+<ul class="docs"><li><a href="https://tailwindcss.com/docs/font-size">Tailwind: font-size</a></li><li><a href="https://tailwindcss.com/docs/font-family">Tailwind: font-family</a></li></ul></div>
+<div class="en" lang="en"><p class="translation"><strong>In Icelandic:</strong> <span lang="is">Leturfræði</span></p>
+<div class="shown"><h3>What is being explained?</h3><p>How a heading gets its font, size and weight.</p><div class="shown-images"><figure><img class="preview" src="assets/show-heading.jpg" alt="The heading Svona skoðar þú málverkið with a frame around it" width="1280" height="504" loading="lazy"><figcaption>The heading that the code example below creates</figcaption></figure></div></div>
+<h3>Definition</h3>
+<p class="lead">Typography classes control the font, size, weight and line height of text.</p>
+<dl><dt>Purpose</dt><dd>A small number of sizes creates a clear order: what to read first, second and third.</dd><dt>How it works</dt><dd><code>--text-title</code> in the theme creates <code>text-title</code>. A partner value sets the line height at the same time.</dd><dt>Where in this project</dt><dd>The sizes are set in the theme, and every section heading uses them.</dd></dl>
+<h3>Practical example</h3>
+<p class="hint"><mark>Marked</mark> in the code: the part this explanation is about.</p>
+<div class="code">
+<div class="code-bar"><span class="tag tailwind">Tailwind</span><span class="file">emir-tailwind/src/input.css</span><button type="button" data-copy>Copy</button></div>
 <pre role="group" tabindex="0" aria-label="emir-tailwind/src/input.css"><code><span class="hljs-attr">--text-title</span>: <span class="hljs-number">2.125rem</span>;
 <span class="hljs-attr">--text-title--line-height</span>: <span class="hljs-number">1.2</span>;
 <span class="hljs-attr">--text-title-lg</span>: <span class="hljs-number">3rem</span>;
 <span class="hljs-attr">--text-title-lg--line-height</span>: <span class="hljs-number">1.15</span>;</code></pre>
 </div>
 <div class="code">
-<div class="code-bar"><span class="tag tailwind">Tailwind</span><span class="file">emir-tailwind/index.html</span><button type="button" data-copy><span class="is" lang="is">Afrita</span><span class="en" lang="en">Copy</span></button></div>
+<div class="code-bar"><span class="tag tailwind">Tailwind</span><span class="file">emir-tailwind/index.html</span><button type="button" data-copy>Copy</button></div>
 <pre role="group" tabindex="0" aria-label="emir-tailwind/index.html"><code><span class="hljs-tag">&lt;<span class="hljs-name">h2</span> <span class="hljs-attr">id</span>=<span class="hljs-string">&quot;skodun-titill&quot;</span> <span class="hljs-attr">class</span>=<span class="hljs-string">&quot;<mark>font-display</mark> <mark>text-title</mark> <mark>font-black</mark> text-balance <mark>lg:text-title-lg</mark>&quot;</span>&gt;</span>Svona skoðar þú málverkið<span class="hljs-tag">&lt;/<span class="hljs-name">h2</span>&gt;</span></code></pre>
 </div>
-<h3><span class="is" lang="is">Kóðinn útskýrður</span><span class="en" lang="en">The code explained</span></h3>
-<p><span class="is" lang="is">Fyrirsögnin notar display-letrið, 34 pixla og þykkustu gerðina. Frá 1024 pixlum hækkar <code>lg:text-title-lg</code> hana í 48. <code>text-balance</code> kemur í veg fyrir að eitt orð standi eftir í síðustu línu.</span><span class="en" lang="en">The heading uses the display font, 34 pixels in the heaviest weight. From 1024 pixels, <code>lg:text-title-lg</code> raises it to 48. <code>text-balance</code> avoids a single word on the last line.</span></p>
-<details><summary><span class="is" lang="is">Algeng mistök, góðar venjur og tengd hugtök</span><span class="en" lang="en">Mistakes, best practices and related concepts</span></summary><div class="fold"><h4><span class="is" lang="is">Algeng mistök</span><span class="en" lang="en">Common mistake</span></h4><p><span class="is" lang="is">Að velja <code>h3</code> af því að hún er nógu lítil. Fyrirsagnarstigið snýst um uppbyggingu, klasinn um stærð.</span><span class="en" lang="en">Choosing <code>h3</code> because it looks small enough. The heading level is about structure, the class is about size.</span></p><h4><span class="is" lang="is">Góð venja</span><span class="en" lang="en">Best practice</span></h4><p><span class="is" lang="is">Notaðu <code>rem</code> fyrir leturstærðir. Þær fylgja þá stillingum lesandans í vafranum.</span><span class="en" lang="en">Use <code>rem</code> for text sizes. They follow the reader's own browser settings.</span></p><h4><span class="is" lang="is">Tengd hugtök</span><span class="en" lang="en">Related concepts</span></h4><ul><li><a href="chapter-3.html#tw-theme"><span class="is" lang="is">Stillingar með @theme</span><span class="en" lang="en">Configuration with @theme</span></a></li><li><a href="chapter-3.html#tw-responsive">Responsive design</a></li></ul></div></details>
-<p class="docs"><strong><span class="is" lang="is">Opinber skjöl</span><span class="en" lang="en">Official documentation</span>:</strong></p><ul class="docs"><li><a href="https://tailwindcss.com/docs/font-size">Tailwind: font-size</a></li><li><a href="https://tailwindcss.com/docs/font-family">Tailwind: font-family</a></li></ul>
+<h3>The code explained</h3>
+<p>The heading uses the display font, 34 pixels in the heaviest weight. From 1024 pixels, <code>lg:text-title-lg</code> raises it to 48. <code>text-balance</code> avoids a single word on the last line.</p>
+<details><summary>Mistakes, best practices and related concepts</summary><div class="fold"><h4>Common mistake</h4><p>Choosing <code>h3</code> because it looks small enough. The heading level is about structure, the class is about size.</p><h4>Best practice</h4><p>Use <code>rem</code> for text sizes. They follow the reader's own browser settings.</p><h4>Related concepts</h4><ul><li><a href="chapter-3.html#tw-theme">Configuration with @theme</a></li><li><a href="chapter-3.html#tw-responsive">Responsive design</a></li></ul></div></details>
+<p class="docs"><strong>Official documentation:</strong></p><ul class="docs"><li><a href="https://tailwindcss.com/docs/font-size">Tailwind: font-size</a></li><li><a href="https://tailwindcss.com/docs/font-family">Tailwind: font-family</a></li></ul></div>
 </section>
 <section id="tw-colours">
-<h2><span class="is" lang="is">Litir</span><span class="en" lang="en">Colours</span></h2>
-
-<div class="shown"><h3><span class="is" lang="is">Hvað er verið að útskýra?</span><span class="en" lang="en">What is being explained?</span></h3><p><span class="is" lang="is">Hvernig eitt element fær bakgrunnslit og textalit.</span><span class="en" lang="en">How one element gets a background colour and a text colour.</span></p><div class="shown-images"><figure><img class="preview" src="assets/show-colour.jpg" alt="List of the painter's jobs with a frame around the green square" width="576" height="343" loading="lazy"><figcaption><span class="is" lang="is">Græni ferningurinn: <code>bg-sash</code> er ferningurinn, <code>text-sand</code> er táknið</span><span class="en" lang="en">The green square: <code>bg-sash</code> is the square, <code>text-sand</code> is the icon</span></figcaption></figure></div></div>
-<h3><span class="is" lang="is">Skilgreining</span><span class="en" lang="en">Definition</span></h3>
-<p class="lead"><span class="is" lang="is">Litaklasar stilla lit á bakgrunni, texta, línum og teikningum.</span><span class="en" lang="en">Colour classes set the colour of backgrounds, text, borders and drawings.</span></p>
-<dl><dt><span class="is" lang="is">Tilgangur</span><span class="en" lang="en">Purpose</span></dt><dd><span class="is" lang="is">Nöfnin koma úr hönnuninni, svo kóðinn talar sama mál og hönnunin.</span><span class="en" lang="en">The names come from the design, so the code speaks the same language as the design.</span></dd><dt><span class="is" lang="is">Hvernig það virkar</span><span class="en" lang="en">How it works</span></dt><dd><span class="is" lang="is">Fyrri hlutinn segir hvar: <code>bg-</code>, <code>text-</code>, <code>border-</code>, <code>fill-</code> eða <code>stroke-</code>. Seinni hlutinn er liturinn.</span><span class="en" lang="en">The first part says where: <code>bg-</code>, <code>text-</code>, <code>border-</code>, <code>fill-</code> or <code>stroke-</code>. The second part is the colour.</span></dd><dt><span class="is" lang="is">Hvar í verkefninu</span><span class="en" lang="en">Where in this project</span></dt><dd><span class="is" lang="is">Græni ferningurinn í listanum yfir störf málarans.</span><span class="en" lang="en">The green square in the list of the painter's jobs.</span></dd></dl>
-<h3><span class="is" lang="is">Dæmi úr verkefninu</span><span class="en" lang="en">Practical example</span></h3>
-<p class="hint"><mark><span class="is" lang="is">Merkt</span><span class="en" lang="en">Marked</span></mark> <span class="is" lang="is">í kóðanum: það sem útskýringin fjallar um.</span><span class="en" lang="en">in the code: the part this explanation is about.</span></p>
+<h2><span class="is" lang="is">Hvernig fær tákn lit?</span><span class="en" lang="en">Colours</span></h2>
+<div class="is lesson" lang="is"><h3><span class="step">1</span> <span>Hvað merkir hugtakið?</span></h3>
+<p>Litaklasar stilla lit á bakgrunni, texta, línum og teikningum.</p>
+<h3><span class="step">2</span> <span>Dæmi úr daglegu lífi</span></h3>
+<p>Stimpill skilur eftir sig litinn sem er á blekpúðanum.</p>
+<h3><span class="step">3</span> <span>Hver er tilgangurinn?</span></h3>
+<p>Nöfnin koma úr hönnuninni, svo kóðinn talar sama mál og hönnunin.</p>
+<h3><span class="step">4</span> <span>Hvernig virkar þetta í framkvæmd?</span></h3>
+<div class="shown-images"><figure><img class="preview" src="assets/show-colour.jpg" alt="Listi yfir störf málarans. Bleikur rammi er utan um græna ferninginn með fyrsta tákninu." width="576" height="343" loading="lazy"><figcaption>Græni ferningurinn: <code>bg-sash</code> er ferningurinn, <code>text-sand</code> er táknið</figcaption></figure></div>
+<p>Leitaðu fyrst að <code>bg-sash</code>. Finndu fyrst hvort liturinn á við flötinn eða táknið.</p>
+<h3><span class="step">5</span> <span>Dæmi um kóða</span></h3>
+<p class="hint"><mark>Merkt</mark> í kóðanum: það sem taflan í næsta lið útskýrir.</p>
 <div class="code">
-<div class="code-bar"><span class="tag tailwind">Tailwind</span><span class="file">emir-tailwind/index.html</span><button type="button" data-copy><span class="is" lang="is">Afrita</span><span class="en" lang="en">Copy</span></button></div>
+<div class="code-bar"><span class="tag tailwind">Tailwind</span><span class="file">emir-tailwind/index.html</span><button type="button" data-copy>Afrita</button></div>
 <pre role="group" tabindex="0" aria-label="emir-tailwind/index.html"><code><span class="hljs-tag">&lt;<span class="hljs-name">span</span> <span class="hljs-attr">class</span>=<span class="hljs-string">&quot;grid size-11 shrink-0 place-items-center <mark>bg-sash</mark> <mark>text-sand</mark>&quot;</span>&gt;</span><span class="hljs-tag">&lt;<span class="hljs-name">svg</span> <span class="hljs-attr">class</span>=<span class="hljs-string">&quot;size-6&quot;</span> <span class="hljs-attr">aria-hidden</span>=<span class="hljs-string">&quot;true&quot;</span>&gt;</span><span class="hljs-tag">&lt;<span class="hljs-name">use</span> <span class="hljs-attr">href</span>=<span class="hljs-string">&quot;../assets/icons/ui.svg#museum&quot;</span>/&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">svg</span>&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">span</span>&gt;</span></code></pre>
 </div>
-<h3><span class="is" lang="is">Kóðinn útskýrður</span><span class="en" lang="en">The code explained</span></h3>
-<p><span class="is" lang="is">Ferningurinn er grænn og táknið sandlitað. Táknið er teiknað með <code>currentColor</code> og fylgir því textalitnum.</span><span class="en" lang="en">The square is green and the icon is sand-coloured. The icon is drawn with <code>currentColor</code>, so it follows the text colour.</span></p>
-<details><summary><span class="is" lang="is">Algeng mistök, góðar venjur og tengd hugtök</span><span class="en" lang="en">Mistakes, best practices and related concepts</span></summary><div class="fold"><h4><span class="is" lang="is">Algeng mistök</span><span class="en" lang="en">Common mistake</span></h4><p><span class="is" lang="is">Að nota gula litinn <code>candle</code> á texta á <code>sand</code>. Litaskilin eru aðeins 1,2:1 en venjulegur texti þarf 4,5:1.</span><span class="en" lang="en">Using the yellow <code>candle</code> for text on <code>sand</code>. The contrast is only 1.2:1, but normal text needs 4.5:1.</span></p><h4><span class="is" lang="is">Góð venja</span><span class="en" lang="en">Best practice</span></h4><p><span class="is" lang="is">Láttu lit aldrei einan bera merkinguna. Hér er líka tákn og texti við hvert starf.</span><span class="en" lang="en">Never let colour alone carry the meaning. Here each job also has an icon and a text.</span></p><h4><span class="is" lang="is">Tengd hugtök</span><span class="en" lang="en">Related concepts</span></h4><ul><li><a href="chapter-3.html#tw-theme"><span class="is" lang="is">Stillingar með @theme</span><span class="en" lang="en">Configuration with @theme</span></a></li><li><a href="chapter-3.html#tw-states"><span class="is" lang="is">Hover og focus</span><span class="en" lang="en">Hover and focus states</span></a></li></ul></div></details>
-<p class="docs"><strong><span class="is" lang="is">Opinber skjöl</span><span class="en" lang="en">Official documentation</span>:</strong></p><ul class="docs"><li><a href="https://tailwindcss.com/docs/colors">Tailwind: Colors</a></li><li><a href="https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html">WCAG: Contrast</a></li></ul>
+<h3><span class="step">6</span> <span>Skýringar á einstökum hlutum kóðans</span></h3>
+<div class="table small" role="region" tabindex="0" aria-label="Hvernig fær tákn lit?: Skýringar á einstökum hlutum kóðans"><table><thead><tr><th scope="col">Hluti</th><th scope="col">Merking</th><th scope="col">Áhrif í dæminu</th></tr></thead><tbody><tr><th scope="row"><code>bg-sash</code></th><td>bakgrunnur</td><td>litar flötinn</td></tr><tr><th scope="row"><code>text-sand</code></th><td>forgrunnur</td><td>táknið getur tekið sama lit</td></tr></tbody></table></div>
+<p>Ferningurinn er grænn og táknið sandlitað. Táknið er teiknað með <code>currentColor</code> og fylgir því textalitnum.</p>
+<h3><span class="step">7</span> <span>Hvaða áhrif hefur breytingin?</span></h3>
+<p>Ef táknið notar currentColor fylgir það lit textans þegar honum er breytt.</p>
+<h3><span class="step">8</span> <span>Algeng mistök og hvernig má forðast þau</span></h3>
+<p>Að nota gula litinn <code>candle</code> á texta á <code>sand</code>. Litaskilin eru aðeins 1,2:1 en venjulegur texti þarf 4,5:1.</p>
+<p>Láttu lit aldrei einan bera merkinguna. Hér er líka tákn og texti við hvert starf.</p>
+<h3><span class="step">9</span> <span>Helstu atriði</span></h3>
+<p>Finndu fyrst hvort liturinn á við flötinn eða táknið.</p>
+<h3><span class="step">10</span> <span>Ítarefni</span></h3>
+<ul class="docs"><li><a href="https://tailwindcss.com/docs/colors">Tailwind: Colors</a></li><li><a href="https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html">WCAG: Contrast</a></li></ul></div>
+<div class="en" lang="en">
+<div class="shown"><h3>What is being explained?</h3><p>How one element gets a background colour and a text colour.</p><div class="shown-images"><figure><img class="preview" src="assets/show-colour.jpg" alt="List of the painter's jobs with a frame around the green square" width="576" height="343" loading="lazy"><figcaption>The green square: <code>bg-sash</code> is the square, <code>text-sand</code> is the icon</figcaption></figure></div></div>
+<h3>Definition</h3>
+<p class="lead">Colour classes set the colour of backgrounds, text, borders and drawings.</p>
+<dl><dt>Purpose</dt><dd>The names come from the design, so the code speaks the same language as the design.</dd><dt>How it works</dt><dd>The first part says where: <code>bg-</code>, <code>text-</code>, <code>border-</code>, <code>fill-</code> or <code>stroke-</code>. The second part is the colour.</dd><dt>Where in this project</dt><dd>The green square in the list of the painter's jobs.</dd></dl>
+<h3>Practical example</h3>
+<p class="hint"><mark>Marked</mark> in the code: the part this explanation is about.</p>
+<div class="code">
+<div class="code-bar"><span class="tag tailwind">Tailwind</span><span class="file">emir-tailwind/index.html</span><button type="button" data-copy>Copy</button></div>
+<pre role="group" tabindex="0" aria-label="emir-tailwind/index.html"><code><span class="hljs-tag">&lt;<span class="hljs-name">span</span> <span class="hljs-attr">class</span>=<span class="hljs-string">&quot;grid size-11 shrink-0 place-items-center <mark>bg-sash</mark> <mark>text-sand</mark>&quot;</span>&gt;</span><span class="hljs-tag">&lt;<span class="hljs-name">svg</span> <span class="hljs-attr">class</span>=<span class="hljs-string">&quot;size-6&quot;</span> <span class="hljs-attr">aria-hidden</span>=<span class="hljs-string">&quot;true&quot;</span>&gt;</span><span class="hljs-tag">&lt;<span class="hljs-name">use</span> <span class="hljs-attr">href</span>=<span class="hljs-string">&quot;../assets/icons/ui.svg#museum&quot;</span>/&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">svg</span>&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">span</span>&gt;</span></code></pre>
+</div>
+<h3>The code explained</h3>
+<p>The square is green and the icon is sand-coloured. The icon is drawn with <code>currentColor</code>, so it follows the text colour.</p>
+<details><summary>Mistakes, best practices and related concepts</summary><div class="fold"><h4>Common mistake</h4><p>Using the yellow <code>candle</code> for text on <code>sand</code>. The contrast is only 1.2:1, but normal text needs 4.5:1.</p><h4>Best practice</h4><p>Never let colour alone carry the meaning. Here each job also has an icon and a text.</p><h4>Related concepts</h4><ul><li><a href="chapter-3.html#tw-theme">Configuration with @theme</a></li><li><a href="chapter-3.html#tw-states">Hover and focus states</a></li></ul></div></details>
+<p class="docs"><strong>Official documentation:</strong></p><ul class="docs"><li><a href="https://tailwindcss.com/docs/colors">Tailwind: Colors</a></li><li><a href="https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html">WCAG: Contrast</a></li></ul></div>
 </section>
 <section id="tw-spacing">
-<h2><span class="is" lang="is">Bil</span><span class="en" lang="en">Spacing</span></h2>
-
-<div class="shown"><h3><span class="is" lang="is">Hvað er verið að útskýra?</span><span class="en" lang="en">What is being explained?</span></h3><p><span class="is" lang="is">Auða bilið í kringum efni. Hér er það litað svo þú sjáir það.</span><span class="en" lang="en">The empty space around content. Here it is coloured so you can see it.</span></p><div class="shown-images"><figure><img class="preview" src="assets/show-spacing.jpg" alt="The navigation bar with coloured areas at both ends" width="1280" height="77" loading="lazy"><figcaption><span class="is" lang="is">Bleiku svæðin eru padding: <code>lg:px-20</code> er 80 pixlar á hvorri hlið</span><span class="en" lang="en">The pink areas are the padding: <code>lg:px-20</code> is 80 pixels on each side</span></figcaption></figure></div></div>
-<h3><span class="is" lang="is">Skilgreining</span><span class="en" lang="en">Definition</span></h3>
-<p class="lead"><span class="is" lang="is">Bilklasar stilla margin (bil fyrir utan), padding (bil fyrir innan) og gap (bil á milli).</span><span class="en" lang="en">Spacing classes set margin (space outside), padding (space inside) and gap (space between).</span></p>
-<dl><dt><span class="is" lang="is">Tilgangur</span><span class="en" lang="en">Purpose</span></dt><dd><span class="is" lang="is">Einn sameiginlegur kvarði gefur síðunni rólegan takt.</span><span class="en" lang="en">One shared scale gives the page a calm rhythm.</span></dd><dt><span class="is" lang="is">Hvernig það virkar</span><span class="en" lang="en">How it works</span></dt><dd><span class="is" lang="is">Talan er margfölduð með 0,25rem, sem er venjulega 4 pixlar. <code>p-6</code> er því 24 pixlar og <code>mt-8</code> er 32.</span><span class="en" lang="en">The number is multiplied by 0.25rem, which is normally 4 pixels. So <code>p-6</code> is 24 pixels and <code>mt-8</code> is 32.</span></dd><dt><span class="is" lang="is">Hvar í verkefninu</span><span class="en" lang="en">Where in this project</span></dt><dd><span class="is" lang="is">Umgjörðin um efni síðunnar notar þrjú þrep af padding á hliðunum.</span><span class="en" lang="en">The row that holds the page content together uses three steps of side padding.</span></dd></dl>
-<h3><span class="is" lang="is">Dæmi úr verkefninu</span><span class="en" lang="en">Practical example</span></h3>
-<p class="hint"><mark><span class="is" lang="is">Merkt</span><span class="en" lang="en">Marked</span></mark> <span class="is" lang="is">í kóðanum: það sem útskýringin fjallar um.</span><span class="en" lang="en">in the code: the part this explanation is about.</span></p>
+<h2><span class="is" lang="is">Bil við brúnir og milli hluta</span><span class="en" lang="en">Spacing</span></h2>
+<div class="is lesson" lang="is"><h3><span class="step">1</span> <span>Hvað merkir hugtakið?</span></h3>
+<p>Bilklasar stilla margin (bil fyrir utan), padding (bil fyrir innan) og gap (bil á milli).</p>
+<h3><span class="step">2</span> <span>Dæmi úr daglegu lífi</span></h3>
+<p>Í bók er munur á spássíu og bili milli tveggja dálka.</p>
+<h3><span class="step">3</span> <span>Hver er tilgangurinn?</span></h3>
+<p>Einn sameiginlegur kvarði gefur síðunni rólegan takt.</p>
+<h3><span class="step">4</span> <span>Hvernig virkar þetta í framkvæmd?</span></h3>
+<div class="shown-images"><figure><img class="preview" src="assets/show-spacing.jpg" alt="Haus síðunnar með bleikum svæðum við báða enda sem sýna innra bilið." width="1280" height="77" loading="lazy"><figcaption>Bleiku svæðin eru padding: <code>lg:px-20</code> er 80 pixlar á hvorri hlið</figcaption></figure></div>
+<p>Leitaðu fyrst að <code>px-6</code>. Forskeytið segir hvenær gildið á að breytast.</p>
+<h3><span class="step">5</span> <span>Dæmi um kóða</span></h3>
+<p class="hint"><mark>Merkt</mark> í kóðanum: það sem taflan í næsta lið útskýrir.</p>
 <div class="code">
-<div class="code-bar"><span class="tag tailwind">Tailwind</span><span class="file">emir-tailwind/index.html</span><button type="button" data-copy><span class="is" lang="is">Afrita</span><span class="en" lang="en">Copy</span></button></div>
+<div class="code-bar"><span class="tag tailwind">Tailwind</span><span class="file">emir-tailwind/index.html</span><button type="button" data-copy>Afrita</button></div>
+<pre role="group" tabindex="0" aria-label="emir-tailwind/index.html"><code><span class="hljs-tag">&lt;<span class="hljs-name">div</span> <span class="hljs-attr">class</span>=<span class="hljs-string">&quot;mx-auto flex max-w-page flex-wrap items-center justify-between <mark>px-6</mark> py-3 <mark>md:px-10</mark> lg:px-20&quot;</span>&gt;</span></code></pre>
+</div>
+<h3><span class="step">6</span> <span>Skýringar á einstökum hlutum kóðans</span></h3>
+<div class="table small" role="region" tabindex="0" aria-label="Bil við brúnir og milli hluta: Skýringar á einstökum hlutum kóðans"><table><thead><tr><th scope="col">Hluti</th><th scope="col">Merking</th><th scope="col">Áhrif í dæminu</th></tr></thead><tbody><tr><th scope="row"><code>px-6</code></th><td>innra bil til hliðanna</td><td>24 px hvorum megin</td></tr><tr><th scope="row"><code>md:px-10</code></th><td>breyting frá md</td><td>40 px hvorum megin</td></tr></tbody></table></div>
+<p><code>px-6</code> er 24 pixlar á hvorri hlið í síma, <code>md:px-10</code> er 40 á spjaldtölvu og <code>lg:px-20</code> er 80 á breiðum skjá. <code>mx-auto</code> miðjar kassann.</p>
+<h3><span class="step">7</span> <span>Hvaða áhrif hefur breytingin?</span></h3>
+<p>Við 768 pixla eykst bilið um 16 pixla hvorum megin. Hér merkir x lárétta stefnu.</p>
+<h3><span class="step">8</span> <span>Algeng mistök og hvernig má forðast þau</span></h3>
+<p>Að lesa töluna sem pixla. <code>p-6</code> er ekki 6 pixlar.</p>
+<p>Haltu þig við kvarðann. Notaðu stakt gildi eins og <code>p-[13px]</code> aðeins þegar ekkert annað passar.</p>
+<h3><span class="step">9</span> <span>Helstu atriði</span></h3>
+<p>Forskeytið segir hvenær gildið á að breytast.</p>
+<h3><span class="step">10</span> <span>Ítarefni</span></h3>
+<ul class="docs"><li><a href="https://tailwindcss.com/docs/padding">Tailwind: padding</a></li><li><a href="https://tailwindcss.com/docs/margin">Tailwind: margin</a></li><li><a href="https://tailwindcss.com/docs/gap">Tailwind: gap</a></li></ul></div>
+<div class="en" lang="en">
+<div class="shown"><h3>What is being explained?</h3><p>The empty space around content. Here it is coloured so you can see it.</p><div class="shown-images"><figure><img class="preview" src="assets/show-spacing.jpg" alt="The navigation bar with coloured areas at both ends" width="1280" height="77" loading="lazy"><figcaption>The pink areas are the padding: <code>lg:px-20</code> is 80 pixels on each side</figcaption></figure></div></div>
+<h3>Definition</h3>
+<p class="lead">Spacing classes set margin (space outside), padding (space inside) and gap (space between).</p>
+<dl><dt>Purpose</dt><dd>One shared scale gives the page a calm rhythm.</dd><dt>How it works</dt><dd>The number is multiplied by 0.25rem, which is normally 4 pixels. So <code>p-6</code> is 24 pixels and <code>mt-8</code> is 32.</dd><dt>Where in this project</dt><dd>The row that holds the page content together uses three steps of side padding.</dd></dl>
+<h3>Practical example</h3>
+<p class="hint"><mark>Marked</mark> in the code: the part this explanation is about.</p>
+<div class="code">
+<div class="code-bar"><span class="tag tailwind">Tailwind</span><span class="file">emir-tailwind/index.html</span><button type="button" data-copy>Copy</button></div>
 <pre role="group" tabindex="0" aria-label="emir-tailwind/index.html"><code><span class="hljs-tag">&lt;<span class="hljs-name">div</span> <span class="hljs-attr">class</span>=<span class="hljs-string">&quot;mx-auto flex max-w-page flex-wrap items-center justify-between <mark>px-6</mark> py-3 <mark>md:px-10</mark> <mark>lg:px-20</mark>&quot;</span>&gt;</span></code></pre>
 </div>
-<h3><span class="is" lang="is">Kóðinn útskýrður</span><span class="en" lang="en">The code explained</span></h3>
-<p><span class="is" lang="is"><code>px-6</code> er 24 pixlar á hvorri hlið í síma, <code>md:px-10</code> er 40 á spjaldtölvu og <code>lg:px-20</code> er 80 á breiðum skjá. <code>mx-auto</code> miðjar kassann.</span><span class="en" lang="en"><code>px-6</code> is 24 pixels on each side of a phone screen, <code>md:px-10</code> is 40 on tablets and <code>lg:px-20</code> is 80 on wide screens. <code>mx-auto</code> centres the box.</span></p>
-<details><summary><span class="is" lang="is">Algeng mistök, góðar venjur og tengd hugtök</span><span class="en" lang="en">Mistakes, best practices and related concepts</span></summary><div class="fold"><h4><span class="is" lang="is">Algeng mistök</span><span class="en" lang="en">Common mistake</span></h4><p><span class="is" lang="is">Að lesa töluna sem pixla. <code>p-6</code> er ekki 6 pixlar.</span><span class="en" lang="en">Reading the number as pixels. <code>p-6</code> is not 6 pixels.</span></p><h4><span class="is" lang="is">Góð venja</span><span class="en" lang="en">Best practice</span></h4><p><span class="is" lang="is">Haltu þig við kvarðann. Notaðu stakt gildi eins og <code>p-[13px]</code> aðeins þegar ekkert annað passar.</span><span class="en" lang="en">Stay on the scale. Use a one-off value such as <code>p-[13px]</code> only when nothing fits.</span></p><h4><span class="is" lang="is">Tengd hugtök</span><span class="en" lang="en">Related concepts</span></h4><ul><li><a href="chapter-3.html#tw-layout"><span class="is" lang="is">Layout með Flexbox og Grid</span><span class="en" lang="en">Layout with Flexbox and Grid</span></a></li><li><a href="chapter-4.html#bs-utilities"><span class="is" lang="is">Utility-klasar í Bootstrap</span><span class="en" lang="en">Bootstrap's utility classes</span></a></li></ul></div></details>
-<p class="docs"><strong><span class="is" lang="is">Opinber skjöl</span><span class="en" lang="en">Official documentation</span>:</strong></p><ul class="docs"><li><a href="https://tailwindcss.com/docs/padding">Tailwind: padding</a></li><li><a href="https://tailwindcss.com/docs/margin">Tailwind: margin</a></li><li><a href="https://tailwindcss.com/docs/gap">Tailwind: gap</a></li></ul>
+<h3>The code explained</h3>
+<p><code>px-6</code> is 24 pixels on each side of a phone screen, <code>md:px-10</code> is 40 on tablets and <code>lg:px-20</code> is 80 on wide screens. <code>mx-auto</code> centres the box.</p>
+<details><summary>Mistakes, best practices and related concepts</summary><div class="fold"><h4>Common mistake</h4><p>Reading the number as pixels. <code>p-6</code> is not 6 pixels.</p><h4>Best practice</h4><p>Stay on the scale. Use a one-off value such as <code>p-[13px]</code> only when nothing fits.</p><h4>Related concepts</h4><ul><li><a href="chapter-3.html#tw-layout">Layout with Flexbox and Grid</a></li><li><a href="chapter-4.html#bs-utilities">Bootstrap's utility classes</a></li></ul></div></details>
+<p class="docs"><strong>Official documentation:</strong></p><ul class="docs"><li><a href="https://tailwindcss.com/docs/padding">Tailwind: padding</a></li><li><a href="https://tailwindcss.com/docs/margin">Tailwind: margin</a></li><li><a href="https://tailwindcss.com/docs/gap">Tailwind: gap</a></li></ul></div>
 </section>
 <section id="tw-responsive">
-<h2>Responsive design</h2>
-
-<div class="shown"><h3><span class="is" lang="is">Hvað er verið að útskýra?</span><span class="en" lang="en">What is being explained?</span></h3><p><span class="is" lang="is">Hvernig sama HTML lítur ólíkt út í síma og á breiðum skjá. Berðu saman rammana á myndunum tveimur.</span><span class="en" lang="en">How the same HTML looks different on a phone and on a wide screen. Compare the frames in the two pictures.</span></p><div class="shown-images"><figure class="narrow"><img class="preview" src="assets/show-phone.jpg" alt="On a phone the text and the painting are below each other" width="375" height="822" loading="lazy"><figcaption><span class="is" lang="is">Sími, 375 pixlar: einn dálkur</span><span class="en" lang="en">Phone, 375 pixels: one column</span></figcaption></figure><figure><img class="preview" src="assets/show-wide.jpg" alt="On a wide screen the text and the painting are side by side" width="1280" height="674" loading="lazy"><figcaption><span class="is" lang="is">Breiður skjár, 1280 pixlar: tveir dálkar</span><span class="en" lang="en">Wide screen, 1280 pixels: two columns</span></figcaption></figure></div></div>
-<h3><span class="is" lang="is">Skilgreining</span><span class="en" lang="en">Definition</span></h3>
-<p class="lead"><span class="is" lang="is">Responsive design þýðir að síðan lagar sig að breidd skjásins.</span><span class="en" lang="en">Responsive design means that the page adapts to the width of the screen.</span></p>
-<dl><dt><span class="is" lang="is">Tilgangur</span><span class="en" lang="en">Purpose</span></dt><dd><span class="is" lang="is">Sama HTML virkar í síma og á stórum skjá.</span><span class="en" lang="en">The same HTML works on a phone and on a large monitor.</span></dd><dt><span class="is" lang="is">Hvernig það virkar</span><span class="en" lang="en">How it works</span></dt><dd><span class="is" lang="is">Klasar án forskeytis gilda á öllum breiddum. <code>md:</code> gildir frá 768 pixlum og upp úr, <code>lg:</code> frá 1024. Þetta kallast mobile first.</span><span class="en" lang="en">Classes without a prefix apply to all widths. <code>md:</code> applies from 768 pixels and up, <code>lg:</code> from 1024. This is called mobile first.</span></dd><dt><span class="is" lang="is">Hvar í verkefninu</span><span class="en" lang="en">Where in this project</span></dt><dd><span class="is" lang="is">Efsti hlutinn er einn dálkur í síma og tveir frá <code>lg</code>.</span><span class="en" lang="en">The hero is one column on phones and two from <code>lg</code>.</span></dd></dl>
-<h3><span class="is" lang="is">Dæmi úr verkefninu</span><span class="en" lang="en">Practical example</span></h3>
-<p class="hint"><mark><span class="is" lang="is">Merkt</span><span class="en" lang="en">Marked</span></mark> <span class="is" lang="is">í kóðanum: það sem útskýringin fjallar um.</span><span class="en" lang="en">in the code: the part this explanation is about.</span></p>
+<h2><span class="is" lang="is">Þegar plássið breytist</span><span class="en" lang="en">Responsive design</span></h2>
+<div class="is lesson" lang="is"><h3><span class="step">1</span> <span>Hvað merkir hugtakið?</span></h3>
+<p>Aðlögun að skjástærð (responsive design) merkir að síðan lagar sig að breidd skjásins.</p>
+<h3><span class="step">2</span> <span>Dæmi úr daglegu lífi</span></h3>
+<p>Á mjóu borði liggja tvö blöð hvort fyrir neðan annað. Á breiðara borði rúmast þau hlið við hlið.</p>
+<h3><span class="step">3</span> <span>Hver er tilgangurinn?</span></h3>
+<p>Sama HTML virkar í síma og á stórum skjá.</p>
+<h3><span class="step">4</span> <span>Hvernig virkar þetta í framkvæmd?</span></h3>
+<div class="shown-images"><figure class="narrow"><img class="preview" src="assets/show-phone.jpg" alt="Efsti hluti síðunnar í síma. Textinn er fyrir ofan málverkið." width="375" height="822" loading="lazy"><figcaption>Sími, 375 pixlar: einn dálkur</figcaption></figure><figure><img class="preview" src="assets/show-wide.jpg" alt="Efsti hluti síðunnar á breiðum skjá. Textinn og málverkið eru hlið við hlið." width="1280" height="674" loading="lazy"><figcaption>Breiður skjár, 1280 pixlar: tveir dálkar</figcaption></figure></div>
+<p>Leitaðu fyrst að <code>lg:</code>. Það er breiddin sem ræður hvaða regla gildir.</p>
+<h3><span class="step">5</span> <span>Dæmi um kóða</span></h3>
 <div class="code">
-<div class="code-bar"><span class="tag tailwind">Tailwind</span><span class="file">emir-tailwind/index.html</span><button type="button" data-copy><span class="is" lang="is">Afrita</span><span class="en" lang="en">Copy</span></button></div>
+<div class="code-bar"><span class="tag tailwind">Tailwind</span><span class="file">emir-tailwind/index.html</span><button type="button" data-copy>Afrita</button></div>
+<pre role="group" tabindex="0" aria-label="emir-tailwind/index.html"><code><span class="hljs-tag">&lt;<span class="hljs-name">div</span> <span class="hljs-attr">class</span>=<span class="hljs-string">&quot;mx-auto max-w-page px-6 md:px-10 lg:px-20 py-12 lg:grid lg:grid-cols-2 lg:items-center lg:gap-16 lg:py-24&quot;</span>&gt;</span></code></pre>
+</div>
+<h3><span class="step">6</span> <span>Skýringar á einstökum hlutum kóðans</span></h3>
+<div class="table small" role="region" tabindex="0" aria-label="Þegar plássið breytist: Skýringar á einstökum hlutum kóðans"><table><thead><tr><th scope="col">Hluti</th><th scope="col">Merking</th><th scope="col">Áhrif í dæminu</th></tr></thead><tbody><tr><th scope="row"><code>lg:</code></th><td>skilyrði</td><td>gildir frá 1024 px</td></tr><tr><th scope="row"><code>grid-cols-2</code></th><td>tveir dálkar</td><td>skiptir plássinu í tvennt</td></tr></tbody></table></div>
+<p>Í síma gildir ekkert með <code>lg:</code>, svo textinn kemur fyrst og myndin fyrir neðan. Frá 1024 pixlum verður hlutinn að grid með tveimur jöfnum dálkum.</p>
+<h3><span class="step">7</span> <span>Hvaða áhrif hefur breytingin?</span></h3>
+<p>Minnkaðu breiddina úr 1024 í 1023 pixla. Myndin færist niður fyrir textann.</p>
+<h3><span class="step">8</span> <span>Algeng mistök og hvernig má forðast þau</span></h3>
+<p>Að halda að <code>md:</code> þýði „bara á spjaldtölvum“. Það þýðir 768 pixlar og allt sem er breiðara.</p>
+<p>Hannaðu mjóa skjáinn fyrst. Bættu svo við því sem breiði skjárinn þarf.</p>
+<h3><span class="step">9</span> <span>Helstu atriði</span></h3>
+<p>Það er breiddin sem ræður hvaða regla gildir.</p>
+<h3><span class="step">10</span> <span>Ítarefni</span></h3>
+<ul class="docs"><li><a href="https://tailwindcss.com/docs/responsive-design">Tailwind: Responsive design</a></li></ul></div>
+<div class="en" lang="en">
+<div class="shown"><h3>What is being explained?</h3><p>How the same HTML looks different on a phone and on a wide screen. Compare the frames in the two pictures.</p><div class="shown-images"><figure class="narrow"><img class="preview" src="assets/show-phone.jpg" alt="On a phone the text and the painting are below each other" width="375" height="822" loading="lazy"><figcaption>Phone, 375 pixels: one column</figcaption></figure><figure><img class="preview" src="assets/show-wide.jpg" alt="On a wide screen the text and the painting are side by side" width="1280" height="674" loading="lazy"><figcaption>Wide screen, 1280 pixels: two columns</figcaption></figure></div></div>
+<h3>Definition</h3>
+<p class="lead">Responsive design means that the page adapts to the width of the screen.</p>
+<dl><dt>Purpose</dt><dd>The same HTML works on a phone and on a large monitor.</dd><dt>How it works</dt><dd>Classes without a prefix apply to all widths. <code>md:</code> applies from 768 pixels and up, <code>lg:</code> from 1024. This is called mobile first.</dd><dt>Where in this project</dt><dd>The hero is one column on phones and two from <code>lg</code>.</dd></dl>
+<h3>Practical example</h3>
+<p class="hint"><mark>Marked</mark> in the code: the part this explanation is about.</p>
+<div class="code">
+<div class="code-bar"><span class="tag tailwind">Tailwind</span><span class="file">emir-tailwind/index.html</span><button type="button" data-copy>Copy</button></div>
 <pre role="group" tabindex="0" aria-label="emir-tailwind/index.html"><code><span class="hljs-tag">&lt;<span class="hljs-name">div</span> <span class="hljs-attr">class</span>=<span class="hljs-string">&quot;mx-auto max-w-page px-6 md:px-10 lg:px-20 py-12 <mark>lg:grid</mark> <mark>lg:grid-cols-2</mark> <mark>lg:items-center</mark> lg:gap-16 lg:py-24&quot;</span>&gt;</span></code></pre>
 </div>
-<h3><span class="is" lang="is">Kóðinn útskýrður</span><span class="en" lang="en">The code explained</span></h3>
-<p><span class="is" lang="is">Í síma gildir ekkert með <code>lg:</code>, svo textinn kemur fyrst og myndin fyrir neðan. Frá 1024 pixlum verður hlutinn að grid með tveimur jöfnum dálkum.</span><span class="en" lang="en">On a phone nothing with <code>lg:</code> applies, so the text comes first and the image below it. From 1024 pixels the section becomes a grid with two equal columns.</span></p>
-<details><summary><span class="is" lang="is">Algeng mistök, góðar venjur og tengd hugtök</span><span class="en" lang="en">Mistakes, best practices and related concepts</span></summary><div class="fold"><h4><span class="is" lang="is">Algeng mistök</span><span class="en" lang="en">Common mistake</span></h4><p><span class="is" lang="is">Að halda að <code>md:</code> þýði „bara á spjaldtölvum“. Það þýðir 768 pixlar og allt sem er breiðara.</span><span class="en" lang="en">Thinking <code>md:</code> means &quot;only on tablets&quot;. It means 768 pixels and everything wider.</span></p><h4><span class="is" lang="is">Góð venja</span><span class="en" lang="en">Best practice</span></h4><p><span class="is" lang="is">Hannaðu mjóa skjáinn fyrst. Bættu svo við því sem breiði skjárinn þarf.</span><span class="en" lang="en">Design the narrow screen first. Then add what the wide one needs.</span></p><h4><span class="is" lang="is">Tengd hugtök</span><span class="en" lang="en">Related concepts</span></h4><ul><li><a href="chapter-3.html#tw-layout"><span class="is" lang="is">Layout með Flexbox og Grid</span><span class="en" lang="en">Layout with Flexbox and Grid</span></a></li><li><a href="chapter-4.html#bs-breakpoints"><span class="is" lang="is">Breakpoints og responsive design</span><span class="en" lang="en">Breakpoints and responsive design</span></a></li></ul></div></details>
-<p class="docs"><strong><span class="is" lang="is">Opinber skjöl</span><span class="en" lang="en">Official documentation</span>:</strong></p><ul class="docs"><li><a href="https://tailwindcss.com/docs/responsive-design">Tailwind: Responsive design</a></li></ul>
+<h3>The code explained</h3>
+<p>On a phone nothing with <code>lg:</code> applies, so the text comes first and the image below it. From 1024 pixels the section becomes a grid with two equal columns.</p>
+<details><summary>Mistakes, best practices and related concepts</summary><div class="fold"><h4>Common mistake</h4><p>Thinking <code>md:</code> means &quot;only on tablets&quot;. It means 768 pixels and everything wider.</p><h4>Best practice</h4><p>Design the narrow screen first. Then add what the wide one needs.</p><h4>Related concepts</h4><ul><li><a href="chapter-3.html#tw-layout">Layout with Flexbox and Grid</a></li><li><a href="chapter-4.html#bs-breakpoints">Breakpoints and responsive design</a></li></ul></div></details>
+<p class="docs"><strong>Official documentation:</strong></p><ul class="docs"><li><a href="https://tailwindcss.com/docs/responsive-design">Tailwind: Responsive design</a></li></ul></div>
 </section>
 <section id="tw-states">
-<h2><span class="is" lang="is">Hover og focus</span><span class="en" lang="en">Hover and focus states</span></h2>
-
-<div class="shown"><h3><span class="is" lang="is">Hvað er verið að útskýra?</span><span class="en" lang="en">What is being explained?</span></h3><p><span class="is" lang="is">Hvernig element breytist þegar það er valið eða þegar lyklaborðið kemur að því.</span><span class="en" lang="en">How an element changes when it is chosen or when the keyboard reaches it.</span></p><div class="shown-images"><figure><img class="preview" src="assets/show-states.jpg" alt="Four visit choices, the chosen one is red with a ring around it" width="576" height="134" loading="lazy"><figcaption><span class="is" lang="is">Rauður þýðir valið. Hringurinn sýnir að lyklaborðið er statt hér</span><span class="en" lang="en">Red means chosen. The ring shows that the keyboard is here</span></figcaption></figure></div></div>
-<h3><span class="is" lang="is">Skilgreining</span><span class="en" lang="en">Definition</span></h3>
-<p class="lead"><span class="is" lang="is">State er hvernig element lítur út á ákveðnu augnabliki, til dæmis þegar bendillinn er yfir því (hover) eða lyklaborðið er komið að því (focus).</span><span class="en" lang="en">A state is how an element looks at a certain moment, such as when the pointer is over it (hover) or the keyboard has reached it (focus).</span></p>
-<dl><dt><span class="is" lang="is">Tilgangur</span><span class="en" lang="en">Purpose</span></dt><dd><span class="is" lang="is">Þau sýna að hægt sé að ýta á eitthvað og hvar þú ert.</span><span class="en" lang="en">States show that something can be pressed, and where you are.</span></dd><dt><span class="is" lang="is">Hvernig það virkar</span><span class="en" lang="en">How it works</span></dt><dd><span class="is" lang="is">Settu stöðuna fyrir framan klasa: <code>hover:bg-robe</code> gildir aðeins á meðan bendillinn er yfir elementinu.</span><span class="en" lang="en">Put the state in front of a class: <code>hover:bg-robe</code> applies only while the pointer is over the element.</span></dd><dt><span class="is" lang="is">Hvar í verkefninu</span><span class="en" lang="en">Where in this project</span></dt><dd><span class="is" lang="is">Valið á heimsókn notar nokkrar stöður. Focus-hringurinn er skrifaður einu sinni fyrir alla síðuna.</span><span class="en" lang="en">The visit choices use several states. The focus ring is written once for the whole page.</span></dd></dl>
-<h3><span class="is" lang="is">Dæmi úr verkefninu</span><span class="en" lang="en">Practical example</span></h3>
-<p class="hint"><mark><span class="is" lang="is">Merkt</span><span class="en" lang="en">Marked</span></mark> <span class="is" lang="is">í kóðanum: það sem útskýringin fjallar um.</span><span class="en" lang="en">in the code: the part this explanation is about.</span></p>
+<h2><span class="is" lang="is">Bendill, val og lyklaborð</span><span class="en" lang="en">Hover and focus states</span></h2>
+<div class="is lesson" lang="is"><h3><span class="step">1</span> <span>Hvað merkir hugtakið?</span></h3>
+<p>Staða lýsir því hvernig eining lítur út á ákveðnu augnabliki, til dæmis þegar bendillinn er yfir því (hover) eða lyklaborðið er komið að því (focus).</p>
+<h3><span class="step">2</span> <span>Dæmi úr daglegu lífi</span></h3>
+<p>Þú getur bent á kost á matseðli án þess að hafa valið hann.</p>
+<h3><span class="step">3</span> <span>Hver er tilgangurinn?</span></h3>
+<p>Þau sýna að hægt sé að ýta á eitthvað og hvar þú ert.</p>
+<h3><span class="step">4</span> <span>Hvernig virkar þetta í framkvæmd?</span></h3>
+<div class="shown-images"><figure><img class="preview" src="assets/show-states.jpg" alt="Fjórir valkostir í eyðublaðinu. Sá sem er valinn er rauður og með útlínu utan um sig." width="576" height="134" loading="lazy"><figcaption>Rauður þýðir valið. Hringurinn sýnir að lyklaborðið er statt hér</figcaption></figure></div>
+<p>Leitaðu fyrst að <code>hover:</code>. Skoðaðu sérstaklega hvað er valið og hvað hefur fókus.</p>
+<h3><span class="step">5</span> <span>Dæmi um kóða</span></h3>
 <div class="code">
-<div class="code-bar"><span class="tag tailwind">Tailwind</span><span class="file">emir-tailwind/index.html</span><button type="button" data-copy><span class="is" lang="is">Afrita</span><span class="en" lang="en">Copy</span></button></div>
-<pre role="group" tabindex="0" aria-label="emir-tailwind/index.html"><code><span class="hljs-tag">&lt;<span class="hljs-name">label</span> <span class="hljs-attr">class</span>=<span class="hljs-string">&quot;cursor-pointer bg-sand px-4 py-3 text-ink <mark>hover:bg-robe</mark> has-checked:font-semibold has-focus-visible:outline-3 has-focus-visible:outline-offset-3 <mark>has-checked:bg-brick</mark> has-checked:text-sand has-focus-visible:outline-brick&quot;</span>&gt;</span></code></pre>
+<div class="code-bar"><span class="tag tailwind">Tailwind</span><span class="file">emir-tailwind/index.html</span><button type="button" data-copy>Afrita</button></div>
+<pre role="group" tabindex="0" aria-label="emir-tailwind/index.html"><code><span class="hljs-tag">&lt;<span class="hljs-name">label</span> <span class="hljs-attr">class</span>=<span class="hljs-string">&quot;cursor-pointer bg-sand px-4 py-3 text-ink hover:bg-robe has-checked:font-semibold has-focus-visible:outline-3 has-focus-visible:outline-offset-3 has-checked:bg-brick has-checked:text-sand has-focus-visible:outline-brick&quot;</span>&gt;</span></code></pre>
 </div>
+<p class="hint"><mark>Merkt</mark> í kóðanum: það sem taflan í næsta lið útskýrir.</p>
 <div class="code">
-<div class="code-bar"><span class="tag tailwind">Tailwind</span><span class="file">emir-tailwind/src/input.css</span><button type="button" data-copy><span class="is" lang="is">Afrita</span><span class="en" lang="en">Copy</span></button></div>
+<div class="code-bar"><span class="tag tailwind">Tailwind</span><span class="file">emir-tailwind/src/input.css</span><button type="button" data-copy>Afrita</button></div>
 <pre role="group" tabindex="0" aria-label="emir-tailwind/src/input.css"><code><span class="hljs-selector-pseudo"><mark>:focus-visible</mark></span> {
   <span class="hljs-attribute">outline</span>: <span class="hljs-number">3px</span> solid <span class="hljs-built_in">var</span>(--focus-ring, <span class="hljs-built_in">var</span>(--color-brick));
   <span class="hljs-attribute">outline-offset</span>: <span class="hljs-number">3px</span>;
 }</code></pre>
 </div>
-<h3><span class="is" lang="is">Kóðinn útskýrður</span><span class="en" lang="en">The code explained</span></h3>
-<p><span class="is" lang="is"><code>has-checked:bg-brick</code> gerir label rauðan þegar radio-hnappurinn inni í honum er valinn. <code>:focus-visible</code> teiknar 3 pixla hring þegar einhver notar lyklaborðið.</span><span class="en" lang="en"><code>has-checked:bg-brick</code> turns the label red when the radio button inside it is chosen. <code>:focus-visible</code> draws a 3 pixel ring when someone uses the keyboard.</span></p>
-<details><summary><span class="is" lang="is">Algeng mistök, góðar venjur og tengd hugtök</span><span class="en" lang="en">Mistakes, best practices and related concepts</span></summary><div class="fold"><h4><span class="is" lang="is">Algeng mistök</span><span class="en" lang="en">Common mistake</span></h4><p><span class="is" lang="is">Að fjarlægja focus-hringinn af því að hann þykir ljótur. Þá sér fólk sem notar lyklaborð ekki hvar það er statt.</span><span class="en" lang="en">Removing the focus ring because it looks untidy. Then keyboard users cannot see where they are.</span></p><h4><span class="is" lang="is">Góð venja</span><span class="en" lang="en">Best practice</span></h4><p><span class="is" lang="is">Farðu í gegnum allar síður sem þú gerir með Tab-takkanum.</span><span class="en" lang="en">Press Tab through every page you make.</span></p><h4><span class="is" lang="is">Tengd hugtök</span><span class="en" lang="en">Related concepts</span></h4><ul><li><a href="chapter-3.html#tw-colours"><span class="is" lang="is">Litir</span><span class="en" lang="en">Colours</span></a></li><li><a href="chapter-4.html#bs-customisation"><span class="is" lang="is">Aðlögun og eigið CSS</span><span class="en" lang="en">Customisation and custom CSS</span></a></li></ul></div></details>
-<p class="docs"><strong><span class="is" lang="is">Opinber skjöl</span><span class="en" lang="en">Official documentation</span>:</strong></p><ul class="docs"><li><a href="https://tailwindcss.com/docs/hover-focus-and-other-states">Tailwind: Hover, focus and other states</a></li><li><a href="https://www.w3.org/WAI/WCAG22/Understanding/focus-visible.html">WCAG: Focus visible</a></li></ul>
+<h3><span class="step">6</span> <span>Skýringar á einstökum hlutum kóðans</span></h3>
+<div class="table small" role="region" tabindex="0" aria-label="Bendill, val og lyklaborð: Skýringar á einstökum hlutum kóðans"><table><thead><tr><th scope="col">Hluti</th><th scope="col">Merking</th><th scope="col">Áhrif í dæminu</th></tr></thead><tbody><tr><th scope="row"><code>hover:</code></th><td>bendill yfir hlut</td><td>sýnir tímabundið útlit</td></tr><tr><th scope="row"><code>:focus-visible</code></th><td>sýnilegur fókus</td><td>merkir hvar þú ert með lyklaborðinu</td></tr></tbody></table></div>
+<p><code>has-checked:bg-brick</code> gerir label rauðan þegar radio-hnappurinn inni í honum er valinn. <code>:focus-visible</code> teiknar 3 pixla hring þegar einhver notar lyklaborðið.</p>
+<h3><span class="step">7</span> <span>Hvaða áhrif hefur breytingin?</span></h3>
+<p>Færðu bendilinn burt eftir val. Litur valins kosts getur haldist þótt áhrif bendilsins hverfi.</p>
+<h3><span class="step">8</span> <span>Algeng mistök og hvernig má forðast þau</span></h3>
+<p>Að fjarlægja focus-hringinn af því að hann þykir ljótur. Þá sér fólk sem notar lyklaborð ekki hvar það er statt.</p>
+<p>Farðu í gegnum allar síður sem þú gerir með Tab-takkanum.</p>
+<h3><span class="step">9</span> <span>Helstu atriði</span></h3>
+<p>Skoðaðu sérstaklega hvað er valið og hvað hefur fókus.</p>
+<h3><span class="step">10</span> <span>Ítarefni</span></h3>
+<ul class="docs"><li><a href="https://tailwindcss.com/docs/hover-focus-and-other-states">Tailwind: Hover, focus and other states</a></li><li><a href="https://www.w3.org/WAI/WCAG22/Understanding/focus-visible.html">WCAG: Focus visible</a></li></ul></div>
+<div class="en" lang="en">
+<div class="shown"><h3>What is being explained?</h3><p>How an element changes when it is chosen or when the keyboard reaches it.</p><div class="shown-images"><figure><img class="preview" src="assets/show-states.jpg" alt="Four visit choices, the chosen one is red with a ring around it" width="576" height="134" loading="lazy"><figcaption>Red means chosen. The ring shows that the keyboard is here</figcaption></figure></div></div>
+<h3>Definition</h3>
+<p class="lead">A state is how an element looks at a certain moment, such as when the pointer is over it (hover) or the keyboard has reached it (focus).</p>
+<dl><dt>Purpose</dt><dd>States show that something can be pressed, and where you are.</dd><dt>How it works</dt><dd>Put the state in front of a class: <code>hover:bg-robe</code> applies only while the pointer is over the element.</dd><dt>Where in this project</dt><dd>The visit choices use several states. The focus ring is written once for the whole page.</dd></dl>
+<h3>Practical example</h3>
+<p class="hint"><mark>Marked</mark> in the code: the part this explanation is about.</p>
+<div class="code">
+<div class="code-bar"><span class="tag tailwind">Tailwind</span><span class="file">emir-tailwind/index.html</span><button type="button" data-copy>Copy</button></div>
+<pre role="group" tabindex="0" aria-label="emir-tailwind/index.html"><code><span class="hljs-tag">&lt;<span class="hljs-name">label</span> <span class="hljs-attr">class</span>=<span class="hljs-string">&quot;cursor-pointer bg-sand px-4 py-3 text-ink <mark>hover:bg-robe</mark> has-checked:font-semibold has-focus-visible:outline-3 has-focus-visible:outline-offset-3 <mark>has-checked:bg-brick</mark> has-checked:text-sand has-focus-visible:outline-brick&quot;</span>&gt;</span></code></pre>
+</div>
+<div class="code">
+<div class="code-bar"><span class="tag tailwind">Tailwind</span><span class="file">emir-tailwind/src/input.css</span><button type="button" data-copy>Copy</button></div>
+<pre role="group" tabindex="0" aria-label="emir-tailwind/src/input.css"><code><span class="hljs-selector-pseudo"><mark>:focus-visible</mark></span> {
+  <span class="hljs-attribute">outline</span>: <span class="hljs-number">3px</span> solid <span class="hljs-built_in">var</span>(--focus-ring, <span class="hljs-built_in">var</span>(--color-brick));
+  <span class="hljs-attribute">outline-offset</span>: <span class="hljs-number">3px</span>;
+}</code></pre>
+</div>
+<h3>The code explained</h3>
+<p><code>has-checked:bg-brick</code> turns the label red when the radio button inside it is chosen. <code>:focus-visible</code> draws a 3 pixel ring when someone uses the keyboard.</p>
+<details><summary>Mistakes, best practices and related concepts</summary><div class="fold"><h4>Common mistake</h4><p>Removing the focus ring because it looks untidy. Then keyboard users cannot see where they are.</p><h4>Best practice</h4><p>Press Tab through every page you make.</p><h4>Related concepts</h4><ul><li><a href="chapter-3.html#tw-colours">Colours</a></li><li><a href="chapter-4.html#bs-customisation">Customisation and custom CSS</a></li></ul></div></details>
+<p class="docs"><strong>Official documentation:</strong></p><ul class="docs"><li><a href="https://tailwindcss.com/docs/hover-focus-and-other-states">Tailwind: Hover, focus and other states</a></li><li><a href="https://www.w3.org/WAI/WCAG22/Understanding/focus-visible.html">WCAG: Focus visible</a></li></ul></div>
 </section>
 <section id="tw-custom">
-<h2><span class="is" lang="is">Aðlögun og endurnotkun</span><span class="en" lang="en">Customisation and reuse</span></h2>
-
-<div class="shown"><h3><span class="is" lang="is">Hvað er verið að útskýra?</span><span class="en" lang="en">What is being explained?</span></h3><p><span class="is" lang="is">Hvernig þú býrð til eigin klasa þegar sama útlit endurtekur sig. Allir hnappar deila <code>.btn</code>.</span><span class="en" lang="en">How to make your own class when the same look repeats. All buttons share <code>.btn</code>.</span></p><div class="shown-images"><figure><img class="preview" src="assets/show-buttons.jpg" alt="A red button and a text button with frames around them" width="548" height="72" loading="lazy"><figcaption><span class="is" lang="is">Sama hæð og lögun úr <code>.btn</code>, ólíkir litir úr seinni klasanum</span><span class="en" lang="en">The same height and shape from <code>.btn</code>, different colours from the second class</span></figcaption></figure></div></div>
-<h3><span class="is" lang="is">Skilgreining</span><span class="en" lang="en">Definition</span></h3>
-<p class="lead"><span class="is" lang="is">Þegar sami hópur af klösum endurtekur sig oft geturðu gefið honum eigið nafn.</span><span class="en" lang="en">When the same group of classes repeats many times, you can give it a name of its own.</span></p>
-<dl><dt><span class="is" lang="is">Tilgangur</span><span class="en" lang="en">Purpose</span></dt><dd><span class="is" lang="is">Allir hnappar breytast saman þegar einni reglu er breytt.</span><span class="en" lang="en">All buttons change together when one rule changes.</span></dd><dt><span class="is" lang="is">Hvernig það virkar</span><span class="en" lang="en">How it works</span></dt><dd><span class="is" lang="is"><code>@apply</code> setur utility-klasa inn í CSS-reglu. <code>@layer components</code> staðsetur regluna þannig að utility-klasar í HTML geta samt yfirskrifað hana.</span><span class="en" lang="en"><code>@apply</code> puts utilities into a CSS rule. <code>@layer components</code> places the rule so that utilities in the HTML can still override it.</span></dd><dt><span class="is" lang="is">Hvar í verkefninu</span><span class="en" lang="en">Where in this project</span></dt><dd><span class="is" lang="is">Aðeins hnapparnir eru gerðir svona. Allt annað notar utility-klasa í HTML-inu.</span><span class="en" lang="en">Only the buttons are made this way. Everything else uses utilities in the HTML.</span></dd></dl>
-<h3><span class="is" lang="is">Dæmi úr verkefninu</span><span class="en" lang="en">Practical example</span></h3>
-<p class="hint"><mark><span class="is" lang="is">Merkt</span><span class="en" lang="en">Marked</span></mark> <span class="is" lang="is">í kóðanum: það sem útskýringin fjallar um.</span><span class="en" lang="en">in the code: the part this explanation is about.</span></p>
+<h2><span class="is" lang="is">Reglur sem hnappar deila</span><span class="en" lang="en">Customisation and reuse</span></h2>
+<div class="is lesson" lang="is"><h3><span class="step">1</span> <span>Hvað merkir hugtakið?</span></h3>
+<p>Þegar sami hópur klasa endurtekur sig oft geturðu gefið honum eigið nafn.</p>
+<h3><span class="step">2</span> <span>Dæmi úr daglegu lífi</span></h3>
+<p>Sama sniðmát fyrir boðskort getur haft fleiri en eina litaútgáfu.</p>
+<h3><span class="step">3</span> <span>Hver er tilgangurinn?</span></h3>
+<p>Allir hnappar breytast saman þegar einni reglu er breytt.</p>
+<h3><span class="step">4</span> <span>Hvernig virkar þetta í framkvæmd?</span></h3>
+<div class="shown-images"><figure><img class="preview" src="assets/show-buttons.jpg" alt="Rauður hnappur og textahnappur, hvor með bleikum ramma." width="548" height="72" loading="lazy"><figcaption>Sama hæð og lögun úr <code>.btn</code>, ólíkir litir úr seinni klasanum</figcaption></figure></div>
+<p>Leitaðu fyrst að <code>.btn</code>. Sameinaðu endurteknar stillingar sem eiga að breytast saman.</p>
+<h3><span class="step">5</span> <span>Dæmi um kóða</span></h3>
+<p class="hint"><mark>Merkt</mark> í kóðanum: það sem taflan í næsta lið útskýrir.</p>
 <div class="code">
-<div class="code-bar"><span class="tag tailwind">Tailwind</span><span class="file">emir-tailwind/src/input.css</span><button type="button" data-copy><span class="is" lang="is">Afrita</span><span class="en" lang="en">Copy</span></button></div>
+<div class="code-bar"><span class="tag tailwind">Tailwind</span><span class="file">emir-tailwind/src/input.css</span><button type="button" data-copy>Afrita</button></div>
+<pre role="group" tabindex="0" aria-label="emir-tailwind/src/input.css"><code><span class="hljs-keyword">@layer</span> components {
+  <span class="hljs-selector-class"><mark>.btn</mark></span> {
+    <span class="hljs-keyword">@apply</span> inline-flex min-h-<span class="hljs-number">13</span> items-center justify-center px-<span class="hljs-number">8</span> py-<span class="hljs-number">3</span> text-center text-body font-semibold transition-colors;
+  }
+  <span class="hljs-selector-class"><mark>.btn-primary</mark></span> {
+    <span class="hljs-keyword">@apply</span> bg-brick text-sand <span class="hljs-attribute">hover</span>:bg-ink <span class="hljs-attribute">active</span>:bg-ink;
+  }
+  <span class="hljs-selector-class">.btn-secondary</span> {
+    <span class="hljs-keyword">@apply</span> bg-plaster text-ink <span class="hljs-attribute">hover</span>:bg-robe <span class="hljs-attribute">active</span>:bg-robe;
+  }
+  <span class="hljs-selector-class">.btn-text</span> {</code></pre>
+</div>
+<h3><span class="step">6</span> <span>Skýringar á einstökum hlutum kóðans</span></h3>
+<div class="table small" role="region" tabindex="0" aria-label="Reglur sem hnappar deila: Skýringar á einstökum hlutum kóðans"><table><thead><tr><th scope="col">Hluti</th><th scope="col">Merking</th><th scope="col">Áhrif í dæminu</th></tr></thead><tbody><tr><th scope="row"><code>.btn</code></th><td>sameiginlegt útlit</td><td>stillir meðal annars bil</td></tr><tr><th scope="row"><code>.btn-primary</code></th><td>aðalhnappur</td><td>velur sérstaka liti</td></tr></tbody></table></div>
+<p><code>.btn</code> geymir það sem allir hnappar eiga sameiginlegt: hæð, padding og leturþykkt. <code>.btn-primary</code> og <code>.btn-secondary</code> bæta aðeins við litunum.</p>
+<h3><span class="step">7</span> <span>Hvaða áhrif hefur breytingin?</span></h3>
+<p>Ef grunnreglan breytist geta báðar tegundir hnappa breyst. Breyting á lit aðalhnappsins nær aðeins til hans.</p>
+<h3><span class="step">8</span> <span>Algeng mistök og hvernig má forðast þau</span></h3>
+<p>Að nota <code>@apply</code> á allt. Þá er þetta aftur orðið venjulegt CSS og ávinningurinn hverfur.</p>
+<p>Bíddu þangað til eitthvað hefur endurtekið sig nokkrum sinnum áður en þú gefur því nafn.</p>
+<h3><span class="step">9</span> <span>Helstu atriði</span></h3>
+<p>Sameinaðu endurteknar stillingar sem eiga að breytast saman.</p>
+<h3><span class="step">10</span> <span>Ítarefni</span></h3>
+<ul class="docs"><li><a href="https://tailwindcss.com/docs/adding-custom-styles">Tailwind: Adding custom styles</a></li></ul></div>
+<div class="en" lang="en">
+<div class="shown"><h3>What is being explained?</h3><p>How to make your own class when the same look repeats. All buttons share <code>.btn</code>.</p><div class="shown-images"><figure><img class="preview" src="assets/show-buttons.jpg" alt="A red button and a text button with frames around them" width="548" height="72" loading="lazy"><figcaption>The same height and shape from <code>.btn</code>, different colours from the second class</figcaption></figure></div></div>
+<h3>Definition</h3>
+<p class="lead">When the same group of classes repeats many times, you can give it a name of its own.</p>
+<dl><dt>Purpose</dt><dd>All buttons change together when one rule changes.</dd><dt>How it works</dt><dd><code>@apply</code> puts utilities into a CSS rule. <code>@layer components</code> places the rule so that utilities in the HTML can still override it.</dd><dt>Where in this project</dt><dd>Only the buttons are made this way. Everything else uses utilities in the HTML.</dd></dl>
+<h3>Practical example</h3>
+<p class="hint"><mark>Marked</mark> in the code: the part this explanation is about.</p>
+<div class="code">
+<div class="code-bar"><span class="tag tailwind">Tailwind</span><span class="file">emir-tailwind/src/input.css</span><button type="button" data-copy>Copy</button></div>
 <pre role="group" tabindex="0" aria-label="emir-tailwind/src/input.css"><code><span class="hljs-keyword">@layer</span> components {
   <span class="hljs-selector-class"><mark>.btn</mark></span> {
     <span class="hljs-keyword"><mark>@apply</mark></span> inline-flex min-h-<span class="hljs-number">13</span> items-center justify-center px-<span class="hljs-number">8</span> py-<span class="hljs-number">3</span> text-center text-body font-semibold transition-colors;
@@ -253,36 +578,82 @@ if (!matchMedia("(min-width: 64rem)").matches) document.querySelector("[data-cha
   }
   <span class="hljs-selector-class">.btn-text</span> {</code></pre>
 </div>
-<h3><span class="is" lang="is">Kóðinn útskýrður</span><span class="en" lang="en">The code explained</span></h3>
-<p><span class="is" lang="is"><code>.btn</code> geymir það sem allir hnappar eiga sameiginlegt: hæð, padding og leturþykkt. <code>.btn-primary</code> og <code>.btn-secondary</code> bæta aðeins við litunum.</span><span class="en" lang="en"><code>.btn</code> holds what all buttons share: height, padding and font weight. <code>.btn-primary</code> and <code>.btn-secondary</code> add only the colours.</span></p>
-<details><summary><span class="is" lang="is">Algeng mistök, góðar venjur og tengd hugtök</span><span class="en" lang="en">Mistakes, best practices and related concepts</span></summary><div class="fold"><h4><span class="is" lang="is">Algeng mistök</span><span class="en" lang="en">Common mistake</span></h4><p><span class="is" lang="is">Að nota <code>@apply</code> á allt. Þá er þetta aftur orðið venjulegt CSS og ávinningurinn hverfur.</span><span class="en" lang="en">Using <code>@apply</code> for everything. Then you are back to ordinary CSS and lose the benefit.</span></p><h4><span class="is" lang="is">Góð venja</span><span class="en" lang="en">Best practice</span></h4><p><span class="is" lang="is">Bíddu þangað til eitthvað hefur endurtekið sig nokkrum sinnum áður en þú gefur því nafn.</span><span class="en" lang="en">Wait until something has repeated several times before you name it.</span></p><h4><span class="is" lang="is">Tengd hugtök</span><span class="en" lang="en">Related concepts</span></h4><ul><li><a href="chapter-1.html#component-based">Component-based styling</a></li><li><a href="chapter-3.html#tw-theme"><span class="is" lang="is">Stillingar með @theme</span><span class="en" lang="en">Configuration with @theme</span></a></li></ul></div></details>
-<p class="docs"><strong><span class="is" lang="is">Opinber skjöl</span><span class="en" lang="en">Official documentation</span>:</strong></p><ul class="docs"><li><a href="https://tailwindcss.com/docs/adding-custom-styles">Tailwind: Adding custom styles</a></li></ul>
+<h3>The code explained</h3>
+<p><code>.btn</code> holds what all buttons share: height, padding and font weight. <code>.btn-primary</code> and <code>.btn-secondary</code> add only the colours.</p>
+<details><summary>Mistakes, best practices and related concepts</summary><div class="fold"><h4>Common mistake</h4><p>Using <code>@apply</code> for everything. Then you are back to ordinary CSS and lose the benefit.</p><h4>Best practice</h4><p>Wait until something has repeated several times before you name it.</p><h4>Related concepts</h4><ul><li><a href="chapter-1.html#component-based">Component-based: Bootstrap's way</a></li><li><a href="chapter-3.html#tw-theme">Configuration with @theme</a></li></ul></div></details>
+<p class="docs"><strong>Official documentation:</strong></p><ul class="docs"><li><a href="https://tailwindcss.com/docs/adding-custom-styles">Tailwind: Adding custom styles</a></li></ul></div>
 </section>
 <section id="tw-production">
-<h2>Production build</h2>
-
-<div class="shown"><h3><span class="is" lang="is">Hvað er verið að útskýra?</span><span class="en" lang="en">What is being explained?</span></h3><p><span class="is" lang="is">Hvernig endanlega CSS-skráin verður lítil: aðeins klasarnir sem þú notar fylgja með.</span><span class="en" lang="en">How the final CSS file becomes small: only the classes you use are included.</span></p><ol class="flow"><li><span class="is" lang="is">Tailwind finnur klasana í HTML-inu</span><span class="en" lang="en">Tailwind finds the classes in the HTML</span></li><li><span class="is" lang="is">Það skrifar bara CSS fyrir þá</span><span class="en" lang="en">It writes CSS only for those</span></li><li><span class="is" lang="is"><code>--minify</code> fjarlægir bil</span><span class="en" lang="en"><code>--minify</code> removes spaces</span></li></ol></div>
-<h3><span class="is" lang="is">Skilgreining</span><span class="en" lang="en">Definition</span></h3>
-<p class="lead"><span class="is" lang="is">Production build býr til endanlegu, litlu CSS-skrána fyrir gesti.</span><span class="en" lang="en">A production build creates the final, small CSS file for visitors.</span></p>
-<dl><dt><span class="is" lang="is">Tilgangur</span><span class="en" lang="en">Purpose</span></dt><dd><span class="is" lang="is">Minni skrá hleðst hraðar.</span><span class="en" lang="en">A smaller file loads faster.</span></dd><dt><span class="is" lang="is">Hvernig það virkar</span><span class="en" lang="en">How it works</span></dt><dd><span class="is" lang="is">Tailwind leitar í skránum sem eru nefndar með <code>@source</code>, býr aðeins til CSS fyrir klasana sem það finnur og <code>--minify</code> fjarlægir bil og línuskil.</span><span class="en" lang="en">Tailwind searches the files named with <code>@source</code>, creates CSS only for the classes it finds, and <code>--minify</code> removes spaces and line breaks.</span></dd><dt><span class="is" lang="is">Hvar í verkefninu</span><span class="en" lang="en">Where in this project</span></dt><dd><span class="is" lang="is">Skipunin <code>build</code> í <code>package.json</code>.</span><span class="en" lang="en">The <code>build</code> command in <code>package.json</code>.</span></dd></dl>
-<h3><span class="is" lang="is">Dæmi úr verkefninu</span><span class="en" lang="en">Practical example</span></h3>
-<p class="hint"><mark><span class="is" lang="is">Merkt</span><span class="en" lang="en">Marked</span></mark> <span class="is" lang="is">í kóðanum: það sem útskýringin fjallar um.</span><span class="en" lang="en">in the code: the part this explanation is about.</span></p>
+<h2><span class="is" lang="is">Hvaða CSS fær gesturinn?</span><span class="en" lang="en">Production build</span></h2>
+<div class="is lesson" lang="is"><h3><span class="step">1</span> <span>Hvað merkir hugtakið?</span></h3>
+<p>Við vinnslu fyrir birtingu verður til CSS-skráin sem gestir sækja.</p>
+<h3><span class="step">2</span> <span>Dæmi úr daglegu lífi</span></h3>
+<p>Prentsmiðjan fær lokaútgáfu bæklingsins án vinnugagna.</p>
+<h3><span class="step">3</span> <span>Hver er tilgangurinn?</span></h3>
+<p>Minni skrá hleðst hraðar.</p>
+<h3><span class="step">4</span> <span>Hvernig virkar þetta í framkvæmd?</span></h3>
+<ol class="steps"><li>Tailwind finnur klasana í HTML-inu</li><li>Það skrifar bara CSS fyrir þá</li><li><code>--minify</code> fjarlægir bil</li></ol>
+<p>Leitaðu fyrst að <code>-i</code>. Athugaðu bæði hvað Tailwind les og hvað það skrifar.</p>
+<h3><span class="step">5</span> <span>Dæmi um kóða</span></h3>
+<p class="hint"><mark>Merkt</mark> í kóðanum: það sem taflan í næsta lið útskýrir.</p>
 <div class="code">
-<div class="code-bar"><span class="tag tailwind">Tailwind</span><span class="file">emir-tailwind/package.json</span><button type="button" data-copy><span class="is" lang="is">Afrita</span><span class="en" lang="en">Copy</span></button></div>
+<div class="code-bar"><span class="tag tailwind">Tailwind</span><span class="file">emir-tailwind/package.json</span><button type="button" data-copy>Afrita</button></div>
+<pre role="group" tabindex="0" aria-label="emir-tailwind/package.json"><code><span class="hljs-attr">&quot;build&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-string">&quot;tailwindcss <mark>-i</mark> ./src/input.css <mark>-o</mark> ./css/styles.css --minify&quot;</span><span class="hljs-punctuation">,</span></code></pre>
+</div>
+<div class="code">
+<div class="code-bar"><span class="file">Terminal</span><button type="button" data-copy>Afrita</button></div>
+<pre role="group" tabindex="0" aria-label="Terminal"><code>npm run build</code></pre>
+</div>
+<h3><span class="step">6</span> <span>Skýringar á einstökum hlutum kóðans</span></h3>
+<div class="table small" role="region" tabindex="0" aria-label="Hvaða CSS fær gesturinn?: Skýringar á einstökum hlutum kóðans"><table><thead><tr><th scope="col">Hluti</th><th scope="col">Merking</th><th scope="col">Áhrif í dæminu</th></tr></thead><tbody><tr><th scope="row"><code>-i</code></th><td>inntak</td><td>vísar á frumskrá</td></tr><tr><th scope="row"><code>-o</code></th><td>úttak</td><td>tilgreinir hvar lokaútgáfan lendir</td></tr></tbody></table></div>
+<p>Tailwind les <code>src/input.css</code> og skrifar <code>css/styles.css</code>. Leitin nær líka til annarra tilgreindra skráa.</p>
+<h3><span class="step">7</span> <span>Hvaða áhrif hefur breytingin?</span></h3>
+<p>Ef klasaheiti hverfur af öllum leitarsvæðum og ekkert annað krefst þess getur regla þess horfið við næstu vinnslu.</p>
+<h3><span class="step">8</span> <span>Algeng mistök og hvernig má forðast þau</span></h3>
+<p>Að nota Play CDN á alvöru vef. Það er ætlað til að prófa sig áfram.</p>
+<p>Láttu GitHub keyra build við birtingu, svo birta CSS-ið sé alltaf nýjast.</p>
+<h3><span class="step">9</span> <span>Helstu atriði</span></h3>
+<p>Athugaðu bæði hvað Tailwind les og hvað það skrifar.</p>
+<h3><span class="step">10</span> <span>Ítarefni</span></h3>
+<ul class="docs"><li><a href="https://tailwindcss.com/docs/optimizing-for-production">Tailwind: Optimizing for production</a></li><li><a href="https://tailwindcss.com/docs/detecting-classes-in-source-files">Tailwind: Detecting classes in source files</a></li></ul></div>
+<div class="en" lang="en">
+<div class="shown"><h3>What is being explained?</h3><p>How the final CSS file becomes small: only the classes you use are included.</p><ol class="flow"><li>Tailwind finds the classes in the HTML</li><li>It writes CSS only for those</li><li><code>--minify</code> removes spaces</li></ol></div>
+<h3>Definition</h3>
+<p class="lead">A production build creates the final, small CSS file for visitors.</p>
+<dl><dt>Purpose</dt><dd>A smaller file loads faster.</dd><dt>How it works</dt><dd>Tailwind searches the files named with <code>@source</code>, creates CSS only for the classes it finds, and <code>--minify</code> removes spaces and line breaks.</dd><dt>Where in this project</dt><dd>The <code>build</code> command in <code>package.json</code>.</dd></dl>
+<h3>Practical example</h3>
+<p class="hint"><mark>Marked</mark> in the code: the part this explanation is about.</p>
+<div class="code">
+<div class="code-bar"><span class="tag tailwind">Tailwind</span><span class="file">emir-tailwind/package.json</span><button type="button" data-copy>Copy</button></div>
 <pre role="group" tabindex="0" aria-label="emir-tailwind/package.json"><code><span class="hljs-attr">&quot;build&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-string">&quot;tailwindcss -i ./src/input.css -o ./css/styles.css <mark>--minify</mark>&quot;</span><span class="hljs-punctuation">,</span></code></pre>
 </div>
 <div class="code">
-<div class="code-bar"><span class="file">Terminal</span><button type="button" data-copy><span class="is" lang="is">Afrita</span><span class="en" lang="en">Copy</span></button></div>
+<div class="code-bar"><span class="file">Terminal</span><button type="button" data-copy>Copy</button></div>
 <pre role="group" tabindex="0" aria-label="Terminal"><code>npm run build</code></pre>
 </div>
-<h3><span class="is" lang="is">Kóðinn útskýrður</span><span class="en" lang="en">The code explained</span></h3>
-<p><span class="is" lang="is">Tailwind les <code>src/input.css</code> og skrifar <code>css/styles.css</code>. Ef þú eyðir klasa úr HTML-inu og byggir aftur hverfur CSS-ið hans líka.</span><span class="en" lang="en">Tailwind reads <code>src/input.css</code> and writes <code>css/styles.css</code>. If you delete a class from the HTML and build again, its CSS disappears as well.</span></p>
-<details><summary><span class="is" lang="is">Algeng mistök, góðar venjur og tengd hugtök</span><span class="en" lang="en">Mistakes, best practices and related concepts</span></summary><div class="fold"><h4><span class="is" lang="is">Algeng mistök</span><span class="en" lang="en">Common mistake</span></h4><p><span class="is" lang="is">Að nota Play CDN á alvöru vef. Það er ætlað til að prófa sig áfram.</span><span class="en" lang="en">Using the Play CDN script on a real website. It is meant for trying things out.</span></p><h4><span class="is" lang="is">Góð venja</span><span class="en" lang="en">Best practice</span></h4><p><span class="is" lang="is">Láttu GitHub keyra build við birtingu, svo birta CSS-ið sé alltaf nýjast.</span><span class="en" lang="en">Let GitHub run the build when you publish, so the published CSS is always up to date.</span></p><h4><span class="is" lang="is">Tengd hugtök</span><span class="en" lang="en">Related concepts</span></h4><ul><li><a href="chapter-2.html#build-process">Build process</a></li><li><a href="chapter-3.html#tw-installation"><span class="is" lang="is">Uppsetning á Tailwind</span><span class="en" lang="en">Installing Tailwind</span></a></li></ul></div></details>
-<p class="docs"><strong><span class="is" lang="is">Opinber skjöl</span><span class="en" lang="en">Official documentation</span>:</strong></p><ul class="docs"><li><a href="https://tailwindcss.com/docs/optimizing-for-production">Tailwind: Optimizing for production</a></li><li><a href="https://tailwindcss.com/docs/detecting-classes-in-source-files">Tailwind: Detecting classes in source files</a></li></ul>
+<h3>The code explained</h3>
+<p>Tailwind reads <code>src/input.css</code> and writes <code>css/styles.css</code>. If you delete a class from the HTML and build again, its CSS disappears as well.</p>
+<details><summary>Mistakes, best practices and related concepts</summary><div class="fold"><h4>Common mistake</h4><p>Using the Play CDN script on a real website. It is meant for trying things out.</p><h4>Best practice</h4><p>Let GitHub run the build when you publish, so the published CSS is always up to date.</p><h4>Related concepts</h4><ul><li><a href="chapter-2.html#build-process">Build process</a></li><li><a href="chapter-3.html#tw-installation">Installing Tailwind</a></li></ul></div></details>
+<p class="docs"><strong>Official documentation:</strong></p><ul class="docs"><li><a href="https://tailwindcss.com/docs/optimizing-for-production">Tailwind: Optimizing for production</a></li><li><a href="https://tailwindcss.com/docs/detecting-classes-in-source-files">Tailwind: Detecting classes in source files</a></li></ul></div>
 </section>
-<nav class="around" aria-label="Previous and next / Fyrri og næsti"><a href="chapter-2.html"><small><span class="is" lang="is">Fyrri kafli</span><span class="en" lang="en">Previous</span></small> 2. <span class="is" lang="is">Þróunarumhverfi</span><span class="en" lang="en">Development environment</span></a><a href="chapter-4.html"><small><span class="is" lang="is">Næsti kafli</span><span class="en" lang="en">Next</span></small> 4. Bootstrap</a></nav>
+<section id="recap-3" class="is">
+<h2><span class="is" lang="is">Samantekt og spurningar</span><span class="en" lang="en">Samantekt og spurningar</span></h2>
+<div class="is lesson" lang="is"><p>Tailwind notar nöfnin í frumskránum til að útbúa CSS. Næst skoðum við hvernig Bootstrap gefur sömu spjöldum útlit.</p>
+<h3><span class="step">1</span> <span>Hvað velur bg-tile?</span></h3>
+<details class="answer"><summary><span class="when-closed">Sýna svar</span><span class="when-open">Fela svar</span></summary><div class="fold"><p>Bakgrunnslit sem heitir tile í þema verkefnisins.</p></div></details>
+<h3><span class="step">2</span> <span>Hvað gerist við 768 pixla í spjaldalistanum?</span></h3>
+<details class="answer"><summary><span class="when-closed">Sýna svar</span><span class="when-open">Fela svar</span></summary><div class="fold"><p>Reglan md:grid-cols-3 tekur gildi og spjöldin raðast í þrjá dálka.</p></div></details>
+<h3><span class="step">3</span> <span>Hvar leitarðu ef nýr klasi virkar ekki?</span></h3>
+<details class="answer"><summary><span class="when-closed">Sýna svar</span><span class="when-open">Fela svar</span></summary><div class="fold"><p>Athugaðu fyrst að skráin sé í leitarsvæði Tailwind og að CSS hafi verið búið til aftur.</p></div></details></div>
+
+</section>
+<nav class="around" aria-label="Previous and next / Fyrri og næsti"><a href="chapter-2.html"><small><span class="is" lang="is">Fyrri kafli</span><span class="en" lang="en">Previous</span></small> 2. <span class="is" lang="is">Frá verkefnamöppu að vefsíðu</span><span class="en" lang="en">Development environment</span></a><a href="chapter-4.html"><small><span class="is" lang="is">Næsti kafli</span><span class="en" lang="en">Next</span></small> 4. <span class="is" lang="is">Hvernig varð sami vefur til með Bootstrap?</span><span class="en" lang="en">Bootstrap</span></a></nav>
+<div class="term-box" id="term-class" popover><p><strong><span class="is" lang="is">Klasi</span><span class="en" lang="en">Class</span></strong></p><p><span class="is" lang="is">Nafn sem þú gefur HTML-einingu svo CSS finni hana.</span><span class="en" lang="en">A name you give an element, so that CSS can find it.</span></p><p><a href="chapter-0.html#s-class"><span class="is" lang="is">Lesa meira</span><span class="en" lang="en">Read more</span></a></p><button type="button" popovertarget="term-class" popovertargetaction="hide"><span class="is" lang="is">Loka</span><span class="en" lang="en">Close</span></button></div>
+<div class="term-box" id="term-pixel" popover><p><strong><span class="is" lang="is">Pixill (px)</span><span class="en" lang="en">Pixel (px)</span></strong></p><p><span class="is" lang="is">Litla einingin sem er notuð til að mæla stærðir á skjá.</span><span class="en" lang="en">The small unit used to measure sizes on a screen.</span></p><p><a href="chapter-0.html#s-pixel"><span class="is" lang="is">Lesa meira</span><span class="en" lang="en">Read more</span></a></p><button type="button" popovertarget="term-pixel" popovertargetaction="hide"><span class="is" lang="is">Loka</span><span class="en" lang="en">Close</span></button></div>
+<div class="term-box" id="term-margin" popover><p><strong><span class="is" lang="is">Margin</span><span class="en" lang="en">Margin</span></strong></p><p><span class="is" lang="is">Auða bilið fyrir utan kassa, á milli hans og þess sem er við hliðina.</span><span class="en" lang="en">The empty space outside a box, between it and its neighbours.</span></p><p><a href="chapter-6.html#p-margin"><span class="is" lang="is">Lesa meira</span><span class="en" lang="en">Read more</span></a></p><button type="button" popovertarget="term-margin" popovertargetaction="hide"><span class="is" lang="is">Loka</span><span class="en" lang="en">Close</span></button></div>
+<div class="term-box" id="term-element" popover><p><strong><span class="is" lang="is">HTML-eining (element)</span><span class="en" lang="en">Element</span></strong></p><p><span class="is" lang="is">Einn hluti af síðu: upphafsmerki, innihald og lokamerki saman.</span><span class="en" lang="en">One part of a page: the opening tag, the content and the closing tag together.</span></p><p><a href="chapter-0.html#s-element"><span class="is" lang="is">Lesa meira</span><span class="en" lang="en">Read more</span></a></p><button type="button" popovertarget="term-element" popovertargetaction="hide"><span class="is" lang="is">Loka</span><span class="en" lang="en">Close</span></button></div>
 </main>
-<nav class="toc" aria-label="On this page / Á þessari síðu"><h2><span class="is" lang="is">Á þessari síðu</span><span class="en" lang="en">On this page</span></h2><ul><li><a href="#tw-installation"><span class="is" lang="is">Uppsetning á Tailwind</span><span class="en" lang="en">Installing Tailwind</span></a></li><li><a href="#tw-theme"><span class="is" lang="is">Stillingar með @theme</span><span class="en" lang="en">Configuration with @theme</span></a></li><li><a href="#utility-class">Utility classes</a></li><li><a href="#tw-layout"><span class="is" lang="is">Layout með Flexbox og Grid</span><span class="en" lang="en">Layout with Flexbox and Grid</span></a></li><li><a href="#tw-typography">Typography</a></li><li><a href="#tw-colours"><span class="is" lang="is">Litir</span><span class="en" lang="en">Colours</span></a></li><li><a href="#tw-spacing"><span class="is" lang="is">Bil</span><span class="en" lang="en">Spacing</span></a></li><li><a href="#tw-responsive">Responsive design</a></li><li><a href="#tw-states"><span class="is" lang="is">Hover og focus</span><span class="en" lang="en">Hover and focus states</span></a></li><li><a href="#tw-custom"><span class="is" lang="is">Aðlögun og endurnotkun</span><span class="en" lang="en">Customisation and reuse</span></a></li><li><a href="#tw-production">Production build</a></li></ul></nav>
+<nav class="toc" aria-label="On this page / Á þessari síðu"><h2><span class="is" lang="is">Á þessari síðu</span><span class="en" lang="en">On this page</span></h2><ul><li><a href="#tw-installation"><span class="is" lang="is">Hvar leitar Tailwind að klösum?</span><span class="en" lang="en">Installing Tailwind</span></a></li><li><a href="#tw-theme"><span class="is" lang="is">Litir og stærðir í þema</span><span class="en" lang="en">Configuration with @theme</span></a></li><li><a href="#utility-class"><span class="is" lang="is">Hvað gerir hver klasi?</span><span class="en" lang="en">Utility classes</span></a></li><li><a href="#tw-layout"><span class="is" lang="is">Röðun með Flexbox og Grid</span><span class="en" lang="en">Layout with Flexbox and Grid</span></a></li><li><a href="#tw-typography"><span class="is" lang="is">Leturgerð, stærð og þykkt</span><span class="en" lang="en">Typography</span></a></li><li><a href="#tw-colours"><span class="is" lang="is">Hvernig fær tákn lit?</span><span class="en" lang="en">Colours</span></a></li><li><a href="#tw-spacing"><span class="is" lang="is">Bil við brúnir og milli hluta</span><span class="en" lang="en">Spacing</span></a></li><li><a href="#tw-responsive"><span class="is" lang="is">Þegar plássið breytist</span><span class="en" lang="en">Responsive design</span></a></li><li><a href="#tw-states"><span class="is" lang="is">Bendill, val og lyklaborð</span><span class="en" lang="en">Hover and focus states</span></a></li><li><a href="#tw-custom"><span class="is" lang="is">Reglur sem hnappar deila</span><span class="en" lang="en">Customisation and reuse</span></a></li><li><a href="#tw-production"><span class="is" lang="is">Hvaða CSS fær gesturinn?</span><span class="en" lang="en">Production build</span></a></li><li class="is"><a href="#recap-3"><span class="is" lang="is">Samantekt og spurningar</span><span class="en" lang="en">Samantekt og spurningar</span></a></li></ul></nav>
 </div>
 </body>
 </html>

@@ -11,6 +11,7 @@
 <script src="js/language.js"></script>
 <script src="js/search-index.js" defer></script>
 <script src="js/guide.js" defer></script>
+<script src="js/examples.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#content"><span class="is" lang="is">Beint í efni</span><span class="en" lang="en">Skip to content</span></a>
@@ -27,10 +28,11 @@
 <div class="layout">
 <nav class="chapters" aria-label="Chapters / Kaflar">
 <details open data-chapters><summary><span class="is" lang="is">Kaflar</span><span class="en" lang="en">Chapters</span></summary>
-<h2><span class="is" lang="is">Tæknilegar útskýringar</span><span class="en" lang="en">Technical explanations</span></h2><ul><li><a href="chapter-1.html">1. CSS frameworks</a></li><li><a href="chapter-2.html" aria-current="page">2. <span class="is" lang="is">Þróunarumhverfi</span><span class="en" lang="en">Development environment</span></a></li><li><a href="chapter-3.html">3. Tailwind CSS</a></li><li><a href="chapter-4.html">4. Bootstrap</a></li></ul>
-<h2><span class="is" lang="is">Samanburður á útfærslum</span><span class="en" lang="en">Comparison</span></h2><ul><li><a href="chapter-5.html">5. <span class="is" lang="is">Eining fyrir einingu</span><span class="en" lang="en">Component by component</span></a></li><li><a href="chapter-7.html">7. <span class="is" lang="is">Tailwind og Bootstrap borin saman</span><span class="en" lang="en">Framework comparison</span></a></li></ul>
-<h2><span class="is" lang="is">Gagnvirkar æfingar</span><span class="en" lang="en">Interactive exercises</span></h2><ul><li><a href="chapter-6.html">6. <span class="is" lang="is">Æfingar</span><span class="en" lang="en">Playground</span></a></li></ul>
-<h2><span class="is" lang="is">Samantekt</span><span class="en" lang="en">Summary</span></h2><ul><li><a href="chapter-8.html">8. <span class="is" lang="is">Lærdómur</span><span class="en" lang="en">Lessons learned</span></a></li></ul>
+<h2><span class="is" lang="is">Byrjaðu hér</span><span class="en" lang="en">Start here</span></h2><ul><li><a href="chapter-0.html">0. <span class="is" lang="is">Úr hverju er vefsíða gerð?</span><span class="en" lang="en">What is a web page made of?</span></a></li></ul>
+<h2><span class="is" lang="is">Tæknilegar útskýringar</span><span class="en" lang="en">Technical explanations</span></h2><ul><li><a href="chapter-1.html">1. <span class="is" lang="is">Tvær leiðir til að gefa spjaldi útlit</span><span class="en" lang="en">CSS frameworks</span></a></li><li><a href="chapter-2.html" aria-current="page">2. <span class="is" lang="is">Frá verkefnamöppu að vefsíðu</span><span class="en" lang="en">Development environment</span></a></li><li><a href="chapter-3.html">3. <span class="is" lang="is">Hvernig varð sýningarvefurinn til með Tailwind CSS?</span><span class="en" lang="en">Tailwind CSS</span></a></li><li><a href="chapter-4.html">4. <span class="is" lang="is">Hvernig varð sami vefur til með Bootstrap?</span><span class="en" lang="en">Bootstrap</span></a></li></ul>
+<h2><span class="is" lang="is">Samanburður á útfærslum</span><span class="en" lang="en">Comparison</span></h2><ul><li><a href="chapter-5.html">5. <span class="is" lang="is">Tíu hlutar sýningarvefsins bornir saman</span><span class="en" lang="en">Component by component</span></a></li><li><a href="chapter-7.html">7. <span class="is" lang="is">Hvað segja mælingarnar okkur?</span><span class="en" lang="en">Framework comparison</span></a></li></ul>
+<h2><span class="is" lang="is">Gagnvirkar æfingar</span><span class="en" lang="en">Interactive exercises</span></h2><ul><li><a href="chapter-6.html">6. <span class="is" lang="is">Prófaðu hvað breytist á skjánum</span><span class="en" lang="en">Playground</span></a></li></ul>
+<h2><span class="is" lang="is">Samantekt</span><span class="en" lang="en">Summary</span></h2><ul><li><a href="chapter-8.html">8. <span class="is" lang="is">Hvað lærðist við gerð vefjanna?</span><span class="en" lang="en">Lessons learned</span></a></li></ul>
 <h2><span class="is" lang="is">Verkefnið</span><span class="en" lang="en">The project</span></h2><ul><li><a href="../"><span class="is" lang="is">Yfirlit</span><span class="en" lang="en">Project overview</span></a></li><li><a href="../emir-tailwind/">The Young Emir – Tailwind</a></li><li><a href="../emir-bootstrap/">The Young Emir – Bootstrap</a></li></ul>
 </details>
 <script>
@@ -40,108 +42,271 @@ if (!matchMedia("(min-width: 64rem)").matches) document.querySelector("[data-cha
 </script>
 </nav>
 <main id="content">
-<p class="group"><span class="is" lang="is">Tæknilegar útskýringar</span><span class="en" lang="en">Technical explanations</span></p><h1>2. <span class="is" lang="is">Þróunarumhverfi</span><span class="en" lang="en">Development environment</span></h1>
-<p class="intro"><span class="is" lang="is">Verkfærin á tölvunni þinni sem breyta frumkóða í vef.</span><span class="en" lang="en">The tools on your computer that turn source code into a website.</span></p>
+<p class="group"><span class="is" lang="is">Tæknilegar útskýringar</span><span class="en" lang="en">Technical explanations</span></p><h1>2. <span class="is" lang="is">Frá verkefnamöppu að vefsíðu</span><span class="en" lang="en">Development environment</span></h1>
+<p class="intro"><span class="is" lang="is">Hvernig skrárnar sem þú breytir verða að síðunni sem gesturinn sér.</span><span class="en" lang="en">The tools on your computer that turn source code into a website.</span></p>
+<div class="chapter-start is" lang="is"><h2>Um hvað fjallar kaflinn?</h2>
+<p>Þú hefur breytt lit í skrá en sérð enn gamla litinn í vafranum. Hugsanlega lest þú eina skrá en vafrinn aðra. Við fylgjum breytingunni frá vinnuskjalinu að skránni sem gesturinn fær. Þú getur lesið öll dæmin án þess að keyra skipanir.</p>
+<h3><span>Hvaða grunnþekkingu þarftu að hafa?</span></h3>
+<p>Þú þekkir skrá, möppu og slóð úr kafla 0 og hlutverk CSS úr kafla 1.</p>
+<h3><span>Hvað munt þú læra í þessum kafla?</span></h3>
+<ul><li>Þú lærir að finna rétta möppu.</li><li>Þú lærir að greina á milli uppsetningar og vinnslu.</li><li>Þú lærir að finna skrána sem þarf að breyta.</li></ul>
+<h3><span>Hugtök sem þú munt kynnast</span></h3>
+<div class="table small"><table><thead><tr><th scope="col">Hugtak</th><th scope="col">Merking</th></tr></thead><tbody><tr><th scope="row">Þróunarumhverfi</th><td>verkfærin og skrárnar sem þú notar til að smíða vef</td></tr><tr><th scope="row">Pakki</th><td>safn skráa sem hægt er að setja upp saman</td></tr><tr><th scope="row">Frumskrá</th><td>skráin sem þú breytir</td></tr><tr><th scope="row">Build</th><td>vinnsla sem býr til skrár fyrir vafrann</td></tr></tbody></table></div>
+<h2>Hvað gerist í hvaða röð?</h2>
+<p>Höfundur opnar verkefnamöppuna, sækir pakkana sem verkefnið þarf og vinnur úr frumskránum. Vefþjónn afhendir síðan tilbúnar skrár til vafrans. Gesturinn þarf aðeins vafra.</p>
+<p>Í dæmunum kemur GitHub fyrir. Þar er geymt safn af skrám verkefnisins með breytingasögu. Slíkt safn kallast <i lang="en">repository</i>. GitHub getur líka framkvæmt fyrir fram ákveðnar skipanir, til dæmis þegar ný útgáfa er birt. Þú þarft ekki að framkvæma þær samhliða lestrinum.</p></div>
 <section id="project-structure">
-<h2>Project directory structure</h2>
-<p class="translation"><strong><span class="is" lang="is">Á íslensku</span><span class="en" lang="en">In Icelandic</span>:</strong> <span lang="is">Möppuskipulag</span></p>
-<div class="shown"><h3><span class="is" lang="is">Hvað er verið að útskýra?</span><span class="en" lang="en">What is being explained?</span></h3><p><span class="is" lang="is">Hvernig möppum verkefnisins er raðað og hvernig síða finnur mynd í annarri möppu.</span><span class="en" lang="en">How the project's folders are arranged, and how a page finds a picture in another folder.</span></p><pre class="tree" role="group" tabindex="0" aria-label="emir-project"><span class="is" lang="is">young-emir-exhibition/
+<h2><span class="is" lang="is">Hvernig eru skrárnar skipulagðar?</span><span class="en" lang="en">Project directory structure</span></h2>
+<div class="is lesson" lang="is"><h3><span class="step">1</span> <span>Hvað merkir hugtakið?</span></h3>
+<p>Möppuskipulag er hvernig skrám verkefnis er skipt niður í möppur.</p>
+<h3><span class="step">2</span> <span>Dæmi úr daglegu lífi</span></h3>
+<p>Tvær deildir sækja myndir í sama skjalasafn.</p>
+<h3><span class="step">3</span> <span>Hver er tilgangurinn?</span></h3>
+<p>Það sýnir hvar hlutir eiga heima. Hér heldur það líka útgáfunum aðskildum, svo hægt sé að eyða annarri án þess að hin bili.</p>
+<h3><span class="step">4</span> <span>Hvernig virkar þetta í framkvæmd?</span></h3>
+<pre class="tree" role="group" tabindex="0" aria-label="emir-project">young-emir-exhibition/
 ├── index.html            Forsíða verkefnisins
 ├── assets/               Myndir, tákn og letur
 ├── emir-tailwind/        Tailwind-útgáfan
 ├── emir-bootstrap/       Bootstrap-útgáfan
 ├── learning-guide/       Þessi námsvefur
-└── tools/                Próf</span><span class="en" lang="en">young-emir-exhibition/
+└── tools/                Próf</pre>
+<p>Leitaðu fyrst að <code>src</code>. Finndu upphafsmöppuna áður en þú lest slóðina.</p>
+<h3><span class="step">5</span> <span>Dæmi um kóða</span></h3>
+<p class="hint"><mark>Merkt</mark> í kóðanum: það sem taflan í næsta lið útskýrir.</p>
+<div class="code">
+<div class="code-bar"><span class="tag tailwind">Tailwind</span><span class="file">emir-tailwind/index.html</span><button type="button" data-copy>Afrita</button></div>
+<pre role="group" tabindex="0" aria-label="emir-tailwind/index.html"><code><span class="hljs-tag">&lt;<span class="hljs-name">img</span> <span class="hljs-attr">class</span>=<span class="hljs-string">&quot;-ml-[15%] w-[135%] max-w-none -rotate-5 shadow-floating transition-transform duration-500 hover:rotate-0 motion-reduce:transition-none lg:ml-0 lg:w-[165%]&quot;</span> <span class="hljs-attr"><mark>src</mark></span>=<span class="hljs-string">&quot;../assets/images/young-emir-studying-1600.jpg&quot;</span> <span class="hljs-attr">srcset</span>=<span class="hljs-string">&quot;../assets/images/young-emir-studying-1000.jpg 1000w, ../assets/images/young-emir-studying-1600.jpg 1600w&quot;</span> <span class="hljs-attr">sizes</span>=<span class="hljs-string">&quot;(min-width: 1024px) 75vw, 130vw&quot;</span> <span class="hljs-attr">alt</span>=<span class="hljs-string">&quot;Ungur maður í ljósgrænni skikkju og með ljósan túrban liggur á teppi og les í stórri bók fyrir framan vegg með bláum flísum.&quot;</span> <span class="hljs-attr">width</span>=<span class="hljs-string">&quot;1600&quot;</span> <span class="hljs-attr">height</span>=<span class="hljs-string">&quot;797&quot;</span> <span class="hljs-attr">fetchpriority</span>=<span class="hljs-string">&quot;high&quot;</span>&gt;</span></code></pre>
+</div>
+<div class="code">
+<div class="code-bar"><span class="tag bootstrap">Bootstrap</span><span class="file">emir-bootstrap/index.html</span><button type="button" data-copy>Afrita</button></div>
+<pre role="group" tabindex="0" aria-label="emir-bootstrap/index.html"><code><span class="hljs-tag">&lt;<span class="hljs-name">img</span> <span class="hljs-attr">class</span>=<span class="hljs-string">&quot;poster-image shadow&quot;</span> <span class="hljs-attr"><mark>src</mark></span>=<span class="hljs-string">&quot;../assets/images/young-emir-studying-1600.jpg&quot;</span> <span class="hljs-attr">srcset</span>=<span class="hljs-string">&quot;../assets/images/young-emir-studying-1000.jpg 1000w, ../assets/images/young-emir-studying-1600.jpg 1600w&quot;</span> <span class="hljs-attr">sizes</span>=<span class="hljs-string">&quot;(min-width: 1024px) 75vw, 130vw&quot;</span> <span class="hljs-attr">alt</span>=<span class="hljs-string">&quot;Ungur maður í ljósgrænni skikkju og með ljósan túrban liggur á teppi og les í stórri bók fyrir framan vegg með bláum flísum.&quot;</span> <span class="hljs-attr">width</span>=<span class="hljs-string">&quot;1600&quot;</span> <span class="hljs-attr">height</span>=<span class="hljs-string">&quot;797&quot;</span> <span class="hljs-attr">fetchpriority</span>=<span class="hljs-string">&quot;high&quot;</span>&gt;</span></code></pre>
+</div>
+<h3><span class="step">6</span> <span>Skýringar á einstökum hlutum kóðans</span></h3>
+<div class="table small" role="region" tabindex="0" aria-label="Hvernig eru skrárnar skipulagðar?: Skýringar á einstökum hlutum kóðans"><table><thead><tr><th scope="col">Hluti</th><th scope="col">Merking</th><th scope="col">Áhrif í dæminu</th></tr></thead><tbody><tr><th scope="row"><code>src</code></th><td>slóð myndar</td><td>segir hvar á að leita</td></tr><tr><th scope="row"><code>../</code></th><td>eitt þrep upp</td><td>fer út úr möppu útgáfunnar</td></tr></tbody></table></div>
+<p>Báðar síður nota sömu mynd af málverkinu úr <code>../assets/images/</code>. Svona slóð virkar líka á GitHub Pages, þar sem vefurinn er inni í möppu með nafni verkefnisins.</p>
+<h3><span class="step">7</span> <span>Hvaða áhrif hefur breytingin?</span></h3>
+<p>Ef þú sleppir ../ leitar vafrinn í undirmöppu sem er ekki til á þeim stað.</p>
+<div class="live" data-live="path" hidden>
+<p>Veldu möppu og fylgdu leiðinni að sameiginlegu myndinni, eitt skref í einu.</p>
+<fieldset class="choices"><legend>Upphafsmappa</legend><label><input type="radio" name="path-folder" value="emir-tailwind" checked> emir-tailwind</label><label><input type="radio" name="path-folder" value="emir-bootstrap"> emir-bootstrap</label></fieldset>
+<ul class="folders"><li data-place="1"><span>young-emir-exhibition</span><ul>
+<li data-place="0" data-folder-place="emir-tailwind"><span>emir-tailwind</span></li>
+<li data-place="0" data-folder-place="emir-bootstrap"><span>emir-bootstrap</span></li>
+<li data-place="2"><span>assets</span><ul><li data-place="3"><span>images</span><ul><li data-place="4"><span>young-emir-studying-1600.jpg</span></li></ul></li></ul></li></ul></li></ul>
+<ol class="path">
+<li>Þú byrjar í möppunni <code data-folder>emir-tailwind</code>.</li>
+<li><code>../</code> fer upp um eina möppu, í aðalmöppuna.</li>
+<li><code>assets/</code> fer inn í möppuna <code>assets</code>.</li>
+<li><code>images/</code> fer inn í möppuna <code>images</code>.</li>
+<li><code>young-emir-studying-1600.jpg</code> er myndin. Leiðin er sú sama úr báðum möppum.</li>
+</ol>
+<p class="step-controls"><button type="button" data-next>Næsta skref</button> <span role="status" data-status></span></p>
+</div>
+<h3><span class="step">8</span> <span>Algeng mistök og hvernig má forðast þau</span></h3>
+<p>Að byrja slóð á <code>/</code>. Þá hefst leitin við rót lénsins og getur farið fram hjá undirmöppu verkefnisins.</p>
+<p>Notaðu afstæðar slóðir og skráarnöfn með litlum stöfum og án bila.</p>
+<h3><span class="step">9</span> <span>Helstu atriði</span></h3>
+<p>Finndu upphafsmöppuna áður en þú lest slóðina.</p>
+<h3><span class="step">10</span> <span>Ítarefni</span></h3>
+<ul class="docs"><li><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Environment_setup/Dealing_with_files">MDN: Dealing with files</a></li></ul></div>
+<div class="en" lang="en"><p class="translation"><strong>In Icelandic:</strong> <span lang="is">Möppuskipulag</span></p>
+<div class="shown"><h3>What is being explained?</h3><p>How the project's folders are arranged, and how a page finds a picture in another folder.</p><pre class="tree" role="group" tabindex="0" aria-label="emir-project">young-emir-exhibition/
 ├── index.html            Project overview
 ├── assets/               Images, icons and fonts
 ├── emir-tailwind/        The Tailwind version
 ├── emir-bootstrap/       The Bootstrap version
 ├── learning-guide/       This guide
-└── tools/                Tests</span></pre></div>
-<h3><span class="is" lang="is">Skilgreining</span><span class="en" lang="en">Definition</span></h3>
-<p class="lead"><span class="is" lang="is">Möppuskipulag er hvernig skrám verkefnis er skipt niður í möppur.</span><span class="en" lang="en">The directory structure is how the files of a project are divided into folders.</span></p>
-<dl><dt><span class="is" lang="is">Tilgangur</span><span class="en" lang="en">Purpose</span></dt><dd><span class="is" lang="is">Það sýnir hvar hlutir eiga heima. Hér heldur það líka útgáfunum aðskildum, svo hægt sé að eyða annarri án þess að hin bili.</span><span class="en" lang="en">It shows where things belong. Here it also keeps the two versions apart, so either one can be deleted without breaking the other.</span></dd><dt><span class="is" lang="is">Hvernig það virkar</span><span class="en" lang="en">How it works</span></dt><dd><span class="is" lang="is"><code>emir-tailwind</code> og <code>emir-bootstrap</code> eiga hvor sitt HTML, CSS, JavaScript og pakka. Aðeins myndir, tákn og letur í <code>assets</code> eru sameiginleg.</span><span class="en" lang="en"><code>emir-tailwind</code> and <code>emir-bootstrap</code> each have their own HTML, CSS, JavaScript and packages. Only images, icons and fonts in <code>assets</code> are shared.</span></dd><dt><span class="is" lang="is">Hvar í verkefninu</span><span class="en" lang="en">Where in this project</span></dt><dd><span class="is" lang="is">Slóð í sameiginlega mynd byrjar á <code>../</code> sem þýðir „einni möppu ofar“.</span><span class="en" lang="en">The path to a shared image starts with <code>../</code>, which means &quot;one folder up&quot;.</span></dd></dl>
-<h3><span class="is" lang="is">Dæmi úr verkefninu</span><span class="en" lang="en">Practical example</span></h3>
-<p class="hint"><mark><span class="is" lang="is">Merkt</span><span class="en" lang="en">Marked</span></mark> <span class="is" lang="is">í kóðanum: það sem útskýringin fjallar um.</span><span class="en" lang="en">in the code: the part this explanation is about.</span></p>
+└── tools/                Tests</pre></div>
+<h3>Definition</h3>
+<p class="lead">The directory structure is how the files of a project are divided into folders.</p>
+<dl><dt>Purpose</dt><dd>It shows where things belong. Here it also keeps the two versions apart, so either one can be deleted without breaking the other.</dd><dt>How it works</dt><dd><code>emir-tailwind</code> and <code>emir-bootstrap</code> each have their own HTML, CSS, JavaScript and packages. Only images, icons and fonts in <code>assets</code> are shared.</dd><dt>Where in this project</dt><dd>The path to a shared image starts with <code>../</code>, which means &quot;one folder up&quot;.</dd></dl>
+<h3>Practical example</h3>
+<p class="hint"><mark>Marked</mark> in the code: the part this explanation is about.</p>
 <div class="code">
-<div class="code-bar"><span class="tag tailwind">Tailwind</span><span class="file">emir-tailwind/index.html</span><button type="button" data-copy><span class="is" lang="is">Afrita</span><span class="en" lang="en">Copy</span></button></div>
+<div class="code-bar"><span class="tag tailwind">Tailwind</span><span class="file">emir-tailwind/index.html</span><button type="button" data-copy>Copy</button></div>
 <pre role="group" tabindex="0" aria-label="emir-tailwind/index.html"><code><span class="hljs-tag">&lt;<span class="hljs-name">img</span> <span class="hljs-attr">class</span>=<span class="hljs-string">&quot;-ml-[15%] w-[135%] max-w-none -rotate-5 shadow-floating transition-transform duration-500 hover:rotate-0 motion-reduce:transition-none lg:ml-0 lg:w-[165%]&quot;</span> <span class="hljs-attr">src</span>=<span class="hljs-string">&quot;<mark>../assets/images/young-emir-studying-1600.jpg</mark>&quot;</span> <span class="hljs-attr">srcset</span>=<span class="hljs-string">&quot;../assets/images/young-emir-studying-1000.jpg 1000w, <mark>../assets/images/young-emir-studying-1600.jpg</mark> 1600w&quot;</span> <span class="hljs-attr">sizes</span>=<span class="hljs-string">&quot;(min-width: 1024px) 75vw, 130vw&quot;</span> <span class="hljs-attr">alt</span>=<span class="hljs-string">&quot;Ungur maður í ljósgrænni skikkju og með ljósan túrban liggur á teppi og les í stórri bók fyrir framan vegg með bláum flísum.&quot;</span> <span class="hljs-attr">width</span>=<span class="hljs-string">&quot;1600&quot;</span> <span class="hljs-attr">height</span>=<span class="hljs-string">&quot;797&quot;</span> <span class="hljs-attr">fetchpriority</span>=<span class="hljs-string">&quot;high&quot;</span>&gt;</span></code></pre>
 </div>
 <div class="code">
-<div class="code-bar"><span class="tag bootstrap">Bootstrap</span><span class="file">emir-bootstrap/index.html</span><button type="button" data-copy><span class="is" lang="is">Afrita</span><span class="en" lang="en">Copy</span></button></div>
+<div class="code-bar"><span class="tag bootstrap">Bootstrap</span><span class="file">emir-bootstrap/index.html</span><button type="button" data-copy>Copy</button></div>
 <pre role="group" tabindex="0" aria-label="emir-bootstrap/index.html"><code><span class="hljs-tag">&lt;<span class="hljs-name">img</span> <span class="hljs-attr">class</span>=<span class="hljs-string">&quot;poster-image shadow&quot;</span> <span class="hljs-attr">src</span>=<span class="hljs-string">&quot;<mark>../assets/images/young-emir-studying-1600.jpg</mark>&quot;</span> <span class="hljs-attr">srcset</span>=<span class="hljs-string">&quot;../assets/images/young-emir-studying-1000.jpg 1000w, <mark>../assets/images/young-emir-studying-1600.jpg</mark> 1600w&quot;</span> <span class="hljs-attr">sizes</span>=<span class="hljs-string">&quot;(min-width: 1024px) 75vw, 130vw&quot;</span> <span class="hljs-attr">alt</span>=<span class="hljs-string">&quot;Ungur maður í ljósgrænni skikkju og með ljósan túrban liggur á teppi og les í stórri bók fyrir framan vegg með bláum flísum.&quot;</span> <span class="hljs-attr">width</span>=<span class="hljs-string">&quot;1600&quot;</span> <span class="hljs-attr">height</span>=<span class="hljs-string">&quot;797&quot;</span> <span class="hljs-attr">fetchpriority</span>=<span class="hljs-string">&quot;high&quot;</span>&gt;</span></code></pre>
 </div>
-<h3><span class="is" lang="is">Kóðinn útskýrður</span><span class="en" lang="en">The code explained</span></h3>
-<p><span class="is" lang="is">Báðar síður nota sömu mynd af málverkinu úr <code>../assets/images/</code>. Svona slóð virkar líka á GitHub Pages, þar sem vefurinn er inni í möppu með nafni repository-sins.</span><span class="en" lang="en">Both pages use the same picture of the painting from <code>../assets/images/</code>. A path like this also works on GitHub Pages, where the site lives inside a folder named after the repository.</span></p>
-<details><summary><span class="is" lang="is">Algeng mistök, góðar venjur og tengd hugtök</span><span class="en" lang="en">Mistakes, best practices and related concepts</span></summary><div class="fold"><h4><span class="is" lang="is">Algeng mistök</span><span class="en" lang="en">Common mistake</span></h4><p><span class="is" lang="is">Að byrja slóð á <code>/</code>. Hún vísar þá á rót lénsins og virkar ekki á GitHub Pages.</span><span class="en" lang="en">Starting a path with <code>/</code>. That points to the top of the domain and breaks on GitHub Pages.</span></p><h4><span class="is" lang="is">Góð venja</span><span class="en" lang="en">Best practice</span></h4><p><span class="is" lang="is">Notaðu afstæðar slóðir og skráarnöfn með litlum stöfum og án bila.</span><span class="en" lang="en">Use relative paths and lower-case file names without spaces.</span></p><h4><span class="is" lang="is">Tengd hugtök</span><span class="en" lang="en">Related concepts</span></h4><ul><li><a href="chapter-2.html#source-generated">Source files and generated files</a></li><li><a href="chapter-2.html#package-json">package.json</a></li></ul></div></details>
-<p class="docs"><strong><span class="is" lang="is">Opinber skjöl</span><span class="en" lang="en">Official documentation</span>:</strong></p><ul class="docs"><li><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Environment_setup/Dealing_with_files">MDN: Dealing with files</a></li></ul>
+<h3>The code explained</h3>
+<p>Both pages use the same picture of the painting from <code>../assets/images/</code>. A path like this also works on GitHub Pages, where the site lives inside a folder named after the repository.</p>
+<details><summary>Mistakes, best practices and related concepts</summary><div class="fold"><h4>Common mistake</h4><p>Starting a path with <code>/</code>. That points to the top of the domain and breaks on GitHub Pages.</p><h4>Best practice</h4><p>Use relative paths and lower-case file names without spaces.</p><h4>Related concepts</h4><ul><li><a href="chapter-2.html#source-generated">Source files and generated files</a></li><li><a href="chapter-2.html#package-json">package.json</a></li></ul></div></details>
+<p class="docs"><strong>Official documentation:</strong></p><ul class="docs"><li><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Environment_setup/Dealing_with_files">MDN: Dealing with files</a></li></ul></div>
 </section>
 <section id="nodejs">
-<h2>Node.js</h2>
-
-<div class="shown"><h3><span class="is" lang="is">Hvað er verið að útskýra?</span><span class="en" lang="en">What is being explained?</span></h3><p><span class="is" lang="is">Forritið á tölvunni þinni sem keyrir tólin. Gestir vefsins verða aldrei varir við það.</span><span class="en" lang="en">The program on your computer that runs the tools. Visitors never meet it.</span></p><ol class="flow"><li><span class="is" lang="is">Þú skrifar skipun</span><span class="en" lang="en">You type a command</span></li><li><span class="is" lang="is">Node.js keyrir tólið</span><span class="en" lang="en">Node.js runs the tool</span></li><li><span class="is" lang="is">Tólið skrifar skrá</span><span class="en" lang="en">The tool writes a file</span></li></ol></div>
-<h3><span class="is" lang="is">Skilgreining</span><span class="en" lang="en">Definition</span></h3>
-<p class="lead"><span class="is" lang="is">Node.js er forrit sem keyrir JavaScript utan vafrans.</span><span class="en" lang="en">Node.js is a program that runs JavaScript outside the browser.</span></p>
-<dl><dt><span class="is" lang="is">Tilgangur</span><span class="en" lang="en">Purpose</span></dt><dd><span class="is" lang="is">Tól eins og Tailwind og Sass keyra á tölvunni þinni á meðan þú þróar vefinn. Þau þurfa Node.js. Gestir á tilbúna vefnum þurfa það ekki.</span><span class="en" lang="en">Tools such as Tailwind and Sass run on your computer while you develop. They need Node.js. Visitors to the finished website do not.</span></dd><dt><span class="is" lang="is">Hvernig það virkar</span><span class="en" lang="en">How it works</span></dt><dd><span class="is" lang="is">Þú skrifar skipun í terminal, Node.js keyrir tólið og tólið skrifar skrá.</span><span class="en" lang="en">You type a command in the terminal, Node.js runs the tool, and the tool writes a file.</span></dd><dt><span class="is" lang="is">Hvar í verkefninu</span><span class="en" lang="en">Where in this project</span></dt><dd><span class="is" lang="is">Verkefnið notar Node.js útgáfu 26. GitHub notar sömu útgáfu þegar vefurinn er byggður þar.</span><span class="en" lang="en">This project uses Node.js version 26. GitHub uses the same version when it builds the site.</span></dd></dl>
-<h3><span class="is" lang="is">Dæmi úr verkefninu</span><span class="en" lang="en">Practical example</span></h3>
-<p class="hint"><mark><span class="is" lang="is">Merkt</span><span class="en" lang="en">Marked</span></mark> <span class="is" lang="is">í kóðanum: það sem útskýringin fjallar um.</span><span class="en" lang="en">in the code: the part this explanation is about.</span></p>
+<h2><span class="is" lang="is">Node.js og JavaScript utan vafrans</span><span class="en" lang="en">Node.js</span></h2>
+<div class="is lesson" lang="is"><h3><span class="step">1</span> <span>Hvað merkir hugtakið?</span></h3>
+<p>Node.js er forrit sem keyrir JavaScript utan vafrans.</p>
+<h3><span class="step">2</span> <span>Dæmi úr daglegu lífi</span></h3>
+<p>Hljóðskrá þarf spilara. JavaScript þarf líka umhverfi sem skilur fyrirmælin.</p>
+<h3><span class="step">3</span> <span>Hver er tilgangurinn?</span></h3>
+<p>Í þessu verkefni notar höfundur Node.js við vinnslu á eigin tölvu. Gestir geta skoðað vefinn í vafra án þess að setja upp sömu verkfæri.</p>
+<h3><span class="step">4</span> <span>Hvernig virkar þetta í framkvæmd?</span></h3>
+<ol class="steps"><li>Þú skrifar skipun</li><li>Node.js keyrir tólið</li><li>Tólið skrifar skrá</li></ol>
+<p>Leitaðu fyrst að <code>node</code>. Node.js gerir tölvunni kleift að keyra verkfæri áður en síðan opnast.</p>
+<h3><span class="step">5</span> <span>Dæmi um kóða</span></h3>
+<p class="hint"><mark>Merkt</mark> í kóðanum: það sem taflan í næsta lið útskýrir.</p>
 <div class="code">
-<div class="code-bar"><span class="file">Terminal</span><button type="button" data-copy><span class="is" lang="is">Afrita</span><span class="en" lang="en">Copy</span></button></div>
+<div class="code-bar"><span class="file">Terminal</span><button type="button" data-copy>Afrita</button></div>
+<pre role="group" tabindex="0" aria-label="Terminal"><code><mark>node</mark> <span class="hljs-attr"><mark>--version</mark></span></code></pre>
+</div>
+<div class="code">
+<div class="code-bar"><span class="file">.github/workflows/deploy.yml</span><button type="button" data-copy>Afrita</button></div>
+<pre role="group" tabindex="0" aria-label=".github/workflows/deploy.yml"><code><span class="hljs-bullet">-</span> <span class="hljs-attr">uses:</span> <span class="hljs-string">actions/setup-node@v7</span>
+  <span class="hljs-attr">with:</span>
+    <span class="hljs-attr">node-version:</span> <span class="hljs-number">26</span></code></pre>
+</div>
+<h3><span class="step">6</span> <span>Skýringar á einstökum hlutum kóðans</span></h3>
+<div class="table small" role="region" tabindex="0" aria-label="Node.js og JavaScript utan vafrans: Skýringar á einstökum hlutum kóðans"><table><thead><tr><th scope="col">Hluti</th><th scope="col">Merking</th><th scope="col">Áhrif í dæminu</th></tr></thead><tbody><tr><th scope="row"><code>node</code></th><td>forritið</td><td>keyrir JavaScript</td></tr><tr><th scope="row"><code>--version</code></th><td>beiðni um útgáfunúmer</td><td>sýnir hvaða útgáfa er uppsett</td></tr></tbody></table></div>
+<p><button type="button" class="term" popovertarget="term-command">Skipunin</button> sýnir hvaða útgáfa er uppsett. Seinna dæmið segir GitHub að setja upp Node.js 26 áður en það byggir vefinn.</p>
+<h3><span class="step">7</span> <span>Hvaða áhrif hefur breytingin?</span></h3>
+<p>Skipunin sýnir útgáfu á þinni tölvu. Breyting á stillingu GitHub breytir henni ekki.</p>
+<h3><span class="step">8</span> <span>Algeng mistök og hvernig má forðast þau</span></h3>
+<p>Að halda að vefurinn sjálfur keyri á Node.js. Tilbúni vefurinn er bara HTML-, CSS- og JavaScript-skrár.</p>
+<p>Notaðu LTS-útgáfu. LTS þýðir að hún fær lagfæringar í langan tíma.</p>
+<h3><span class="step">9</span> <span>Helstu atriði</span></h3>
+<p>Node.js gerir tölvunni kleift að keyra verkfæri áður en síðan opnast.</p>
+<h3><span class="step">10</span> <span>Ítarefni</span></h3>
+<ul class="docs"><li><a href="https://nodejs.org/en/learn/getting-started/introduction-to-nodejs">Node.js: Introduction</a></li></ul></div>
+<div class="en" lang="en">
+<div class="shown"><h3>What is being explained?</h3><p>The program on your computer that runs the tools. Visitors never meet it.</p><ol class="flow"><li>You type a command</li><li>Node.js runs the tool</li><li>The tool writes a file</li></ol></div>
+<h3>Definition</h3>
+<p class="lead">Node.js is a program that runs JavaScript outside the browser.</p>
+<dl><dt>Purpose</dt><dd>Tools such as Tailwind and Sass run on your computer while you develop. They need Node.js. Visitors to the finished website do not.</dd><dt>How it works</dt><dd>You type a command in the terminal, Node.js runs the tool, and the tool writes a file.</dd><dt>Where in this project</dt><dd>This project uses Node.js version 26. GitHub uses the same version when it builds the site.</dd></dl>
+<h3>Practical example</h3>
+<p class="hint"><mark>Marked</mark> in the code: the part this explanation is about.</p>
+<div class="code">
+<div class="code-bar"><span class="file">Terminal</span><button type="button" data-copy>Copy</button></div>
 <pre role="group" tabindex="0" aria-label="Terminal"><code>node <span class="hljs-attr">--version</span></code></pre>
 </div>
 <div class="code">
-<div class="code-bar"><span class="file">.github/workflows/deploy.yml</span><button type="button" data-copy><span class="is" lang="is">Afrita</span><span class="en" lang="en">Copy</span></button></div>
+<div class="code-bar"><span class="file">.github/workflows/deploy.yml</span><button type="button" data-copy>Copy</button></div>
 <pre role="group" tabindex="0" aria-label=".github/workflows/deploy.yml"><code><span class="hljs-bullet">-</span> <span class="hljs-attr">uses:</span> <span class="hljs-string">actions/setup-node@v7</span>
   <span class="hljs-attr">with:</span>
     <span class="hljs-attr"><mark>node-version</mark>:</span> <span class="hljs-number">26</span></code></pre>
 </div>
-<h3><span class="is" lang="is">Kóðinn útskýrður</span><span class="en" lang="en">The code explained</span></h3>
-<p><span class="is" lang="is">Skipunin sýnir hvaða útgáfa er uppsett. Seinna dæmið segir GitHub að setja upp Node.js 26 áður en það byggir vefinn.</span><span class="en" lang="en">The command prints the installed version. The second example tells GitHub to install Node.js 26 before it builds.</span></p>
-<details><summary><span class="is" lang="is">Algeng mistök, góðar venjur og tengd hugtök</span><span class="en" lang="en">Mistakes, best practices and related concepts</span></summary><div class="fold"><h4><span class="is" lang="is">Algeng mistök</span><span class="en" lang="en">Common mistake</span></h4><p><span class="is" lang="is">Að halda að vefurinn sjálfur keyri á Node.js. Tilbúni vefurinn er bara HTML-, CSS- og JavaScript-skrár.</span><span class="en" lang="en">Believing the website itself runs on Node.js. The finished site is only HTML, CSS and JavaScript files.</span></p><h4><span class="is" lang="is">Góð venja</span><span class="en" lang="en">Best practice</span></h4><p><span class="is" lang="is">Notaðu LTS-útgáfu. LTS þýðir að hún fær lagfæringar í langan tíma.</span><span class="en" lang="en">Use an LTS version. LTS means it gets fixes for a long time.</span></p><h4><span class="is" lang="is">Tengd hugtök</span><span class="en" lang="en">Related concepts</span></h4><ul><li><a href="chapter-2.html#npm">npm</a></li><li><a href="chapter-2.html#build-process">Build process</a></li></ul></div></details>
-<p class="docs"><strong><span class="is" lang="is">Opinber skjöl</span><span class="en" lang="en">Official documentation</span>:</strong></p><ul class="docs"><li><a href="https://nodejs.org/en/learn/getting-started/introduction-to-nodejs">Node.js: Introduction</a></li></ul>
+<h3>The code explained</h3>
+<p>The command prints the installed version. The second example tells GitHub to install Node.js 26 before it builds.</p>
+<details><summary>Mistakes, best practices and related concepts</summary><div class="fold"><h4>Common mistake</h4><p>Believing the website itself runs on Node.js. The finished site is only HTML, CSS and JavaScript files.</p><h4>Best practice</h4><p>Use an LTS version. LTS means it gets fixes for a long time.</p><h4>Related concepts</h4><ul><li><a href="chapter-2.html#npm">npm</a></li><li><a href="chapter-2.html#build-process">Build process</a></li></ul></div></details>
+<p class="docs"><strong>Official documentation:</strong></p><ul class="docs"><li><a href="https://nodejs.org/en/learn/getting-started/introduction-to-nodejs">Node.js: Introduction</a></li></ul></div>
 </section>
 <section id="npm">
-<h2>npm</h2>
-
-<div class="shown"><h3><span class="is" lang="is">Hvað er verið að útskýra?</span><span class="en" lang="en">What is being explained?</span></h3><p><span class="is" lang="is">Hvernig kóði frá öðrum kemst inn í verkefnið þitt og hvar hann er geymdur.</span><span class="en" lang="en">How code made by others gets into your project, and where it is stored.</span></p><ol class="flow"><li><span class="is" lang="is"><code>package.json</code>: listinn yfir það sem þarf</span><span class="en" lang="en"><code>package.json</code>: the list of what is needed</span></li><li><span class="is" lang="is">npm sækir það</span><span class="en" lang="en">npm downloads it</span></li><li><span class="is" lang="is"><code>node_modules</code>: pakkarnir</span><span class="en" lang="en"><code>node_modules</code>: the packages</span></li></ol></div>
-<h3><span class="is" lang="is">Skilgreining</span><span class="en" lang="en">Definition</span></h3>
-<p class="lead"><span class="is" lang="is">npm er pakkastjóri sem fylgir Node.js. Hann sækir kóða sem aðrir hafa gefið út.</span><span class="en" lang="en">npm is the package manager that comes with Node.js. It downloads code that others have published.</span></p>
-<dl><dt><span class="is" lang="is">Tilgangur</span><span class="en" lang="en">Purpose</span></dt><dd><span class="is" lang="is">Ein skipun sækir rétta útgáfu af öllu sem verkefnið þarf.</span><span class="en" lang="en">One command fetches the right version of everything the project needs.</span></dd><dt><span class="is" lang="is">Hvernig það virkar</span><span class="en" lang="en">How it works</span></dt><dd><span class="is" lang="is">npm les <code>package.json</code>, sækir pakkana í <code>node_modules</code> og skráir nákvæmar útgáfur í <code>package-lock.json</code>.</span><span class="en" lang="en">npm reads <code>package.json</code>, downloads the packages into <code>node_modules</code> and writes the exact versions in <code>package-lock.json</code>.</span></dd><dt><span class="is" lang="is">Hvar í verkefninu</span><span class="en" lang="en">Where in this project</span></dt><dd><span class="is" lang="is">Hvor útgáfa af sýningarvefnum á sitt <code>node_modules</code>. Mappan er stór og alltaf hægt að búa hana til aftur, svo Git hunsar hana.</span><span class="en" lang="en">Each version of the exhibition site has its own <code>node_modules</code>. The folder is large and can always be recreated, so Git ignores it.</span></dd></dl>
-<h3><span class="is" lang="is">Dæmi úr verkefninu</span><span class="en" lang="en">Practical example</span></h3>
-<p class="hint"><mark><span class="is" lang="is">Merkt</span><span class="en" lang="en">Marked</span></mark> <span class="is" lang="is">í kóðanum: það sem útskýringin fjallar um.</span><span class="en" lang="en">in the code: the part this explanation is about.</span></p>
+<h2><span class="is" lang="is">Hvað gerir npm?</span><span class="en" lang="en">npm</span></h2>
+<div class="is lesson" lang="is"><h3><span class="step">1</span> <span>Hvað merkir hugtakið?</span></h3>
+<p>npm er pakkastjóri sem fylgir Node.js. Hann sækir kóða sem aðrir hafa gefið út.</p>
+<h3><span class="step">2</span> <span>Dæmi úr daglegu lífi</span></h3>
+<p>Innkaupalisti tilgreinir vörurnar og sá sem verslar sækir þær.</p>
+<h3><span class="step">3</span> <span>Hver er tilgangurinn?</span></h3>
+<p>Ein skipun sækir rétta útgáfu af öllu sem verkefnið þarf.</p>
+<h3><span class="step">4</span> <span>Hvernig virkar þetta í framkvæmd?</span></h3>
+<ol class="steps"><li><code>package.json</code>: listinn yfir það sem þarf</li><li>npm sækir það</li><li><code>node_modules</code>: pakkarnir</li></ol>
+<p>Leitaðu fyrst að <code>cd</code>. npm sækir pakkana sem rétta verkefnamappan tilgreinir.</p>
+<h3><span class="step">5</span> <span>Dæmi um kóða</span></h3>
+<p class="hint"><mark>Merkt</mark> í kóðanum: það sem taflan í næsta lið útskýrir.</p>
 <div class="code">
-<div class="code-bar"><span class="file">Terminal</span><button type="button" data-copy><span class="is" lang="is">Afrita</span><span class="en" lang="en">Copy</span></button></div>
+<div class="code-bar"><span class="file">Terminal</span><button type="button" data-copy>Afrita</button></div>
+<pre role="group" tabindex="0" aria-label="Terminal"><code><span class="hljs-built_in"><mark>cd</mark></span> emir-tailwind
+<mark>npm ci</mark></code></pre>
+</div>
+<div class="code">
+<div class="code-bar"><span class="file">.gitignore</span><button type="button" data-copy>Afrita</button></div>
+<pre role="group" tabindex="0" aria-label=".gitignore"><code><span class="hljs-comment"># Installed packages: recreated with &quot;<mark>npm ci</mark>&quot;</span>
+node_modules/</code></pre>
+</div>
+<h3><span class="step">6</span> <span>Skýringar á einstökum hlutum kóðans</span></h3>
+<div class="table small" role="region" tabindex="0" aria-label="Hvað gerir npm?: Skýringar á einstökum hlutum kóðans"><table><thead><tr><th scope="col">Hluti</th><th scope="col">Merking</th><th scope="col">Áhrif í dæminu</th></tr></thead><tbody><tr><th scope="row"><code>cd</code></th><td>skipta um möppu</td><td>velur verkefnið</td></tr><tr><th scope="row"><code>npm ci</code></th><td>uppsetning eftir læstum lista</td><td>setur upp tilteknar útgáfur</td></tr></tbody></table></div>
+<p><code>cd</code> fer inn í möppuna. <code>npm ci</code> setur upp nákvæmlega þær útgáfur sem eru í <code>package-lock.json</code>. Línan í <code>.gitignore</code> heldur <code>node_modules</code> utan við skráasafnið.</p>
+<h3><span class="step">7</span> <span>Hvaða áhrif hefur breytingin?</span></h3>
+<p>Veljirðu hina möppuna færðu pakkana hennar. Uppsetningin endurskapar node_modules og fjarlægir eldri uppsetningu þar.</p>
+<h3><span class="step">8</span> <span>Algeng mistök og hvernig má forðast þau</span></h3>
+<p>Að keyra npm í rangri möppu. Það þarf möppu sem inniheldur <code>package.json</code>.</p>
+<p>Settu <code>package-lock.json</code> í Git, en aldrei <code>node_modules</code>.</p>
+<h3><span class="step">9</span> <span>Helstu atriði</span></h3>
+<p>npm sækir pakkana sem rétta verkefnamappan tilgreinir.</p>
+<h3><span class="step">10</span> <span>Ítarefni</span></h3>
+<ul class="docs"><li><a href="https://docs.npmjs.com/about-npm">npm: About npm</a></li><li><a href="https://docs.npmjs.com/cli/commands/npm-ci">npm ci</a></li></ul></div>
+<div class="en" lang="en">
+<div class="shown"><h3>What is being explained?</h3><p>How code made by others gets into your project, and where it is stored.</p><ol class="flow"><li><code>package.json</code>: the list of what is needed</li><li>npm downloads it</li><li><code>node_modules</code>: the packages</li></ol></div>
+<h3>Definition</h3>
+<p class="lead">npm is the package manager that comes with Node.js. It downloads code that others have published.</p>
+<dl><dt>Purpose</dt><dd>One command fetches the right version of everything the project needs.</dd><dt>How it works</dt><dd>npm reads <code>package.json</code>, downloads the packages into <code>node_modules</code> and writes the exact versions in <code>package-lock.json</code>.</dd><dt>Where in this project</dt><dd>Each version of the exhibition site has its own <code>node_modules</code>. The folder is large and can always be recreated, so Git ignores it.</dd></dl>
+<h3>Practical example</h3>
+<p class="hint"><mark>Marked</mark> in the code: the part this explanation is about.</p>
+<div class="code">
+<div class="code-bar"><span class="file">Terminal</span><button type="button" data-copy>Copy</button></div>
 <pre role="group" tabindex="0" aria-label="Terminal"><code><span class="hljs-built_in">cd</span> emir-tailwind
 npm ci</code></pre>
 </div>
 <div class="code">
-<div class="code-bar"><span class="file">.gitignore</span><button type="button" data-copy><span class="is" lang="is">Afrita</span><span class="en" lang="en">Copy</span></button></div>
+<div class="code-bar"><span class="file">.gitignore</span><button type="button" data-copy>Copy</button></div>
 <pre role="group" tabindex="0" aria-label=".gitignore"><code><span class="hljs-comment"># Installed packages: recreated with &quot;npm ci&quot;</span>
 <mark>node_modules/</mark></code></pre>
 </div>
-<h3><span class="is" lang="is">Kóðinn útskýrður</span><span class="en" lang="en">The code explained</span></h3>
-<p><span class="is" lang="is"><code>cd</code> fer inn í möppuna. <code>npm ci</code> setur upp nákvæmlega þær útgáfur sem eru í <code>package-lock.json</code>. Línan í <code>.gitignore</code> heldur <code>node_modules</code> utan við repository-ið.</span><span class="en" lang="en"><code>cd</code> moves into the folder. <code>npm ci</code> installs exactly the versions in <code>package-lock.json</code>. The line in <code>.gitignore</code> keeps <code>node_modules</code> out of the repository.</span></p>
-<details><summary><span class="is" lang="is">Algeng mistök, góðar venjur og tengd hugtök</span><span class="en" lang="en">Mistakes, best practices and related concepts</span></summary><div class="fold"><h4><span class="is" lang="is">Algeng mistök</span><span class="en" lang="en">Common mistake</span></h4><p><span class="is" lang="is">Að keyra npm í rangri möppu. Það þarf möppu sem inniheldur <code>package.json</code>.</span><span class="en" lang="en">Running npm in the wrong folder. It needs a folder that has a <code>package.json</code>.</span></p><h4><span class="is" lang="is">Góð venja</span><span class="en" lang="en">Best practice</span></h4><p><span class="is" lang="is">Settu <code>package-lock.json</code> í Git, en aldrei <code>node_modules</code>.</span><span class="en" lang="en">Commit <code>package-lock.json</code>, but never <code>node_modules</code>.</span></p><h4><span class="is" lang="is">Tengd hugtök</span><span class="en" lang="en">Related concepts</span></h4><ul><li><a href="chapter-2.html#nodejs">Node.js</a></li><li><a href="chapter-2.html#package-json">package.json</a></li><li><a href="chapter-2.html#install-commands">Installation commands</a></li></ul></div></details>
-<p class="docs"><strong><span class="is" lang="is">Opinber skjöl</span><span class="en" lang="en">Official documentation</span>:</strong></p><ul class="docs"><li><a href="https://docs.npmjs.com/about-npm">npm: About npm</a></li><li><a href="https://docs.npmjs.com/cli/commands/npm-ci">npm ci</a></li></ul>
+<h3>The code explained</h3>
+<p><code>cd</code> moves into the folder. <code>npm ci</code> installs exactly the versions in <code>package-lock.json</code>. The line in <code>.gitignore</code> keeps <code>node_modules</code> out of the repository.</p>
+<details><summary>Mistakes, best practices and related concepts</summary><div class="fold"><h4>Common mistake</h4><p>Running npm in the wrong folder. It needs a folder that has a <code>package.json</code>.</p><h4>Best practice</h4><p>Commit <code>package-lock.json</code>, but never <code>node_modules</code>.</p><h4>Related concepts</h4><ul><li><a href="chapter-2.html#nodejs">Node.js</a></li><li><a href="chapter-2.html#package-json">package.json</a></li><li><a href="chapter-2.html#install-commands">Installation commands</a></li></ul></div></details>
+<p class="docs"><strong>Official documentation:</strong></p><ul class="docs"><li><a href="https://docs.npmjs.com/about-npm">npm: About npm</a></li><li><a href="https://docs.npmjs.com/cli/commands/npm-ci">npm ci</a></li></ul></div>
 </section>
 <section id="package-json">
-<h2>package.json</h2>
-
-<div class="shown"><h3><span class="is" lang="is">Hvað er verið að útskýra?</span><span class="en" lang="en">What is being explained?</span></h3><p><span class="is" lang="is">Upplýsingablað verkefnisins. Hér skoðum við hlutann með skipununum.</span><span class="en" lang="en">The project's information sheet. Here we look at the part with the commands.</span></p><ol class="flow"><li><span class="is" lang="is">Þú skrifar <code>npm run build</code></span><span class="en" lang="en">You type <code>npm run build</code></span></li><li><span class="is" lang="is">npm flettir upp <code>build</code> í <code>package.json</code></span><span class="en" lang="en">npm looks up <code>build</code> in <code>package.json</code></span></li><li><span class="is" lang="is">Langa skipunin á bak við nafnið keyrir</span><span class="en" lang="en">The long command behind the name runs</span></li></ol></div>
-<h3><span class="is" lang="is">Skilgreining</span><span class="en" lang="en">Definition</span></h3>
-<p class="lead"><span class="is" lang="is"><code>package.json</code> er skrá sem lýsir verkefninu: nafni þess, pökkum og skipunum.</span><span class="en" lang="en"><code>package.json</code> is a file that describes the project: its name, its packages and its commands.</span></p>
-<dl><dt><span class="is" lang="is">Tilgangur</span><span class="en" lang="en">Purpose</span></dt><dd><span class="is" lang="is">Allir sem fá verkefnið sjá hvað það þarf og hvernig á að keyra það.</span><span class="en" lang="en">Anyone who gets the project can see what it needs and how to run it.</span></dd><dt><span class="is" lang="is">Hvernig það virkar</span><span class="en" lang="en">How it works</span></dt><dd><span class="is" lang="is"><code>scripts</code> gefur löngum skipunum stutt nöfn. <code>npm run build</code> keyrir skipunina sem heitir <code>build</code>.</span><span class="en" lang="en">The <code>scripts</code> part gives long commands short names. <code>npm run build</code> runs the command named <code>build</code>.</span></dd><dt><span class="is" lang="is">Hvar í verkefninu</span><span class="en" lang="en">Where in this project</span></dt><dd><span class="is" lang="is">Ein slík er í hvorri útgáfu, með ólíkum skipunum.</span><span class="en" lang="en">There is one in each version, with different commands.</span></dd></dl>
-<h3><span class="is" lang="is">Dæmi úr verkefninu</span><span class="en" lang="en">Practical example</span></h3>
-<p class="hint"><mark><span class="is" lang="is">Merkt</span><span class="en" lang="en">Marked</span></mark> <span class="is" lang="is">í kóðanum: það sem útskýringin fjallar um.</span><span class="en" lang="en">in the code: the part this explanation is about.</span></p>
+<h2><span class="is" lang="is">Hvaða upplýsingar geymir package.json?</span><span class="en" lang="en">package.json</span></h2>
+<div class="is lesson" lang="is"><h3><span class="step">1</span> <span>Hvað merkir hugtakið?</span></h3>
+<p><code>package.json</code> er skrá sem lýsir verkefninu: nafni þess, pökkum og skipunum.</p>
+<h3><span class="step">2</span> <span>Dæmi úr daglegu lífi</span></h3>
+<p>Á matseðli finnurðu heiti réttar en í uppskriftinni eru skrefin.</p>
+<h3><span class="step">3</span> <span>Hver er tilgangurinn?</span></h3>
+<p>Allir sem fá verkefnið sjá hvað það þarf og hvernig á að keyra það.</p>
+<h3><span class="step">4</span> <span>Hvernig virkar þetta í framkvæmd?</span></h3>
+<ol class="steps"><li>Þú skrifar <code>npm run build</code></li><li>npm flettir upp <code>build</code> í <code>package.json</code></li><li>Langa skipunin á bak við nafnið keyrir</li></ol>
+<p>Leitaðu fyrst að <code>scripts</code>. Lestu skilgreiningu á build til að vita hvað gerist.</p>
+<h3><span class="step">5</span> <span>Dæmi um kóða</span></h3>
+<p class="hint"><mark>Merkt</mark> í kóðanum: það sem taflan í næsta lið útskýrir.</p>
 <div class="code">
-<div class="code-bar"><span class="tag tailwind">Tailwind</span><span class="file">emir-tailwind/package.json</span><button type="button" data-copy><span class="is" lang="is">Afrita</span><span class="en" lang="en">Copy</span></button></div>
+<div class="code-bar"><span class="tag tailwind">Tailwind</span><span class="file">emir-tailwind/package.json</span><button type="button" data-copy>Afrita</button></div>
+<pre role="group" tabindex="0" aria-label="emir-tailwind/package.json"><code><span class="hljs-attr">&quot;<mark>scripts</mark>&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">&quot;<mark>build</mark>&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-string">&quot;tailwindcss -i ./src/input.css -o ./css/styles.css --minify&quot;</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">&quot;dev&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-string">&quot;tailwindcss -i ./src/input.css -o ./css/styles.css --watch&quot;</span>
+<span class="hljs-punctuation">}</span><span class="hljs-punctuation">,</span></code></pre>
+</div>
+<div class="code">
+<div class="code-bar"><span class="tag bootstrap">Bootstrap</span><span class="file">emir-bootstrap/package.json</span><button type="button" data-copy>Afrita</button></div>
+<pre role="group" tabindex="0" aria-label="emir-bootstrap/package.json"><code><span class="hljs-attr">&quot;<mark>scripts</mark>&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">&quot;build:css&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-string">&quot;sass --load-path=node_modules --style=compressed --no-source-map scss/styles.scss css/styles.css&quot;</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">&quot;build:js&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-string">&quot;node -e \&quot;require(&#x27;fs&#x27;).cpSync(&#x27;node_modules/bootstrap/dist/js/bootstrap.bundle.min.js&#x27;, &#x27;js/bootstrap.bundle.min.js&#x27;)\&quot;&quot;</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">&quot;<mark>build</mark>&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-string">&quot;npm run build:css &amp;&amp; npm run build:js&quot;</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">&quot;dev&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-string">&quot;sass --load-path=node_modules --watch scss/styles.scss css/styles.css&quot;</span>
+<span class="hljs-punctuation">}</span><span class="hljs-punctuation">,</span></code></pre>
+</div>
+<h3><span class="step">6</span> <span>Skýringar á einstökum hlutum kóðans</span></h3>
+<div class="table small" role="region" tabindex="0" aria-label="Hvaða upplýsingar geymir package.json?: Skýringar á einstökum hlutum kóðans"><table><thead><tr><th scope="col">Hluti</th><th scope="col">Merking</th><th scope="col">Áhrif í dæminu</th></tr></thead><tbody><tr><th scope="row"><code>scripts</code></th><td>listi yfir verk</td><td>tengir heiti við skipun</td></tr><tr><th scope="row"><code>build</code></th><td>heiti verks</td><td>velur vinnslu viðkomandi útgáfu</td></tr></tbody></table></div>
+<p>Í Tailwind er <code>-i</code> frumskráin, <code>-o</code> tilbúna skráin og <code>--minify</code> fjarlægir óþarfa bil. Í Bootstrap keyrir <code>build</code> tvær skipanir: eina fyrir CSS og eina sem afritar JavaScript frá Bootstrap.</p>
+<h3><span class="step">7</span> <span>Hvaða áhrif hefur breytingin?</span></h3>
+<p>Ef tveir listar geyma ólíkar skipanir undir build getur sama beiðni unnið ólík verk.</p>
+<h3><span class="step">8</span> <span>Algeng mistök og hvernig má forðast þau</span></h3>
+<p>Að skilja eftir kommu á eftir síðasta atriði. JSON leyfir það ekki og npm stöðvast.</p>
+<p>Notaðu algengu nöfnin <code>build</code> og <code>dev</code>, svo aðrir geti giskað á þau.</p>
+<h3><span class="step">9</span> <span>Helstu atriði</span></h3>
+<p>Lestu skilgreiningu á build til að vita hvað gerist.</p>
+<h3><span class="step">10</span> <span>Ítarefni</span></h3>
+<ul class="docs"><li><a href="https://docs.npmjs.com/cli/configuring-npm/package-json">npm: package.json</a></li></ul></div>
+<div class="en" lang="en">
+<div class="shown"><h3>What is being explained?</h3><p>The project's information sheet. Here we look at the part with the commands.</p><ol class="flow"><li>You type <code>npm run build</code></li><li>npm looks up <code>build</code> in <code>package.json</code></li><li>The long command behind the name runs</li></ol></div>
+<h3>Definition</h3>
+<p class="lead"><code>package.json</code> is a file that describes the project: its name, its packages and its commands.</p>
+<dl><dt>Purpose</dt><dd>Anyone who gets the project can see what it needs and how to run it.</dd><dt>How it works</dt><dd>The <code>scripts</code> part gives long commands short names. <code>npm run build</code> runs the command named <code>build</code>.</dd><dt>Where in this project</dt><dd>There is one in each version, with different commands.</dd></dl>
+<h3>Practical example</h3>
+<p class="hint"><mark>Marked</mark> in the code: the part this explanation is about.</p>
+<div class="code">
+<div class="code-bar"><span class="tag tailwind">Tailwind</span><span class="file">emir-tailwind/package.json</span><button type="button" data-copy>Copy</button></div>
 <pre role="group" tabindex="0" aria-label="emir-tailwind/package.json"><code><span class="hljs-attr">&quot;scripts&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
   <span class="hljs-attr">&quot;<mark>build</mark>&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-string">&quot;tailwindcss -i ./src/input.css -o ./css/styles.css --minify&quot;</span><span class="hljs-punctuation">,</span>
   <span class="hljs-attr">&quot;dev&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-string">&quot;tailwindcss -i ./src/input.css -o ./css/styles.css --watch&quot;</span>
 <span class="hljs-punctuation">}</span><span class="hljs-punctuation">,</span></code></pre>
 </div>
 <div class="code">
-<div class="code-bar"><span class="tag bootstrap">Bootstrap</span><span class="file">emir-bootstrap/package.json</span><button type="button" data-copy><span class="is" lang="is">Afrita</span><span class="en" lang="en">Copy</span></button></div>
+<div class="code-bar"><span class="tag bootstrap">Bootstrap</span><span class="file">emir-bootstrap/package.json</span><button type="button" data-copy>Copy</button></div>
 <pre role="group" tabindex="0" aria-label="emir-bootstrap/package.json"><code><span class="hljs-attr">&quot;scripts&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
   <span class="hljs-attr">&quot;build:css&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-string">&quot;sass --load-path=node_modules --style=compressed --no-source-map scss/styles.scss css/styles.css&quot;</span><span class="hljs-punctuation">,</span>
   <span class="hljs-attr">&quot;build:js&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-string">&quot;node -e \&quot;require(&#x27;fs&#x27;).cpSync(&#x27;node_modules/bootstrap/dist/js/bootstrap.bundle.min.js&#x27;, &#x27;js/bootstrap.bundle.min.js&#x27;)\&quot;&quot;</span><span class="hljs-punctuation">,</span>
@@ -149,29 +314,33 @@ npm ci</code></pre>
   <span class="hljs-attr">&quot;dev&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-string">&quot;sass --load-path=node_modules --watch scss/styles.scss css/styles.css&quot;</span>
 <span class="hljs-punctuation">}</span><span class="hljs-punctuation">,</span></code></pre>
 </div>
-<h3><span class="is" lang="is">Kóðinn útskýrður</span><span class="en" lang="en">The code explained</span></h3>
-<p><span class="is" lang="is">Í Tailwind er <code>-i</code> frumskráin, <code>-o</code> tilbúna skráin og <code>--minify</code> fjarlægir óþarfa bil. Í Bootstrap keyrir <code>build</code> tvær skipanir: eina fyrir CSS-ið og eina sem afritar JavaScript frá Bootstrap.</span><span class="en" lang="en">In Tailwind, <code>-i</code> is the source file, <code>-o</code> is the finished file and <code>--minify</code> removes spaces. In Bootstrap, <code>build</code> runs two commands: one for the CSS and one that copies Bootstrap's JavaScript.</span></p>
-<details><summary><span class="is" lang="is">Algeng mistök, góðar venjur og tengd hugtök</span><span class="en" lang="en">Mistakes, best practices and related concepts</span></summary><div class="fold"><h4><span class="is" lang="is">Algeng mistök</span><span class="en" lang="en">Common mistake</span></h4><p><span class="is" lang="is">Að skilja eftir kommu á eftir síðasta atriði. JSON leyfir það ekki og npm stöðvast.</span><span class="en" lang="en">Leaving a comma after the last item. JSON does not allow it, and npm will stop.</span></p><h4><span class="is" lang="is">Góð venja</span><span class="en" lang="en">Best practice</span></h4><p><span class="is" lang="is">Notaðu algengu nöfnin <code>build</code> og <code>dev</code>, svo aðrir geti giskað á þau.</span><span class="en" lang="en">Use the common names <code>build</code> and <code>dev</code>, so others can guess them.</span></p><h4><span class="is" lang="is">Tengd hugtök</span><span class="en" lang="en">Related concepts</span></h4><ul><li><a href="chapter-2.html#npm">npm</a></li><li><a href="chapter-2.html#dependencies">Dependencies and development dependencies</a></li><li><a href="chapter-2.html#build-process">Build process</a></li></ul></div></details>
-<p class="docs"><strong><span class="is" lang="is">Opinber skjöl</span><span class="en" lang="en">Official documentation</span>:</strong></p><ul class="docs"><li><a href="https://docs.npmjs.com/cli/configuring-npm/package-json">npm: package.json</a></li></ul>
+<h3>The code explained</h3>
+<p>In Tailwind, <code>-i</code> is the source file, <code>-o</code> is the finished file and <code>--minify</code> removes spaces. In Bootstrap, <code>build</code> runs two commands: one for the CSS and one that copies Bootstrap's JavaScript.</p>
+<details><summary>Mistakes, best practices and related concepts</summary><div class="fold"><h4>Common mistake</h4><p>Leaving a comma after the last item. JSON does not allow it, and npm will stop.</p><h4>Best practice</h4><p>Use the common names <code>build</code> and <code>dev</code>, so others can guess them.</p><h4>Related concepts</h4><ul><li><a href="chapter-2.html#npm">npm</a></li><li><a href="chapter-2.html#dependencies">Dependencies and development dependencies</a></li><li><a href="chapter-2.html#build-process">Build process</a></li></ul></div></details>
+<p class="docs"><strong>Official documentation:</strong></p><ul class="docs"><li><a href="https://docs.npmjs.com/cli/configuring-npm/package-json">npm: package.json</a></li></ul></div>
 </section>
 <section id="dependencies">
-<h2>Dependencies and development dependencies</h2>
-
-<div class="shown"><h3><span class="is" lang="is">Hvað er verið að útskýra?</span><span class="en" lang="en">What is being explained?</span></h3><p><span class="is" lang="is">Munurinn á því sem vefurinn þarf og því sem bara þú þarft á meðan þú byggir hann.</span><span class="en" lang="en">The difference between what the website needs and what only you need while building it.</span></p><ol class="flow no-arrows"><li><span class="is" lang="is"><code>dependencies</code>: Bootstrap berst til gestsins</span><span class="en" lang="en"><code>dependencies</code>: Bootstrap reaches the visitor</span></li><li><span class="is" lang="is"><code>devDependencies</code>: Sass og Tailwind verða eftir á tölvunni þinni</span><span class="en" lang="en"><code>devDependencies</code>: Sass and Tailwind stay on your computer</span></li></ol></div>
-<h3><span class="is" lang="is">Skilgreining</span><span class="en" lang="en">Definition</span></h3>
-<p class="lead"><span class="is" lang="is">Dependency er pakki sem verkefnið þarf. Development dependency þarf aðeins á meðan verkefnið er byggt.</span><span class="en" lang="en">A dependency is a package the project needs. A development dependency is only needed while you build the project.</span></p>
-<dl><dt><span class="is" lang="is">Tilgangur</span><span class="en" lang="en">Purpose</span></dt><dd><span class="is" lang="is">Skiptingin sýnir hvað endar á vefnum og hvað er bara verkfæri.</span><span class="en" lang="en">The split shows what ends up on the website and what is only a tool.</span></dd><dt><span class="is" lang="is">Hvernig það virkar</span><span class="en" lang="en">How it works</span></dt><dd><span class="is" lang="is"><code>npm install nafn</code> bætir við í <code>dependencies</code>. Með <code>--save-dev</code> fer pakkinn í <code>devDependencies</code>.</span><span class="en" lang="en"><code>npm install name</code> adds to <code>dependencies</code>. With <code>--save-dev</code> it goes to <code>devDependencies</code>.</span></dd><dt><span class="is" lang="is">Hvar í verkefninu</span><span class="en" lang="en">Where in this project</span></dt><dd><span class="is" lang="is">Tailwind er hér aðeins verkfæri, svo allt er development dependency. CSS og JavaScript frá Bootstrap berst til gesta, svo Bootstrap er venjulegt dependency en Sass ekki.</span><span class="en" lang="en">Tailwind is only a tool here, so everything is a development dependency. Bootstrap's CSS and JavaScript reach the visitor, so Bootstrap is a normal dependency and Sass is not.</span></dd></dl>
-<h3><span class="is" lang="is">Dæmi úr verkefninu</span><span class="en" lang="en">Practical example</span></h3>
-<p class="hint"><mark><span class="is" lang="is">Merkt</span><span class="en" lang="en">Marked</span></mark> <span class="is" lang="is">í kóðanum: það sem útskýringin fjallar um.</span><span class="en" lang="en">in the code: the part this explanation is about.</span></p>
+<h2><span class="is" lang="is">Hvaða pakka þarf verkefnið?</span><span class="en" lang="en">Dependencies and development dependencies</span></h2>
+<div class="is lesson" lang="is"><h3><span class="step">1</span> <span>Hvað merkir hugtakið?</span></h3>
+<p>Sumir pakkar nýtast við keyrslu verkefnisins. Aðrir eru verkfæri sem höfundur notar til að útbúa síðuna.</p>
+<h3><span class="step">2</span> <span>Dæmi úr daglegu lífi</span></h3>
+<p>Bakarí notar ofn við bakstur en með kökunni fylgir aðeins það sem á að bera fram.</p>
+<h3><span class="step">3</span> <span>Hver er tilgangurinn?</span></h3>
+<p>Skiptingin hjálpar okkur að greina hlutverk pakkanna. Skoða þarf tilbúnu skrárnar til að sjá hvað gestir fá.</p>
+<h3><span class="step">4</span> <span>Hvernig virkar þetta í framkvæmd?</span></h3>
+<ol class="steps"><li><code>dependencies</code>: Bootstrap berst til gestsins</li><li><code>devDependencies</code>: Sass og Tailwind verða eftir á tölvunni þinni</li></ol>
+<p>Leitaðu fyrst að <code>dependencies</code>. Pakkalistinn einn segir ekki hversu mikið gesturinn sækir.</p>
+<h3><span class="step">5</span> <span>Dæmi um kóða</span></h3>
+<p class="hint"><mark>Merkt</mark> í kóðanum: það sem taflan í næsta lið útskýrir.</p>
 <div class="code">
-<div class="code-bar"><span class="tag tailwind">Tailwind</span><span class="file">emir-tailwind/package.json</span><button type="button" data-copy><span class="is" lang="is">Afrita</span><span class="en" lang="en">Copy</span></button></div>
+<div class="code-bar"><span class="tag tailwind">Tailwind</span><span class="file">emir-tailwind/package.json</span><button type="button" data-copy>Afrita</button></div>
 <pre role="group" tabindex="0" aria-label="emir-tailwind/package.json"><code><span class="hljs-attr">&quot;<mark>devDependencies</mark>&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
   <span class="hljs-attr">&quot;@tailwindcss/cli&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-string">&quot;4.3.5&quot;</span><span class="hljs-punctuation">,</span>
   <span class="hljs-attr">&quot;tailwindcss&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-string">&quot;4.3.5&quot;</span>
 <span class="hljs-punctuation">}</span></code></pre>
 </div>
 <div class="code">
-<div class="code-bar"><span class="tag bootstrap">Bootstrap</span><span class="file">emir-bootstrap/package.json</span><button type="button" data-copy><span class="is" lang="is">Afrita</span><span class="en" lang="en">Copy</span></button></div>
+<div class="code-bar"><span class="tag bootstrap">Bootstrap</span><span class="file">emir-bootstrap/package.json</span><button type="button" data-copy>Afrita</button></div>
 <pre role="group" tabindex="0" aria-label="emir-bootstrap/package.json"><code><span class="hljs-attr">&quot;<mark>dependencies</mark>&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
   <span class="hljs-attr">&quot;@popperjs/core&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-string">&quot;2.11.8&quot;</span><span class="hljs-punctuation">,</span>
   <span class="hljs-attr">&quot;bootstrap&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-string">&quot;5.3.9&quot;</span>
@@ -179,22 +348,61 @@ npm ci</code></pre>
 <span class="hljs-attr">&quot;<mark>devDependencies</mark>&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
   <span class="hljs-attr">&quot;sass&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-string">&quot;1.78.0&quot;</span></code></pre>
 </div>
-<h3><span class="is" lang="is">Kóðinn útskýrður</span><span class="en" lang="en">The code explained</span></h3>
-<p><span class="is" lang="is">Það er ekkert <code>^</code> fyrir framan útgáfurnar, svo npm setur upp nákvæmlega þessar. <code>@popperjs/core</code> er þarna af því að Bootstrap krefst þess.</span><span class="en" lang="en">The versions have no <code>^</code> in front, so npm installs exactly these. <code>@popperjs/core</code> is there because Bootstrap requires it.</span></p>
-<details><summary><span class="is" lang="is">Algeng mistök, góðar venjur og tengd hugtök</span><span class="en" lang="en">Mistakes, best practices and related concepts</span></summary><div class="fold"><h4><span class="is" lang="is">Algeng mistök</span><span class="en" lang="en">Common mistake</span></h4><p><span class="is" lang="is">Að taka alltaf nýjustu útgáfuna. Sass 2 er nýrra en Bootstrap 5.3.9 virkar ekki með því.</span><span class="en" lang="en">Always taking the newest version. Sass 2 is newer, but Bootstrap 5.3.9 does not work with it.</span></p><h4><span class="is" lang="is">Góð venja</span><span class="en" lang="en">Best practice</span></h4><p><span class="is" lang="is">Athugaðu hvort pakkarnir styðja hver annan áður en þú uppfærir.</span><span class="en" lang="en">Before updating, check that the packages support each other.</span></p><h4><span class="is" lang="is">Tengd hugtök</span><span class="en" lang="en">Related concepts</span></h4><ul><li><a href="chapter-2.html#package-json">package.json</a></li><li><a href="chapter-2.html#install-commands">Installation commands</a></li></ul></div></details>
-<p class="docs"><strong><span class="is" lang="is">Opinber skjöl</span><span class="en" lang="en">Official documentation</span>:</strong></p><ul class="docs"><li><a href="https://docs.npmjs.com/specifying-dependencies-and-devdependencies-in-a-package-json-file">npm: Specifying dependencies</a></li></ul>
+<h3><span class="step">6</span> <span>Skýringar á einstökum hlutum kóðans</span></h3>
+<div class="table small" role="region" tabindex="0" aria-label="Hvaða pakka þarf verkefnið?: Skýringar á einstökum hlutum kóðans"><table><thead><tr><th scope="col">Hluti</th><th scope="col">Merking</th><th scope="col">Áhrif í dæminu</th></tr></thead><tbody><tr><th scope="row"><code>dependencies</code></th><td>pakkar fyrir virkni verkefnisins</td><td>geta lagt til kóða sem fylgir síðunni</td></tr><tr><th scope="row"><code>devDependencies</code></th><td>verkfæri við þróun</td><td>nýtast til að útbúa skrár</td></tr></tbody></table></div>
+<p>Það er ekkert <code>^</code> fyrir framan útgáfurnar, svo npm setur upp nákvæmlega þessar. <code>@popperjs/core</code> er þarna af því að Bootstrap krefst þess.</p>
+<h3><span class="step">7</span> <span>Hvaða áhrif hefur breytingin?</span></h3>
+<p>Ef þú sleppir þróunarpökkum getur vantað verkfæri til að búa til CSS þó að tilbúin síða virki áfram.</p>
+<h3><span class="step">8</span> <span>Algeng mistök og hvernig má forðast þau</span></h3>
+<p>Að taka alltaf nýjustu útgáfuna. Sass 2 er nýrra en Bootstrap 5.3.9 virkar ekki með því.</p>
+<p>Athugaðu hvort pakkarnir styðja hver annan áður en þú uppfærir.</p>
+<h3><span class="step">9</span> <span>Helstu atriði</span></h3>
+<p>Pakkalistinn einn segir ekki hversu mikið gesturinn sækir.</p>
+<h3><span class="step">10</span> <span>Ítarefni</span></h3>
+<ul class="docs"><li><a href="https://docs.npmjs.com/specifying-dependencies-and-devdependencies-in-a-package-json-file">npm: Specifying dependencies</a></li></ul></div>
+<div class="en" lang="en">
+<div class="shown"><h3>What is being explained?</h3><p>The difference between what the website needs and what only you need while building it.</p><ol class="flow no-arrows"><li><code>dependencies</code>: Bootstrap reaches the visitor</li><li><code>devDependencies</code>: Sass and Tailwind stay on your computer</li></ol></div>
+<h3>Definition</h3>
+<p class="lead">A dependency is a package the project needs. A development dependency is only needed while you build the project.</p>
+<dl><dt>Purpose</dt><dd>The split shows what ends up on the website and what is only a tool.</dd><dt>How it works</dt><dd><code>npm install name</code> adds to <code>dependencies</code>. With <code>--save-dev</code> it goes to <code>devDependencies</code>.</dd><dt>Where in this project</dt><dd>Tailwind is only a tool here, so everything is a development dependency. Bootstrap's CSS and JavaScript reach the visitor, so Bootstrap is a normal dependency and Sass is not.</dd></dl>
+<h3>Practical example</h3>
+<p class="hint"><mark>Marked</mark> in the code: the part this explanation is about.</p>
+<div class="code">
+<div class="code-bar"><span class="tag tailwind">Tailwind</span><span class="file">emir-tailwind/package.json</span><button type="button" data-copy>Copy</button></div>
+<pre role="group" tabindex="0" aria-label="emir-tailwind/package.json"><code><span class="hljs-attr">&quot;<mark>devDependencies</mark>&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">&quot;@tailwindcss/cli&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-string">&quot;4.3.5&quot;</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">&quot;tailwindcss&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-string">&quot;4.3.5&quot;</span>
+<span class="hljs-punctuation">}</span></code></pre>
+</div>
+<div class="code">
+<div class="code-bar"><span class="tag bootstrap">Bootstrap</span><span class="file">emir-bootstrap/package.json</span><button type="button" data-copy>Copy</button></div>
+<pre role="group" tabindex="0" aria-label="emir-bootstrap/package.json"><code><span class="hljs-attr">&quot;<mark>dependencies</mark>&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">&quot;@popperjs/core&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-string">&quot;2.11.8&quot;</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">&quot;bootstrap&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-string">&quot;5.3.9&quot;</span>
+<span class="hljs-punctuation">}</span><span class="hljs-punctuation">,</span>
+<span class="hljs-attr">&quot;<mark>devDependencies</mark>&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">&quot;sass&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-string">&quot;1.78.0&quot;</span></code></pre>
+</div>
+<h3>The code explained</h3>
+<p>The versions have no <code>^</code> in front, so npm installs exactly these. <code>@popperjs/core</code> is there because Bootstrap requires it.</p>
+<details><summary>Mistakes, best practices and related concepts</summary><div class="fold"><h4>Common mistake</h4><p>Always taking the newest version. Sass 2 is newer, but Bootstrap 5.3.9 does not work with it.</p><h4>Best practice</h4><p>Before updating, check that the packages support each other.</p><h4>Related concepts</h4><ul><li><a href="chapter-2.html#package-json">package.json</a></li><li><a href="chapter-2.html#install-commands">Installation commands</a></li></ul></div></details>
+<p class="docs"><strong>Official documentation:</strong></p><ul class="docs"><li><a href="https://docs.npmjs.com/specifying-dependencies-and-devdependencies-in-a-package-json-file">npm: Specifying dependencies</a></li></ul></div>
 </section>
 <section id="install-commands">
-<h2>Installation commands</h2>
-<p class="translation"><strong><span class="is" lang="is">Á íslensku</span><span class="en" lang="en">In Icelandic</span>:</strong> <span lang="is">Uppsetningarskipanir</span></p>
-<div class="shown"><h3><span class="is" lang="is">Hvað er verið að útskýra?</span><span class="en" lang="en">What is being explained?</span></h3><p><span class="is" lang="is">Skipanirnar sem þú skrifar til að sækja pakkana. Merkti hlutinn festir nákvæma útgáfu.</span><span class="en" lang="en">The commands you type to get the packages. The marked part locks the exact version.</span></p><ol class="flow no-arrows"><li><span class="is" lang="is"><code>npm install</code>: bæta við nýjum pakka</span><span class="en" lang="en"><code>npm install</code>: add a new package</span></li><li><span class="is" lang="is"><code>npm ci</code>: gera tilbúið verkefni keyrsluhæft</span><span class="en" lang="en"><code>npm ci</code>: get a finished project ready</span></li></ol></div>
-<h3><span class="is" lang="is">Skilgreining</span><span class="en" lang="en">Definition</span></h3>
-<p class="lead"><span class="is" lang="is">Uppsetningarskipanir sækja pakka í verkefnið.</span><span class="en" lang="en">Installation commands download packages into the project.</span></p>
-<dl><dt><span class="is" lang="is">Tilgangur</span><span class="en" lang="en">Purpose</span></dt><dd><span class="is" lang="is"><code>npm install</code> er til að bæta við eða breyta pökkum. <code>npm ci</code> er til að gera tilbúið verkefni keyrsluhæft.</span><span class="en" lang="en"><code>npm install</code> is for adding or changing packages. <code>npm ci</code> is for getting an existing project ready.</span></dd><dt><span class="is" lang="is">Hvernig það virkar</span><span class="en" lang="en">How it works</span></dt><dd><span class="is" lang="is"><code>npm install</code> getur uppfært <code>package-lock.json</code>. <code>npm ci</code> breytir henni aldrei og stöðvast ef skrárnar tvær stangast á.</span><span class="en" lang="en"><code>npm install</code> may update <code>package-lock.json</code>. <code>npm ci</code> never changes it, and stops if the two files disagree.</span></dd><dt><span class="is" lang="is">Hvar í verkefninu</span><span class="en" lang="en">Where in this project</span></dt><dd><span class="is" lang="is">Þessar skipanir voru notaðar til að bæta við pökkunum. GitHub notar <code>npm ci</code>.</span><span class="en" lang="en">These commands were used to add the packages. GitHub uses <code>npm ci</code>.</span></dd></dl>
-<h3><span class="is" lang="is">Dæmi úr verkefninu</span><span class="en" lang="en">Practical example</span></h3>
-<p class="hint"><mark><span class="is" lang="is">Merkt</span><span class="en" lang="en">Marked</span></mark> <span class="is" lang="is">í kóðanum: það sem útskýringin fjallar um.</span><span class="en" lang="en">in the code: the part this explanation is about.</span></p>
+<h2><span class="is" lang="is">Hvernig veljum við útgáfu við uppsetningu?</span><span class="en" lang="en">Installation commands</span></h2>
+<div class="is lesson" lang="is"><h3><span class="step">1</span> <span>Hvað merkir hugtakið?</span></h3>
+<p>Uppsetningarskipanir sækja pakka í verkefnið.</p>
+<h3><span class="step">2</span> <span>Dæmi úr daglegu lífi</span></h3>
+<p>Útgáfunúmer greinir tvær útgáfur bókar með sama titli.</p>
+<h3><span class="step">3</span> <span>Hver er tilgangurinn?</span></h3>
+<p><code>npm install</code> er til að bæta við eða breyta pökkum. <code>npm ci</code> er til að gera tilbúið verkefni keyrsluhæft.</p>
+<h3><span class="step">4</span> <span>Hvernig virkar þetta í framkvæmd?</span></h3>
+<ol class="steps"><li><code>npm install</code>: bæta við nýjum pakka</li><li><code>npm ci</code>: gera tilbúið verkefni keyrsluhæft</li></ol>
+<p>Leitaðu fyrst að <code>@4.3.5</code>. Greindu á milli þess að velja nýjan pakka og endurheimta læstan pakkalista.</p>
+<h3><span class="step">5</span> <span>Dæmi um kóða</span></h3>
+<p class="hint"><mark>Merkt</mark> í kóðanum: það sem taflan í næsta lið útskýrir.</p>
 <div class="code">
-<div class="code-bar"><span class="file">Terminal</span><button type="button" data-copy><span class="is" lang="is">Afrita</span><span class="en" lang="en">Copy</span></button></div>
+<div class="code-bar"><span class="file">Terminal</span><button type="button" data-copy>Afrita</button></div>
 <pre role="group" tabindex="0" aria-label="Terminal"><code><span class="hljs-comment"># Tailwind version</span>
 npm install <span class="hljs-attr">--save-dev</span> <span class="hljs-attr"><mark>--save-exact</mark></span> tailwindcss@4.3.5 @tailwindcss/cli@4.3.5
 
@@ -202,79 +410,223 @@ npm install <span class="hljs-attr">--save-dev</span> <span class="hljs-attr"><m
 npm install <span class="hljs-attr"><mark>--save-exact</mark></span> bootstrap@5.3.9 @popperjs/core@2.11.8
 npm install <span class="hljs-attr">--save-dev</span> <span class="hljs-attr"><mark>--save-exact</mark></span> sass@1.78.0</code></pre>
 </div>
-<h3><span class="is" lang="is">Kóðinn útskýrður</span><span class="en" lang="en">The code explained</span></h3>
-<p><span class="is" lang="is"><code>@4.3.5</code> velur útgáfu. <code>--save-exact</code> skráir nákvæmlega þá tölu í <code>package.json</code>. Línur sem byrja á <code>#</code> eru athugasemdir og gera ekkert.</span><span class="en" lang="en"><code>@4.3.5</code> picks a version. <code>--save-exact</code> writes that exact number in <code>package.json</code>. Lines starting with <code>#</code> are comments and do nothing.</span></p>
-<details><summary><span class="is" lang="is">Algeng mistök, góðar venjur og tengd hugtök</span><span class="en" lang="en">Mistakes, best practices and related concepts</span></summary><div class="fold"><h4><span class="is" lang="is">Algeng mistök</span><span class="en" lang="en">Common mistake</span></h4><p><span class="is" lang="is">Að afrita skipun án þess að lesa hvað hún setur upp.</span><span class="en" lang="en">Copying a command without reading what it installs.</span></p><h4><span class="is" lang="is">Góð venja</span><span class="en" lang="en">Best practice</span></h4><p><span class="is" lang="is">Afritaðu uppsetningarskipanir úr opinberum skjölum, ekki úr gömlum bloggfærslum.</span><span class="en" lang="en">Copy install commands from the official documentation, not from old blog posts.</span></p><h4><span class="is" lang="is">Tengd hugtök</span><span class="en" lang="en">Related concepts</span></h4><ul><li><a href="chapter-2.html#npm">npm</a></li><li><a href="chapter-2.html#dependencies">Dependencies and development dependencies</a></li><li><a href="chapter-3.html#tw-installation"><span class="is" lang="is">Uppsetning á Tailwind</span><span class="en" lang="en">Installing Tailwind</span></a></li><li><a href="chapter-4.html#bs-installation"><span class="is" lang="is">Uppsetning á Bootstrap</span><span class="en" lang="en">Installing Bootstrap</span></a></li></ul></div></details>
-<p class="docs"><strong><span class="is" lang="is">Opinber skjöl</span><span class="en" lang="en">Official documentation</span>:</strong></p><ul class="docs"><li><a href="https://docs.npmjs.com/cli/commands/npm-install">npm install</a></li><li><a href="https://docs.npmjs.com/cli/commands/npm-ci">npm ci</a></li></ul>
+<h3><span class="step">6</span> <span>Skýringar á einstökum hlutum kóðans</span></h3>
+<div class="table small" role="region" tabindex="0" aria-label="Hvernig veljum við útgáfu við uppsetningu?: Skýringar á einstökum hlutum kóðans"><table><thead><tr><th scope="col">Hluti</th><th scope="col">Merking</th><th scope="col">Áhrif í dæminu</th></tr></thead><tbody><tr><th scope="row"><code>@4.3.5</code></th><td>útgáfunúmer</td><td>velur tiltekna útgáfu</td></tr><tr><th scope="row"><code>--save-exact</code></th><td>nákvæm skráning</td><td>geymir númerið án bils leyfilegra útgáfa</td></tr></tbody></table></div>
+<p><code>@4.3.5</code> velur útgáfu. <code>--save-exact</code> skráir nákvæmlega þá tölu í <code>package.json</code>. Línur sem byrja á <code>#</code> eru athugasemdir og gera ekkert.</p>
+<h3><span class="step">7</span> <span>Hvaða áhrif hefur breytingin?</span></h3>
+<p>Ef þú velur aðra útgáfu geta aðrar reglur fylgt henni. Hér þarftu aðeins að lesa dæmið.</p>
+<h3><span class="step">8</span> <span>Algeng mistök og hvernig má forðast þau</span></h3>
+<p>Að afrita skipun án þess að lesa hvað hún setur upp.</p>
+<p>Afritaðu uppsetningarskipanir úr opinberum skjölum, ekki úr gömlum bloggfærslum.</p>
+<h3><span class="step">9</span> <span>Helstu atriði</span></h3>
+<p>Greindu á milli þess að velja nýjan pakka og endurheimta læstan pakkalista.</p>
+<h3><span class="step">10</span> <span>Ítarefni</span></h3>
+<ul class="docs"><li><a href="https://docs.npmjs.com/cli/commands/npm-install">npm install</a></li><li><a href="https://docs.npmjs.com/cli/commands/npm-ci">npm ci</a></li></ul></div>
+<div class="en" lang="en"><p class="translation"><strong>In Icelandic:</strong> <span lang="is">Uppsetningarskipanir</span></p>
+<div class="shown"><h3>What is being explained?</h3><p>The commands you type to get the packages. The marked part locks the exact version.</p><ol class="flow no-arrows"><li><code>npm install</code>: add a new package</li><li><code>npm ci</code>: get a finished project ready</li></ol></div>
+<h3>Definition</h3>
+<p class="lead">Installation commands download packages into the project.</p>
+<dl><dt>Purpose</dt><dd><code>npm install</code> is for adding or changing packages. <code>npm ci</code> is for getting an existing project ready.</dd><dt>How it works</dt><dd><code>npm install</code> may update <code>package-lock.json</code>. <code>npm ci</code> never changes it, and stops if the two files disagree.</dd><dt>Where in this project</dt><dd>These commands were used to add the packages. GitHub uses <code>npm ci</code>.</dd></dl>
+<h3>Practical example</h3>
+<p class="hint"><mark>Marked</mark> in the code: the part this explanation is about.</p>
+<div class="code">
+<div class="code-bar"><span class="file">Terminal</span><button type="button" data-copy>Copy</button></div>
+<pre role="group" tabindex="0" aria-label="Terminal"><code><span class="hljs-comment"># Tailwind version</span>
+npm install <span class="hljs-attr">--save-dev</span> <span class="hljs-attr"><mark>--save-exact</mark></span> tailwindcss@4.3.5 @tailwindcss/cli@4.3.5
+
+<span class="hljs-comment"># Bootstrap version</span>
+npm install <span class="hljs-attr"><mark>--save-exact</mark></span> bootstrap@5.3.9 @popperjs/core@2.11.8
+npm install <span class="hljs-attr">--save-dev</span> <span class="hljs-attr"><mark>--save-exact</mark></span> sass@1.78.0</code></pre>
+</div>
+<h3>The code explained</h3>
+<p><code>@4.3.5</code> picks a version. <code>--save-exact</code> writes that exact number in <code>package.json</code>. Lines starting with <code>#</code> are comments and do nothing.</p>
+<details><summary>Mistakes, best practices and related concepts</summary><div class="fold"><h4>Common mistake</h4><p>Copying a command without reading what it installs.</p><h4>Best practice</h4><p>Copy install commands from the official documentation, not from old blog posts.</p><h4>Related concepts</h4><ul><li><a href="chapter-2.html#npm">npm</a></li><li><a href="chapter-2.html#dependencies">Dependencies and development dependencies</a></li><li><a href="chapter-3.html#tw-installation">Installing Tailwind</a></li><li><a href="chapter-4.html#bs-installation">Installing Bootstrap</a></li></ul></div></details>
+<p class="docs"><strong>Official documentation:</strong></p><ul class="docs"><li><a href="https://docs.npmjs.com/cli/commands/npm-install">npm install</a></li><li><a href="https://docs.npmjs.com/cli/commands/npm-ci">npm ci</a></li></ul></div>
 </section>
 <section id="build-process">
-<h2>Build process</h2>
-
-<div class="shown"><h3><span class="is" lang="is">Hvað er verið að útskýra?</span><span class="en" lang="en">What is being explained?</span></h3><p><span class="is" lang="is">Skrefið á milli þess sem þú skrifar og þess sem vafrinn les.</span><span class="en" lang="en">The step between what you write and what the browser reads.</span></p><ol class="flow"><li><span class="is" lang="is">Þú skrifar <code>src/input.css</code></span><span class="en" lang="en">You write <code>src/input.css</code></span></li><li><span class="is" lang="is"><code>npm run build</code></span><span class="en" lang="en"><code>npm run build</code></span></li><li><span class="is" lang="is">Vafrinn fær <code>css/styles.css</code></span><span class="en" lang="en">The browser gets <code>css/styles.css</code></span></li></ol></div>
-<h3><span class="is" lang="is">Skilgreining</span><span class="en" lang="en">Definition</span></h3>
-<p class="lead"><span class="is" lang="is">Build process breytir skránum sem þú skrifar í skrárnar sem vafrinn fær.</span><span class="en" lang="en">A build process turns the files you write into the files the browser gets.</span></p>
-<dl><dt><span class="is" lang="is">Tilgangur</span><span class="en" lang="en">Purpose</span></dt><dd><span class="is" lang="is">Þú skrifar á þægilegu formi. Gesturinn fær litlar og einfaldar skrár.</span><span class="en" lang="en">You write in a comfortable form. The visitor gets small, plain files.</span></dd><dt><span class="is" lang="is">Hvernig það virkar</span><span class="en" lang="en">How it works</span></dt><dd><span class="is" lang="is">Tailwind leitar að klasanöfnum í HTML-inu og skrifar CSS fyrir þau. Sass les <code>.scss</code>-skrárnar og þýðir þær yfir í CSS.</span><span class="en" lang="en">Tailwind looks for class names in the HTML and writes CSS for those. Sass reads the <code>.scss</code> files and translates them into CSS.</span></dd><dt><span class="is" lang="is">Hvar í verkefninu</span><span class="en" lang="en">Where in this project</span></dt><dd><span class="is" lang="is">Báðar útgáfur eru byggðar með sömu skipun og GitHub keyrir hana fyrir birtingu.</span><span class="en" lang="en">Both versions build with the same command, and GitHub runs it before publishing.</span></dd></dl>
-<h3><span class="is" lang="is">Dæmi úr verkefninu</span><span class="en" lang="en">Practical example</span></h3>
-<p class="hint"><mark><span class="is" lang="is">Merkt</span><span class="en" lang="en">Marked</span></mark> <span class="is" lang="is">í kóðanum: það sem útskýringin fjallar um.</span><span class="en" lang="en">in the code: the part this explanation is about.</span></p>
+<h2><span class="is" lang="is">Hvernig verða skrárnar til?</span><span class="en" lang="en">Build process</span></h2>
+<div class="is lesson" lang="is"><h3><span class="step">1</span> <span>Hvað merkir hugtakið?</span></h3>
+<p>Vinnslan breytir skránum sem þú skrifar í skrárnar sem vafrinn fær.</p>
+<h3><span class="step">2</span> <span>Dæmi úr daglegu lífi</span></h3>
+<p>Útflutningur úr ritvinnslu í PDF býr til eintak sem lesandinn fær.</p>
+<h3><span class="step">3</span> <span>Hver er tilgangurinn?</span></h3>
+<p>Þú skrifar á þægilegu formi. Gesturinn fær litlar og einfaldar skrár.</p>
+<h3><span class="step">4</span> <span>Hvernig virkar þetta í framkvæmd?</span></h3>
+<ol class="steps"><li>Þú skrifar <code>src/input.css</code></li><li><code>npm run build</code></li><li>Vafrinn fær <code>css/styles.css</code></li></ol>
+<p>Leitaðu fyrst að <code>npm run build</code>. Vinnslan tekur frumskrár og býr til skrár sem vafrinn notar.</p>
+<h3><span class="step">5</span> <span>Dæmi um kóða</span></h3>
+<p class="hint"><mark>Merkt</mark> í kóðanum: það sem taflan í næsta lið útskýrir.</p>
 <div class="code">
-<div class="code-bar"><span class="file">Terminal</span><button type="button" data-copy><span class="is" lang="is">Afrita</span><span class="en" lang="en">Copy</span></button></div>
-<pre role="group" tabindex="0" aria-label="Terminal"><code><mark>npm run build</mark> <span class="hljs-attr">--prefix</span> emir-tailwind
-<mark>npm run build</mark> <span class="hljs-attr">--prefix</span> emir-bootstrap</code></pre>
+<div class="code-bar"><span class="file">Terminal</span><button type="button" data-copy>Afrita</button></div>
+<pre role="group" tabindex="0" aria-label="Terminal"><code><mark>npm run build</mark> <span class="hljs-attr"><mark>--prefix</mark></span> emir-tailwind
+<mark>npm run build</mark> <span class="hljs-attr"><mark>--prefix</mark></span> emir-bootstrap</code></pre>
 </div>
 <div class="code">
-<div class="code-bar"><span class="file">.github/workflows/deploy.yml</span><button type="button" data-copy><span class="is" lang="is">Afrita</span><span class="en" lang="en">Copy</span></button></div>
+<div class="code-bar"><span class="file">.github/workflows/deploy.yml</span><button type="button" data-copy>Afrita</button></div>
 <pre role="group" tabindex="0" aria-label=".github/workflows/deploy.yml"><code><span class="hljs-bullet">-</span> <span class="hljs-attr">name:</span> <span class="hljs-string">Build</span> <span class="hljs-string">the</span> <span class="hljs-string">Tailwind</span> <span class="hljs-string">version</span>
   <span class="hljs-attr">working-directory:</span> <span class="hljs-string">emir-tailwind</span>
   <span class="hljs-attr">run:</span> <span class="hljs-string">npm</span> <span class="hljs-string">ci</span> <span class="hljs-string">&amp;&amp;</span> <span class="hljs-string">npm</span> <span class="hljs-string">run</span> <span class="hljs-string">build</span></code></pre>
 </div>
-<h3><span class="is" lang="is">Kóðinn útskýrður</span><span class="en" lang="en">The code explained</span></h3>
-<p><span class="is" lang="is"><code>--prefix</code> segir npm hvaða möppu á að nota, svo þú getur verið í aðalmöppunni. Seinna dæmið er sama skref á GitHub.</span><span class="en" lang="en"><code>--prefix</code> tells npm which folder to use, so you can stay in the main folder. The second example is the same step on GitHub.</span></p>
-<details><summary><span class="is" lang="is">Algeng mistök, góðar venjur og tengd hugtök</span><span class="en" lang="en">Mistakes, best practices and related concepts</span></summary><div class="fold"><h4><span class="is" lang="is">Algeng mistök</span><span class="en" lang="en">Common mistake</span></h4><p><span class="is" lang="is">Að breyta frumskrá og gleyma að byggja. Þá sýnir vafrinn áfram gamla útlitið.</span><span class="en" lang="en">Changing the source and forgetting to build. Then the browser still shows the old look.</span></p><h4><span class="is" lang="is">Góð venja</span><span class="en" lang="en">Best practice</span></h4><p><span class="is" lang="is">Notaðu <code>npm run dev</code> á meðan þú vinnur. Það byggir aftur í hvert sinn sem þú vistar.</span><span class="en" lang="en">Use <code>npm run dev</code> while you work. It builds again each time you save.</span></p><h4><span class="is" lang="is">Tengd hugtök</span><span class="en" lang="en">Related concepts</span></h4><ul><li><a href="chapter-2.html#source-generated">Source files and generated files</a></li><li><a href="chapter-3.html#tw-production">Production build</a></li><li><a href="chapter-4.html#bs-customisation"><span class="is" lang="is">Aðlögun og eigið CSS</span><span class="en" lang="en">Customisation and custom CSS</span></a></li></ul></div></details>
-<p class="docs"><strong><span class="is" lang="is">Opinber skjöl</span><span class="en" lang="en">Official documentation</span>:</strong></p><ul class="docs"><li><a href="https://tailwindcss.com/docs/installation/tailwind-cli">Tailwind CLI</a></li><li><a href="https://sass-lang.com/guide/">Sass: Guide</a></li></ul>
+<h3><span class="step">6</span> <span>Skýringar á einstökum hlutum kóðans</span></h3>
+<div class="table small" role="region" tabindex="0" aria-label="Hvernig verða skrárnar til?: Skýringar á einstökum hlutum kóðans"><table><thead><tr><th scope="col">Hluti</th><th scope="col">Merking</th><th scope="col">Áhrif í dæminu</th></tr></thead><tbody><tr><th scope="row"><code>npm run build</code></th><td>ræsa skilgreint verk</td><td>les fyrirmælin í verkefninu</td></tr><tr><th scope="row"><code>--prefix</code></th><td>velja möppu</td><td>beinir verkinu að réttri útgáfu</td></tr></tbody></table></div>
+<p><code>--prefix</code> segir npm hvaða möppu á að nota, svo þú getur verið í aðalmöppunni. Seinna dæmið er sama skref á GitHub.</p>
+<h3><span class="step">7</span> <span>Hvaða áhrif hefur breytingin?</span></h3>
+<p>Skiptu um möppuheiti og lestu hvaða build-lýsing yrði valin. Hin útgáfan helst óbreytt.</p>
+<div class="live" data-live="build" hidden>
+<p>Veldu möppu og skoðaðu hvert skref vinnslunnar. Hér er ekkert keyrt á tölvunni þinni.</p>
+<fieldset class="choices"><legend>Mappa sem á að vinna í</legend><label><input type="radio" name="build-folder" value="emir-tailwind" checked> emir-tailwind</label><label><input type="radio" name="build-folder" value="emir-bootstrap"> emir-bootstrap</label></fieldset>
+<ol class="path">
+<li><strong>Mappan.</strong> <code>--prefix</code> beinir npm að möppunni <code data-folder>emir-tailwind</code>.</li>
+<li><strong>package.json.</strong> npm flettir upp <code>build</code> í þeirri möppu og finnur:<div data-only="emir-tailwind"><div class="code"><div class="code-bar"><span class="file">emir-tailwind/package.json</span></div><pre role="group" tabindex="0" aria-label="emir-tailwind/package.json"><code>&quot;build&quot;: &quot;tailwindcss -i ./src/input.css -o ./css/styles.css --minify&quot;</code></pre></div></div><div data-only="emir-bootstrap"><div class="code"><div class="code-bar"><span class="file">emir-bootstrap/package.json</span></div><pre role="group" tabindex="0" aria-label="emir-bootstrap/package.json"><code>&quot;build&quot;: &quot;npm run build:css &amp;&amp; npm run build:js&quot;</code></pre></div></div></li>
+<li><strong>Vinnslan.</strong> <span data-only="emir-tailwind">Tailwind les <code>src/input.css</code> og leitar að klösum í HTML- og JavaScript-skránum.</span><span data-only="emir-bootstrap">Fyrri skipunin lætur Sass lesa <code>scss/styles.scss</code>. Sú seinni afritar JavaScript-skrá Bootstrap.</span></li>
+<li><strong>Tilbúna skráin.</strong> Vafrinn getur nú lesið <code><span data-folder>emir-tailwind</span>/css/styles.css</code>.</li>
+</ol>
+<p class="step-controls"><button type="button" data-next>Næsta skref</button> <span role="status" data-status></span></p>
+</div>
+<h3><span class="step">8</span> <span>Algeng mistök og hvernig má forðast þau</span></h3>
+<p>Að breyta frumskrá og gleyma að byggja. Þá sýnir vafrinn áfram gamla útlitið.</p>
+<p>Notaðu <code>npm run dev</code> á meðan þú vinnur. Það byggir aftur í hvert sinn sem þú vistar.</p>
+<h3><span class="step">9</span> <span>Helstu atriði</span></h3>
+<p>Vinnslan tekur frumskrár og býr til skrár sem vafrinn notar.</p>
+<h3><span class="step">10</span> <span>Ítarefni</span></h3>
+<ul class="docs"><li><a href="https://tailwindcss.com/docs/installation/tailwind-cli">Tailwind CLI</a></li><li><a href="https://sass-lang.com/guide/">Sass: Guide</a></li></ul></div>
+<div class="en" lang="en">
+<div class="shown"><h3>What is being explained?</h3><p>The step between what you write and what the browser reads.</p><ol class="flow"><li>You write <code>src/input.css</code></li><li><code>npm run build</code></li><li>The browser gets <code>css/styles.css</code></li></ol></div>
+<h3>Definition</h3>
+<p class="lead">A build process turns the files you write into the files the browser gets.</p>
+<dl><dt>Purpose</dt><dd>You write in a comfortable form. The visitor gets small, plain files.</dd><dt>How it works</dt><dd>Tailwind looks for class names in the HTML and writes CSS for those. Sass reads the <code>.scss</code> files and translates them into CSS.</dd><dt>Where in this project</dt><dd>Both versions build with the same command, and GitHub runs it before publishing.</dd></dl>
+<h3>Practical example</h3>
+<p class="hint"><mark>Marked</mark> in the code: the part this explanation is about.</p>
+<div class="code">
+<div class="code-bar"><span class="file">Terminal</span><button type="button" data-copy>Copy</button></div>
+<pre role="group" tabindex="0" aria-label="Terminal"><code><mark>npm run build</mark> <span class="hljs-attr">--prefix</span> emir-tailwind
+<mark>npm run build</mark> <span class="hljs-attr">--prefix</span> emir-bootstrap</code></pre>
+</div>
+<div class="code">
+<div class="code-bar"><span class="file">.github/workflows/deploy.yml</span><button type="button" data-copy>Copy</button></div>
+<pre role="group" tabindex="0" aria-label=".github/workflows/deploy.yml"><code><span class="hljs-bullet">-</span> <span class="hljs-attr">name:</span> <span class="hljs-string">Build</span> <span class="hljs-string">the</span> <span class="hljs-string">Tailwind</span> <span class="hljs-string">version</span>
+  <span class="hljs-attr">working-directory:</span> <span class="hljs-string">emir-tailwind</span>
+  <span class="hljs-attr">run:</span> <span class="hljs-string">npm</span> <span class="hljs-string">ci</span> <span class="hljs-string">&amp;&amp;</span> <span class="hljs-string">npm</span> <span class="hljs-string">run</span> <span class="hljs-string">build</span></code></pre>
+</div>
+<h3>The code explained</h3>
+<p><code>--prefix</code> tells npm which folder to use, so you can stay in the main folder. The second example is the same step on GitHub.</p>
+<details><summary>Mistakes, best practices and related concepts</summary><div class="fold"><h4>Common mistake</h4><p>Changing the source and forgetting to build. Then the browser still shows the old look.</p><h4>Best practice</h4><p>Use <code>npm run dev</code> while you work. It builds again each time you save.</p><h4>Related concepts</h4><ul><li><a href="chapter-2.html#source-generated">Source files and generated files</a></li><li><a href="chapter-3.html#tw-production">Production build</a></li><li><a href="chapter-4.html#bs-customisation">Customisation and custom CSS</a></li></ul></div></details>
+<p class="docs"><strong>Official documentation:</strong></p><ul class="docs"><li><a href="https://tailwindcss.com/docs/installation/tailwind-cli">Tailwind CLI</a></li><li><a href="https://sass-lang.com/guide/">Sass: Guide</a></li></ul></div>
 </section>
 <section id="source-generated">
-<h2>Source files and generated files</h2>
-
-<div class="shown"><h3><span class="is" lang="is">Hvað er verið að útskýra?</span><span class="en" lang="en">What is being explained?</span></h3><p><span class="is" lang="is">Hvaða skrám þú mátt breyta og hvaða skrár tól skrifar yfir.</span><span class="en" lang="en">Which files you may change, and which ones a tool overwrites.</span></p><ol class="flow no-arrows"><li><span class="is" lang="is">Breyttu þessum: <code>src/input.css</code> og <code>scss/</code></span><span class="en" lang="en">Change these: <code>src/input.css</code> and <code>scss/</code></span></li><li><span class="is" lang="is">Ekki breyta þessari: <code>css/styles.css</code></span><span class="en" lang="en">Do not change this: <code>css/styles.css</code></span></li></ol></div>
-<h3><span class="is" lang="is">Skilgreining</span><span class="en" lang="en">Definition</span></h3>
-<p class="lead"><span class="is" lang="is">Þú skrifar frumskrár (source files). Tól býr til generated files úr þeim.</span><span class="en" lang="en">You write source files. A tool writes generated files from them.</span></p>
-<dl><dt><span class="is" lang="is">Tilgangur</span><span class="en" lang="en">Purpose</span></dt><dd><span class="is" lang="is">Þú þarft að vita hvaða skrá á að breyta. Breyting í generated file hverfur við næsta build.</span><span class="en" lang="en">You need to know which file to change. A change in a generated file disappears at the next build.</span></dd><dt><span class="is" lang="is">Hvernig það virkar</span><span class="en" lang="en">How it works</span></dt><dd><span class="is" lang="is">Frumskráin er í <code>src</code> eða <code>scss</code>. Tilbúna skráin er <code>css/styles.css</code> í báðum útgáfum.</span><span class="en" lang="en">The source is in <code>src</code> or <code>scss</code>. The generated file is <code>css/styles.css</code> in both versions.</span></dd><dt><span class="is" lang="is">Hvar í verkefninu</span><span class="en" lang="en">Where in this project</span></dt><dd><span class="is" lang="is">Git hunsar generated files, því alltaf er hægt að byggja þær aftur.</span><span class="en" lang="en">Git ignores the generated files, because they can always be built again.</span></dd></dl>
-<h3><span class="is" lang="is">Dæmi úr verkefninu</span><span class="en" lang="en">Practical example</span></h3>
-<p class="hint"><mark><span class="is" lang="is">Merkt</span><span class="en" lang="en">Marked</span></mark> <span class="is" lang="is">í kóðanum: það sem útskýringin fjallar um.</span><span class="en" lang="en">in the code: the part this explanation is about.</span></p>
+<h2><span class="is" lang="is">Hvaða skrá á ég að breyta?</span><span class="en" lang="en">Source files and generated files</span></h2>
+<div class="is lesson" lang="is"><h3><span class="step">1</span> <span>Hvað merkir hugtakið?</span></h3>
+<p>Þú skrifar frumskrár (source files). Verkfæri býr til úttaksskrár úr þeim.</p>
+<h3><span class="step">2</span> <span>Dæmi úr daglegu lífi</span></h3>
+<p>Ef þú leiðréttir aðeins útprentað eintak er villan enn í frumritinu.</p>
+<h3><span class="step">3</span> <span>Hver er tilgangurinn?</span></h3>
+<p>Þú þarft að vita hvaða skrá á að breyta. Breyting í generated file hverfur við næsta build.</p>
+<h3><span class="step">4</span> <span>Hvernig virkar þetta í framkvæmd?</span></h3>
+<ol class="steps"><li>Breyttu þessum: <code>src/input.css</code> og <code>scss/</code></li><li>Ekki breyta þessari: <code>css/styles.css</code></li></ol>
+<p>Leitaðu fyrst að <code>.gitignore</code>. Gerðu varanlegar breytingar í frumskránni.</p>
+<h3><span class="step">5</span> <span>Dæmi um kóða</span></h3>
+<p class="hint"><mark>Merkt</mark> í kóðanum: það sem taflan í næsta lið útskýrir.</p>
 <div class="code">
-<div class="code-bar"><span class="file">.gitignore</span><button type="button" data-copy><span class="is" lang="is">Afrita</span><span class="en" lang="en">Copy</span></button></div>
+<div class="code-bar"><span class="file">.gitignore</span><button type="button" data-copy>Afrita</button></div>
+<pre role="group" tabindex="0" aria-label=".gitignore"><code><span class="hljs-comment"># Generated files: recreated with &quot;npm run build&quot;</span>
+emir-tailwind/css/<mark>styles.css</mark>
+emir-bootstrap/css/<mark>styles.css</mark>
+emir-bootstrap/css/<mark>styles.css</mark>.map
+emir-bootstrap/js/bootstrap.bundle.min.js</code></pre>
+</div>
+<h3><span class="step">6</span> <span>Skýringar á einstökum hlutum kóðans</span></h3>
+<div class="table small" role="region" tabindex="0" aria-label="Hvaða skrá á ég að breyta?: Skýringar á einstökum hlutum kóðans"><table><thead><tr><th scope="col">Hluti</th><th scope="col">Merking</th><th scope="col">Áhrif í dæminu</th></tr></thead><tbody><tr><th scope="row"><code>.gitignore</code></th><td>listi fyrir útgáfustýringuna Git</td><td>tilgreinir hvaða óskráðu skrám á að sleppa</td></tr><tr><th scope="row"><code>styles.css</code></th><td>úttak</td><td>verður til aftur við vinnslu</td></tr></tbody></table></div>
+<p>Í þessu verkefni býr vinnslan á GitHub til úttaksskrárnar fyrir birtingu.</p>
+<h3><span class="step">7</span> <span>Hvaða áhrif hefur breytingin?</span></h3>
+<p>Breyting beint í úttakinu getur horfið þegar frumskráin er lesin aftur.</p>
+<h3><span class="step">8</span> <span>Algeng mistök og hvernig má forðast þau</span></h3>
+<p>Að breyta <code>css/styles.css</code> beint.</p>
+<p>Skrifaðu í skrána sjálfa, eða við tengilinn á hana, að hún sé búin til af tóli. HTML-ið hér gerir það.</p>
+<h3><span class="step">9</span> <span>Helstu atriði</span></h3>
+<p>Gerðu varanlegar breytingar í frumskránni.</p>
+<h3><span class="step">10</span> <span>Ítarefni</span></h3>
+<ul class="docs"><li><a href="https://git-scm.com/docs/gitignore">Git: gitignore</a></li></ul></div>
+<div class="en" lang="en">
+<div class="shown"><h3>What is being explained?</h3><p>Which files you may change, and which ones a tool overwrites.</p><ol class="flow no-arrows"><li>Change these: <code>src/input.css</code> and <code>scss/</code></li><li>Do not change this: <code>css/styles.css</code></li></ol></div>
+<h3>Definition</h3>
+<p class="lead">You write source files. A tool writes generated files from them.</p>
+<dl><dt>Purpose</dt><dd>You need to know which file to change. A change in a generated file disappears at the next build.</dd><dt>How it works</dt><dd>The source is in <code>src</code> or <code>scss</code>. The generated file is <code>css/styles.css</code> in both versions.</dd><dt>Where in this project</dt><dd>Git ignores the generated files, because they can always be built again.</dd></dl>
+<h3>Practical example</h3>
+<p class="hint"><mark>Marked</mark> in the code: the part this explanation is about.</p>
+<div class="code">
+<div class="code-bar"><span class="file">.gitignore</span><button type="button" data-copy>Copy</button></div>
 <pre role="group" tabindex="0" aria-label=".gitignore"><code><span class="hljs-comment"># Generated files: recreated with &quot;npm run build&quot;</span>
 emir-tailwind/<mark>css/styles.css</mark>
 emir-bootstrap/<mark>css/styles.css</mark>
 emir-bootstrap/<mark>css/styles.css</mark>.map
 emir-bootstrap/js/bootstrap.bundle.min.js</code></pre>
 </div>
-<h3><span class="is" lang="is">Kóðinn útskýrður</span><span class="en" lang="en">The code explained</span></h3>
-<p><span class="is" lang="is">Þessar fjórar slóðir fara aldrei á GitHub. GitHub býr skrárnar til sjálft þegar vefurinn er birtur.</span><span class="en" lang="en">These four paths are never sent to GitHub. GitHub creates the files itself when it publishes the site.</span></p>
-<details><summary><span class="is" lang="is">Algeng mistök, góðar venjur og tengd hugtök</span><span class="en" lang="en">Mistakes, best practices and related concepts</span></summary><div class="fold"><h4><span class="is" lang="is">Algeng mistök</span><span class="en" lang="en">Common mistake</span></h4><p><span class="is" lang="is">Að breyta <code>css/styles.css</code> beint.</span><span class="en" lang="en">Editing <code>css/styles.css</code> directly.</span></p><h4><span class="is" lang="is">Góð venja</span><span class="en" lang="en">Best practice</span></h4><p><span class="is" lang="is">Skrifaðu í skrána sjálfa, eða við tengilinn á hana, að hún sé búin til af tóli. HTML-ið hér gerir það.</span><span class="en" lang="en">Write in the file itself, or next to its link, that it is generated. The HTML here does that.</span></p><h4><span class="is" lang="is">Tengd hugtök</span><span class="en" lang="en">Related concepts</span></h4><ul><li><a href="chapter-2.html#build-process">Build process</a></li><li><a href="chapter-2.html#project-structure">Project directory structure</a></li></ul></div></details>
-<p class="docs"><strong><span class="is" lang="is">Opinber skjöl</span><span class="en" lang="en">Official documentation</span>:</strong></p><ul class="docs"><li><a href="https://git-scm.com/docs/gitignore">Git: gitignore</a></li></ul>
+<h3>The code explained</h3>
+<p>These four paths are never sent to GitHub. GitHub creates the files itself when it publishes the site.</p>
+<details><summary>Mistakes, best practices and related concepts</summary><div class="fold"><h4>Common mistake</h4><p>Editing <code>css/styles.css</code> directly.</p><h4>Best practice</h4><p>Write in the file itself, or next to its link, that it is generated. The HTML here does that.</p><h4>Related concepts</h4><ul><li><a href="chapter-2.html#build-process">Build process</a></li><li><a href="chapter-2.html#project-structure">Project directory structure</a></li></ul></div></details>
+<p class="docs"><strong>Official documentation:</strong></p><ul class="docs"><li><a href="https://git-scm.com/docs/gitignore">Git: gitignore</a></li></ul></div>
 </section>
 <section id="dev-server">
-<h2>Local development server</h2>
-<p class="translation"><strong><span class="is" lang="is">Á íslensku</span><span class="en" lang="en">In Icelandic</span>:</strong> <span lang="is">Staðbundinn vefþjónn</span></p>
-<div class="shown"><h3><span class="is" lang="is">Hvað er verið að útskýra?</span><span class="en" lang="en">What is being explained?</span></h3><p><span class="is" lang="is">Hvernig þú skoðar vefinn á þinni eigin tölvu áður en hann er birtur.</span><span class="en" lang="en">How you look at the website on your own computer before it is published.</span></p><ol class="flow"><li><span class="is" lang="is">Vafrinn biður um <code>localhost:8000</code></span><span class="en" lang="en">The browser asks for <code>localhost:8000</code></span></li><li><span class="is" lang="is">Vefþjónninn á tölvunni þinni finnur skrána</span><span class="en" lang="en">The server on your computer finds the file</span></li><li><span class="is" lang="is">Síðan birtist</span><span class="en" lang="en">The page appears</span></li></ol></div>
-<h3><span class="is" lang="is">Skilgreining</span><span class="en" lang="en">Definition</span></h3>
-<p class="lead"><span class="is" lang="is">Staðbundinn vefþjónn sendir skrár vefsins í vafrann, af þinni eigin tölvu.</span><span class="en" lang="en">A local server sends the website's files to the browser, from your own computer.</span></p>
-<dl><dt><span class="is" lang="is">Tilgangur</span><span class="en" lang="en">Purpose</span></dt><dd><span class="is" lang="is">Síðurnar hegða sér eins og þær munu gera á netinu. Sumt, til dæmis sameiginlega táknaskráin, getur bilað ef þú opnar HTML-skrána beint.</span><span class="en" lang="en">The pages behave as they will on the internet. Some things, such as the shared icon file, can fail when you open the HTML file directly.</span></dd><dt><span class="is" lang="is">Hvernig það virkar</span><span class="en" lang="en">How it works</span></dt><dd><span class="is" lang="is">Vefþjónninn hlustar á ákveðnu port-númeri. Vafrinn biður <code>localhost</code> á því porti um skrá.</span><span class="en" lang="en">The server listens on a port number. The browser asks <code>localhost</code> on that port for a file.</span></dd><dt><span class="is" lang="is">Hvar í verkefninu</span><span class="en" lang="en">Where in this project</span></dt><dd><span class="is" lang="is">Keyrðu hann í möppunni <code>young-emir-exhibition</code>, svo allir fjórir hlutar verkefnisins séu aðgengilegir.</span><span class="en" lang="en">Run it in the <code>young-emir-exhibition</code> folder, so all four parts of the project are reachable.</span></dd></dl>
-<h3><span class="is" lang="is">Dæmi úr verkefninu</span><span class="en" lang="en">Practical example</span></h3>
-<p class="hint"><mark><span class="is" lang="is">Merkt</span><span class="en" lang="en">Marked</span></mark> <span class="is" lang="is">í kóðanum: það sem útskýringin fjallar um.</span><span class="en" lang="en">in the code: the part this explanation is about.</span></p>
+<h2><span class="is" lang="is">Skoðaðu vefinn á eigin tölvu</span><span class="en" lang="en">Local development server</span></h2>
+<div class="is lesson" lang="is"><h3><span class="step">1</span> <span>Hvað merkir hugtakið?</span></h3>
+<p>Staðbundinn vefþjónn sendir skrár vefsins í vafrann, af þinni eigin tölvu.</p>
+<h3><span class="step">2</span> <span>Dæmi úr daglegu lífi</span></h3>
+<p>Þjónustuborð hefur bæði heimilisfang og númer sem vísar að réttum afgreiðslustað.</p>
+<h3><span class="step">3</span> <span>Hver er tilgangurinn?</span></h3>
+<p>Síðurnar hegða sér eins og þær munu gera á netinu. Sumt, til dæmis sameiginlega táknaskráin, getur bilað ef þú opnar HTML-skrána beint.</p>
+<h3><span class="step">4</span> <span>Hvernig virkar þetta í framkvæmd?</span></h3>
+<ol class="steps"><li>Vafrinn biður um <code>localhost:8000</code></li><li>Vefþjónninn á tölvunni þinni finnur skrána</li><li>Síðan birtist</li></ol>
+<p>Leitaðu fyrst að <code>localhost</code>. Vefþjónninn afhendir skrárnar sem þegar hafa verið búnar til.</p>
+<h3><span class="step">5</span> <span>Dæmi um kóða</span></h3>
+<p class="hint"><mark>Merkt</mark> í kóðanum: það sem taflan í næsta lið útskýrir.</p>
 <div class="code">
-<div class="code-bar"><span class="file">Terminal</span><button type="button" data-copy><span class="is" lang="is">Afrita</span><span class="en" lang="en">Copy</span></button></div>
+<div class="code-bar"><span class="file">Terminal</span><button type="button" data-copy>Afrita</button></div>
 <pre role="group" tabindex="0" aria-label="Terminal"><code>python3 <span class="hljs-attr">-m</span> http.server <mark>8000</mark></code></pre>
 </div>
-<h3><span class="is" lang="is">Kóðinn útskýrður</span><span class="en" lang="en">The code explained</span></h3>
-<p><span class="is" lang="is">Skipunin ræsir einfaldan vefþjón á porti 8000. Opnaðu <code>http://localhost:8000</code> í vafranum. Ýttu á Ctrl og C í terminal til að stöðva hann.</span><span class="en" lang="en">The command starts a simple server on port 8000. Open <code>http://localhost:8000</code> in the browser. Press Ctrl and C in the terminal to stop it.</span></p>
-<details><summary><span class="is" lang="is">Algeng mistök, góðar venjur og tengd hugtök</span><span class="en" lang="en">Mistakes, best practices and related concepts</span></summary><div class="fold"><h4><span class="is" lang="is">Algeng mistök</span><span class="en" lang="en">Common mistake</span></h4><p><span class="is" lang="is">Að loka terminal og skilja svo ekki af hverju síðan hleðst ekki lengur.</span><span class="en" lang="en">Closing the terminal and wondering why the page no longer loads.</span></p><h4><span class="is" lang="is">Góð venja</span><span class="en" lang="en">Best practice</span></h4><p><span class="is" lang="is">Hafðu tvo terminal opna: einn fyrir vefþjóninn og einn fyrir <code>npm run dev</code>.</span><span class="en" lang="en">Keep two terminals open: one for the server and one for <code>npm run dev</code>.</span></p><h4><span class="is" lang="is">Tengd hugtök</span><span class="en" lang="en">Related concepts</span></h4><ul><li><a href="chapter-2.html#build-process">Build process</a></li><li><a href="chapter-2.html#project-structure">Project directory structure</a></li></ul></div></details>
-<p class="docs"><strong><span class="is" lang="is">Opinber skjöl</span><span class="en" lang="en">Official documentation</span>:</strong></p><ul class="docs"><li><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Tools_and_setup/set_up_a_local_testing_server">MDN: Set up a local testing server</a></li></ul>
+<h3><span class="step">6</span> <span>Skýringar á einstökum hlutum kóðans</span></h3>
+<div class="table small" role="region" tabindex="0" aria-label="Skoðaðu vefinn á eigin tölvu: Skýringar á einstökum hlutum kóðans"><table><thead><tr><th scope="col">Hluti</th><th scope="col">Merking</th><th scope="col">Áhrif í dæminu</th></tr></thead><tbody><tr><th scope="row"><code>localhost</code></th><td>þessi tölva</td><td>vafrinn leitar á eigin tölvu</td></tr><tr><th scope="row"><code>8000</code></th><td>gátt eða þjónustunúmer</td><td>beinir beiðni að dæmisþjóninum</td></tr></tbody></table></div>
+<p>Skipunin ræsir einfaldan vefþjón á porti 8000. Opnaðu <code>http://localhost:8000</code> í vafranum. Ýttu á Ctrl og C í <button type="button" class="term" popovertarget="term-terminal">terminal</button> til að stöðva hann.</p>
+<h3><span class="step">7</span> <span>Hvaða áhrif hefur breytingin?</span></h3>
+<p>Ef þjónninn hlustar á annarri gátt þarf sama númer í slóðinni. Dæmið er til lestrar. Til staðbundinna prófana má afmarka þjóninn við eigin tölvu með --bind 127.0.0.1.</p>
+<h3><span class="step">8</span> <span>Algeng mistök og hvernig má forðast þau</span></h3>
+<p>Að loka terminal og skilja svo ekki af hverju síðan hleðst ekki lengur.</p>
+<p>Hafðu tvo terminal opna: einn fyrir vefþjóninn og einn fyrir <code>npm run dev</code>.</p>
+<h3><span class="step">9</span> <span>Helstu atriði</span></h3>
+<p>Vefþjónninn afhendir skrárnar sem þegar hafa verið búnar til.</p>
+<h3><span class="step">10</span> <span>Ítarefni</span></h3>
+<ul class="docs"><li><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Tools_and_setup/set_up_a_local_testing_server">MDN: Set up a local testing server</a></li></ul></div>
+<div class="en" lang="en"><p class="translation"><strong>In Icelandic:</strong> <span lang="is">Staðbundinn vefþjónn</span></p>
+<div class="shown"><h3>What is being explained?</h3><p>How you look at the website on your own computer before it is published.</p><ol class="flow"><li>The browser asks for <code>localhost:8000</code></li><li>The server on your computer finds the file</li><li>The page appears</li></ol></div>
+<h3>Definition</h3>
+<p class="lead">A local server sends the website's files to the browser, from your own computer.</p>
+<dl><dt>Purpose</dt><dd>The pages behave as they will on the internet. Some things, such as the shared icon file, can fail when you open the HTML file directly.</dd><dt>How it works</dt><dd>The server listens on a port number. The browser asks <code>localhost</code> on that port for a file.</dd><dt>Where in this project</dt><dd>Run it in the <code>young-emir-exhibition</code> folder, so all four parts of the project are reachable.</dd></dl>
+<h3>Practical example</h3>
+<p class="hint"><mark>Marked</mark> in the code: the part this explanation is about.</p>
+<div class="code">
+<div class="code-bar"><span class="file">Terminal</span><button type="button" data-copy>Copy</button></div>
+<pre role="group" tabindex="0" aria-label="Terminal"><code>python3 <span class="hljs-attr">-m</span> http.server <mark>8000</mark></code></pre>
+</div>
+<h3>The code explained</h3>
+<p>The command starts a simple server on port 8000. Open <code>http://localhost:8000</code> in the browser. Press Ctrl and C in the terminal to stop it.</p>
+<details><summary>Mistakes, best practices and related concepts</summary><div class="fold"><h4>Common mistake</h4><p>Closing the terminal and wondering why the page no longer loads.</p><h4>Best practice</h4><p>Keep two terminals open: one for the server and one for <code>npm run dev</code>.</p><h4>Related concepts</h4><ul><li><a href="chapter-2.html#build-process">Build process</a></li><li><a href="chapter-2.html#project-structure">Project directory structure</a></li></ul></div></details>
+<p class="docs"><strong>Official documentation:</strong></p><ul class="docs"><li><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Tools_and_setup/set_up_a_local_testing_server">MDN: Set up a local testing server</a></li></ul></div>
 </section>
-<nav class="around" aria-label="Previous and next / Fyrri og næsti"><a href="chapter-1.html"><small><span class="is" lang="is">Fyrri kafli</span><span class="en" lang="en">Previous</span></small> 1. CSS frameworks</a><a href="chapter-3.html"><small><span class="is" lang="is">Næsti kafli</span><span class="en" lang="en">Next</span></small> 3. Tailwind CSS</a></nav>
+<section id="recap-2" class="is">
+<h2><span class="is" lang="is">Samantekt og spurningar</span><span class="en" lang="en">Samantekt og spurningar</span></h2>
+<div class="is lesson" lang="is"><p>Mappan segir hvaða verkefni þú vinnur í og skipunin hvaða verk á að vinna. Næst fylgjum við Tailwind í gegnum þessa vinnslu.</p>
+<h3><span class="step">1</span> <span>Hvaðan kemur myndin sem vefirnir deila?</span></h3>
+<details class="answer"><summary><span class="when-closed">Sýna svar</span><span class="when-open">Fela svar</span></summary><div class="fold"><p>Úr assets/images. Frá hvorri verkefnamöppu förum við fyrst upp um eitt þrep.</p></div></details>
+<h3><span class="step">2</span> <span>Hvenær nýtist npm ci?</span></h3>
+<details class="answer"><summary><span class="when-closed">Sýna svar</span><span class="when-open">Fela svar</span></summary><div class="fold"><p>Þegar læst útgáfuskrá fylgir verkefninu og við viljum setja upp þær útgáfur sem þar eru skráðar.</p></div></details>
+<h3><span class="step">3</span> <span>Af hverju hvarf breyting eftir næstu vinnslu?</span></h3>
+<details class="answer"><summary><span class="when-closed">Sýna svar</span><span class="when-open">Fela svar</span></summary><div class="fold"><p>Ef hún var gerð í úttaksskrá skrifaði vinnslan yfir hana. Breyttu frumskránni.</p></div></details></div>
+
+</section>
+<nav class="around" aria-label="Previous and next / Fyrri og næsti"><a href="chapter-1.html"><small><span class="is" lang="is">Fyrri kafli</span><span class="en" lang="en">Previous</span></small> 1. <span class="is" lang="is">Tvær leiðir til að gefa spjaldi útlit</span><span class="en" lang="en">CSS frameworks</span></a><a href="chapter-3.html"><small><span class="is" lang="is">Næsti kafli</span><span class="en" lang="en">Next</span></small> 3. <span class="is" lang="is">Hvernig varð sýningarvefurinn til með Tailwind CSS?</span><span class="en" lang="en">Tailwind CSS</span></a></nav>
+<div class="term-box" id="term-command" popover><p><strong><span class="is" lang="is">Skipun</span><span class="en" lang="en">Command</span></strong></p><p><span class="is" lang="is">Ein lína sem þú skrifar í terminal til að láta tölvuna gera eitthvað.</span><span class="en" lang="en">One line you type in the terminal to make the computer do something.</span></p><p><a href="chapter-0.html#s-terminal"><span class="is" lang="is">Lesa meira</span><span class="en" lang="en">Read more</span></a></p><button type="button" popovertarget="term-command" popovertargetaction="hide"><span class="is" lang="is">Loka</span><span class="en" lang="en">Close</span></button></div>
+<div class="term-box" id="term-terminal" popover><p><strong><span class="is" lang="is">Terminal</span><span class="en" lang="en">Terminal</span></strong></p><p><span class="is" lang="is">Gluggi þar sem þú stjórnar tölvunni með því að skrifa.</span><span class="en" lang="en">A window where you control the computer by typing.</span></p><p><a href="chapter-0.html#s-terminal"><span class="is" lang="is">Lesa meira</span><span class="en" lang="en">Read more</span></a></p><button type="button" popovertarget="term-terminal" popovertargetaction="hide"><span class="is" lang="is">Loka</span><span class="en" lang="en">Close</span></button></div>
 </main>
-<nav class="toc" aria-label="On this page / Á þessari síðu"><h2><span class="is" lang="is">Á þessari síðu</span><span class="en" lang="en">On this page</span></h2><ul><li><a href="#project-structure">Project directory structure</a></li><li><a href="#nodejs">Node.js</a></li><li><a href="#npm">npm</a></li><li><a href="#package-json">package.json</a></li><li><a href="#dependencies">Dependencies and development dependencies</a></li><li><a href="#install-commands">Installation commands</a></li><li><a href="#build-process">Build process</a></li><li><a href="#source-generated">Source files and generated files</a></li><li><a href="#dev-server">Local development server</a></li></ul></nav>
+<nav class="toc" aria-label="On this page / Á þessari síðu"><h2><span class="is" lang="is">Á þessari síðu</span><span class="en" lang="en">On this page</span></h2><ul><li><a href="#project-structure"><span class="is" lang="is">Hvernig eru skrárnar skipulagðar?</span><span class="en" lang="en">Project directory structure</span></a></li><li><a href="#nodejs"><span class="is" lang="is">Node.js og JavaScript utan vafrans</span><span class="en" lang="en">Node.js</span></a></li><li><a href="#npm"><span class="is" lang="is">Hvað gerir npm?</span><span class="en" lang="en">npm</span></a></li><li><a href="#package-json"><span class="is" lang="is">Hvaða upplýsingar geymir package.json?</span><span class="en" lang="en">package.json</span></a></li><li><a href="#dependencies"><span class="is" lang="is">Hvaða pakka þarf verkefnið?</span><span class="en" lang="en">Dependencies and development dependencies</span></a></li><li><a href="#install-commands"><span class="is" lang="is">Hvernig veljum við útgáfu við uppsetningu?</span><span class="en" lang="en">Installation commands</span></a></li><li><a href="#build-process"><span class="is" lang="is">Hvernig verða skrárnar til?</span><span class="en" lang="en">Build process</span></a></li><li><a href="#source-generated"><span class="is" lang="is">Hvaða skrá á ég að breyta?</span><span class="en" lang="en">Source files and generated files</span></a></li><li><a href="#dev-server"><span class="is" lang="is">Skoðaðu vefinn á eigin tölvu</span><span class="en" lang="en">Local development server</span></a></li><li class="is"><a href="#recap-2"><span class="is" lang="is">Samantekt og spurningar</span><span class="en" lang="en">Samantekt og spurningar</span></a></li></ul></nav>
 </div>
 </body>
 </html>

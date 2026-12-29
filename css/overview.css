@@ -80,5 +80,5 @@ footer.wrap { padding-top: 0; font-size: .9375rem; }
   .wrap { padding: 5rem 2.5rem; }
   .intro { padding-bottom: 0; }
   .versions { grid-template-columns: 1fr 1fr; }
-  .parts { grid-template-columns: repeat(3, 1fr); }
+  .parts { grid-template-columns: repeat(2, 1fr); }
 }

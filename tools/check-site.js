@@ -94,7 +94,7 @@ async function checkDeployment() {
   const files = listFiles(path.join(folder, "_site"));
   files.filter((f) => /node_modules|package.*\.json|\.env|\.scss$|\/src\//.test(f)).forEach((f) => problem(`_site/${f}: should not be published`));
   const pages = await crawl(path.join(folder, "_site"), "_site", true);
-  expect(pages === 14, `_site: ${pages} pages, expected 14`);
+  expect(pages === 15, `_site: ${pages} pages, expected 15`);
 }
 
 async function checkOverview() {

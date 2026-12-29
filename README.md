@@ -115,7 +115,7 @@ Keyrðu `npm run build` aftur þegar breytingunum er lokið, því `dev` þjappa
 
 ## Breyta námsvefnum
 
-Textarnir eru í `learning-guide/src/`. Þínar eigin hugleiðingar fara í [`reflections.js`](learning-guide/src/reflections.js).
+Íslensku textarnir eru í `learning-guide/src/text/`, ein skrá fyrir hvern kafla. Ensku textarnir eru í `.js`-skránum í `learning-guide/src/`. Þínar eigin hugleiðingar fara í [`reflections.js`](learning-guide/src/reflections.js).
 
 ```bash
 npm ci --prefix tools          # aðeins í fyrsta sinn

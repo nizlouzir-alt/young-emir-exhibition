@@ -1,3 +1,4 @@
+// Only the English texts here are shown. The Icelandic ones are in text/chapter-N.is.md.
 // Chapter 3. Every text is [English, Icelandic].
 const IN = "emir-tailwind/src/input.css";
 const HTML = "emir-tailwind/index.html";

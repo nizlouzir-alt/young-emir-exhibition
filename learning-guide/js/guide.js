@@ -33,8 +33,9 @@ function findSections(query) {
   const words = query.toLowerCase().split(/\s+/).filter(Boolean);
   if (!words.length) return [];
   return searchIndex
+    .filter((section) => isIcelandic() || !section.onlyIcelandic)
     .map((section) => {
-      const title = `${section.en} ${section.is}`.toLowerCase();
+      const title = `${section.en} ${section.is} ${section.also}`.toLowerCase();
       const found = words.every((w) => title.includes(w) || section.text.includes(w));
       // A word in the title counts more than a word in the text.
       const score = words.filter((w) => title.includes(w)).length;

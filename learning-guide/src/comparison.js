@@ -1,3 +1,4 @@
+// Only the English texts here are shown. The Icelandic ones are in text/chapter-N.is.md.
 // Chapter 7. "facts" are measured from the finished files by build-guide.js.
 const measured = { kind: "measured", label: ["Measured", "Mælt"] };
 const documented = { kind: "documented", label: ["Documented", "Skjalfest"] };

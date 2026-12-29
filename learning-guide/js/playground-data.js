@@ -1,6 +1,6 @@
 // The experiments in chapter 6. tools/check-guide.js tests every line here
 // against the real CSS from Tailwind and Bootstrap.
-// A choice is [Tailwind class, Bootstrap class or null, CSS].
+// A choice is [Tailwind class, Bootstrap class or null, CSS, class added in this project].
 const boxes = '<div data-target style="display:flex"><span class="item">1</span><span class="item">2</span><span class="item">3</span></div>';
 
 const spacing = (letter, property) => [
@@ -9,7 +9,7 @@ const spacing = (letter, property) => [
   [`${letter}-2`, `${letter}-2`, { [property]: "0.5rem" }],
   [`${letter}-4`, `${letter}-3`, { [property]: "1rem" }],
   [`${letter}-6`, `${letter}-4`, { [property]: "1.5rem" }],
-  [`${letter}-8`, null, { [property]: "2rem" }],
+  [`${letter}-8`, null, { [property]: "2rem" }, `${letter}-32`],
   [`${letter}-12`, `${letter}-5`, { [property]: "3rem" }],
 ];
 const spacingNote = [
@@ -24,7 +24,7 @@ const experiments = {
     note: spacingNote,
   },
   padding: {
-    stage: '<div style="display:flex"><span class="item" data-target style="padding:0">Emir</span></div>',
+    stage: '<div style="display:flex"><span class="item" data-target style="padding:0"><span class="content">Emir</span></span></div>',
     controls: [{ label: ["Padding", "Padding"], start: 3, choices: spacing("p", "padding") }],
     note: spacingNote,
   },
@@ -58,7 +58,7 @@ const experiments = {
     ],
     note: [
       "No direct equivalent. Bootstrap's row looks similar but is made with Flexbox. Bootstrap also has a real CSS Grid, but it is turned off unless you enable it in Sass.",
-      "Ekki til beint jafngildi. row í Bootstrap lítur svipað út en er gert með Flexbox. Bootstrap á líka alvöru CSS Grid, en það er óvirkt nema þú kveikir á því í Sass.",
+      "Klasinn row í Bootstrap getur litið svipað út en hann notar Flexbox. Það er önnur leið að sömu útkomu. Bootstrap á líka klasa fyrir CSS Grid, en þeir eru óvirkir nema kveikt sé á þeim í Sass.",
     ],
   },
   alignment: {
@@ -96,7 +96,7 @@ const experiments = {
         ["h-20", null, { height: "5rem" }],
       ] },
     ],
-    note: ["Bootstrap only has percentages. Fixed sizes need custom CSS or the utility API.", "Bootstrap á bara prósentur. Fastar stærðir þurfa eigið CSS eða utility API."],
+    note: ["Bootstrap only has percentages. Fixed sizes need custom CSS or the utility API.", "Tilbúnu stærðarklasarnir í Bootstrap eru í prósentum. Fastar stærðir þurfa eigið CSS eða viðbót í Sass."],
   },
   radius: {
     stage: '<div class="item" data-target style="width:12rem;height:6rem"></div>',
@@ -109,7 +109,7 @@ const experiments = {
       ["rounded-4xl", "rounded-5", { "border-radius": "2rem" }],
       ["rounded-full", "rounded-pill", { "border-radius": "50rem" }],
     ] }],
-    note: ["These are the frameworks' own sizes. The exhibition has square corners, so its pages use none of them.", "Þetta eru stærðir framework-anna sjálfra. Sýningin er með hvöss horn, svo síðurnar nota engan þeirra."],
+    note: ["These are the frameworks' own sizes. The exhibition has square corners, so its pages use none of them.", "Þetta eru stærðir rammanna sjálfra. Sýningin er með hvöss horn, svo síðurnar nota engan þessara klasa."],
   },
   typography: {
     stage: '<p data-target style="margin:0;padding:1rem;background:#fff;line-height:1.5">Ungur maður gleymir sér í bók.</p>',
@@ -154,7 +154,7 @@ const experiments = {
         ["text-candle", "text-candle", { color: "#e8cf7a" }],
       ] },
     ],
-    note: ["These class names exist only in this project. Tailwind makes them from @theme, and in Bootstrap we made them with the utility API.", "Þessi klasanöfn eru bara til í þessu verkefni. Tailwind býr þau til úr @theme og í Bootstrap gerðum við þau með utility API."],
+    note: ["These class names exist only in this project. Tailwind makes them from @theme, and in Bootstrap we made them with the utility API.", "Þessi klasanöfn eru viðbót verkefnisins og eru ekki til í römmunum sjálfum. Tailwind býr þau til úr @theme. Í Bootstrap urðu þau til með Utilities API."],
   },
 };
 
